@@ -1,7 +1,7 @@
 # Math Not Slop website
 
 This repository builds [Math Not Slop](https://mathnotslop.github.io/) from the public
-[OpenSmallProblems notes](https://github.com/alexlegeartis/OpenSmallProblems).
+[MathNotSlop source repository](https://github.com/alexlegeartis/MathNotSlop).
 The [original site](https://opensmallproblems.github.io/) remains available for its existing links and citations.
 Edit the research notes there rather than duplicating them here.
 
