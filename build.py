@@ -21,7 +21,6 @@ SITE_BRAND = 'Math Not Slop'
 SERIES_NAME = 'SLOP: Solving Small and Large Open Problems'
 LEGACY_BASE = 'https://opensmallproblems.github.io/'
 NEW_BRAND = 'Math Not Slop'
-NEW_SUBTITLE = 'SLOP: Solving Small and Large Open Problems'
 ESC = html.escape
 
 def pandoc(*args, data):
@@ -821,13 +820,13 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         if lean_status or any(preprint.get('lean') for preprint in config.get('preprints', [])) else ''
     )
     intro=(f'<div class="hero"><p class="eyebrow">Mathematical research notes</p><h1>Math Not Slop</h1>'
-           '<p>SLOP: Solving Small and Large Open Problems</p>'
+           f'<p>{ESC(collection_title)}</p>'
            '<p>Proofs, counterexamples and reductions. Each note states what is proved and what remains open.</p>'
            f'<p class="byline">Directed and curated by {AUTHOR} · {len(records)} entries</p>{overview_link}</div>')
     if math_not_slop:
         intro = (
             '<div class="hero"><p class="eyebrow">Mathematical research notes</p>'
-            f'<h1>{NEW_BRAND}</h1><p>{NEW_SUBTITLE}</p>'
+            f'<h1>{NEW_BRAND}</h1><p>{ESC(collection_title)}</p>'
             '<p>Proofs, counterexamples and reductions. Each note states what is proved and what remains open.</p>'
             f'<p>Previously published as <a href="{LEGACY_BASE}">OpenSmallProblems</a>. '
             'Earlier notes retain their original authors, dates and citations.</p>'
