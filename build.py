@@ -16,11 +16,12 @@ PKG = re.compile(r'^results/[a-z0-9-]+/[a-z0-9-]+/?$')
 LINK = re.compile(r'\[([^\]]+)\]\(([^ )]+)\)')
 YEAR = re.compile(r'\b20\d{2}\b')
 AUTHOR = 'Alexey Kravatskiy'
-COLLECTION_TITLE = 'OpenSmallProblems: Automated Mathematical Discovery with OpenAI Dot'
-COLLECTION_AUTHORS = 'Alexey Kravatskiy'
+CANONICAL_BASE = 'https://mathnotslop.github.io/'
+SITE_BRAND = 'Math Not Slop'
+SERIES_NAME = 'SLOP: Solving Small and Large Open Problems'
 LEGACY_BASE = 'https://opensmallproblems.github.io/'
 NEW_BRAND = 'Math Not Slop'
-NEW_SUBTITLE = 'SLOP: Solving Small and Large Open Problems with OpenAI Dot'
+NEW_SUBTITLE = 'SLOP: Solving Small and Large Open Problems'
 ESC = html.escape
 
 def pandoc(*args, data):
@@ -304,9 +305,15 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     overview_meta = overview_dir/'edition.json'
     overview = (json.loads(overview_meta.read_text(encoding='utf-8'))
                 if overview_meta.is_file() and not overview_meta.is_symlink() else None)
-    if overview and (overview['title'] != COLLECTION_TITLE
-                     or overview['authors'] != [COLLECTION_AUTHORS]):
-        raise ValueError('The overview and collection citation do not identify the same work.')
+    collection_title = overview['title'] if overview else 'SLOP: Solving Small and Large Open Problems'
+    authors = overview['authors'] if overview else ['Alexey Kravatskiy', 'Ivan Oseledets']
+    if not isinstance(authors, list) or not authors or any(not isinstance(n, str) or len(n.split()) < 2 for n in authors):
+        raise ValueError('The overview must list full author names.')
+    display_authors = ' and '.join(authors)
+    bibtex_authors = ' and '.join(f'{name.rsplit(None, 1)[1]}, {name.rsplit(None, 1)[0]}' for name in authors)
+    citation_key = overview.get('citation_key', 'kravatskiyoseledets2026slop') if overview else 'kravatskiyoseledets2026slop'
+    if not re.fullmatch(r'[A-Za-z0-9:-]+', citation_key):
+        raise ValueError('Invalid collection citation key.')
     formalization_file = source/'formalization.json'
     formalization = (json.loads(formalization_file.read_text(encoding='utf-8'))
                      if formalization_file.is_file() and not formalization_file.is_symlink() else {})
@@ -367,9 +374,10 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             label += f'<span class="result-limit" aria-label="Scope: {ESC(limit)}">{ESC(limit)}</span>'
         return f'<div class="result-classification">{label}</div>'
     overview_url = base+'overview/'
-    collection_url = overview_url if overview else base
-    if math_not_slop:
-        collection_url = LEGACY_BASE + ("overview/" if overview else "")
+    default_collection_url = CANONICAL_BASE + ('overview/' if overview else '')
+    collection_url = overview.get('url', default_collection_url) if overview else default_collection_url
+    if collection_url != default_collection_url:
+        raise ValueError('The collection citation must use the canonical overview URL.')
     manifest = {}
     by_path = {}
     for e in entries:
@@ -461,7 +469,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     style_bytes = Path(__file__).with_name('style.css').read_bytes()
     style_version = hashlib.sha256(style_bytes).hexdigest()[:12]
 
-    def page(label, url, body, meta='', brand='OpenSmallProblems'):
+    def page(label, url, body, meta='', brand=SITE_BRAND):
         return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
           '<meta name="viewport" content="width=device-width, initial-scale=1">'
           f'<title>{ESC(label)}</title><link rel="canonical" href="{ESC(url)}">'
@@ -479,9 +487,9 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         else: f.write_text(data,encoding='utf-8')
     def citation_section(note=None):
         bibtex = (
-            '@misc{kravatskiy2026opensmallproblems,' + '\n'
-            '  author = {Kravatskiy, Alexey},' + '\n'
-            '  title  = {{OpenSmallProblems}: Automated Mathematical Discovery with {OpenAI Dot}},' + '\n'
+            f'@misc{{{citation_key},\n'
+            f'  author = {{{bibtex_authors}}},\n'
+            '  title  = {' + collection_title.replace('SLOP:', '{SLOP}:', 1) + '},\n'
             '  year   = {2026},' + '\n'
             f'  url    = {{{collection_url}}}'
         )
@@ -492,22 +500,28 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             latex_title = pandoc('-f', 'json', '-t', 'latex', '--wrap=none',
                                  data=json.dumps(title_ast, ensure_ascii=False))
             latex_title = ' '.join(latex_title.split()).replace('ő', r'{\H{o}}')
-            bibtex += ',\n' + f'  note   = {{Section: {latex_title}}}'
-            section = f' Section: “<a href="{ESC(base+note["href"])}">{note["tt"]}</a>.”'
-            guidance = ('If you cite several notes, use one entry for the collection and give '
-                        'each note’s full title in the text.')
+            locator = note.get('citation_locator', '')
+            rendered_locator = f', {locator}' if locator else ''
+            escaped_author = re.sub(r'([&%$#_])', r'\\\1', note['note_author'])
+            bibtex += ',\n' + f'  note   = {{Section: {latex_title}, by {escaped_author}{rendered_locator}}}'
+            section = (f' Section: “<a href="{ESC(CANONICAL_BASE+note["href"])}">{note["tt"]}</a>,” '
+                       f'by {ESC(note["note_author"])}{ESC(rendered_locator)}.')
+            if note.get('posted_by'):
+                section += f' Posted by {ESC(note["posted_by"])}.'
+            guidance = ('Cite SLOP as the collection. Give the note title and, when relevant, '
+                        'the theorem number in the text. If citing several notes, use one bibliography entry.')
         else:
             example = next((e for e in entries if e['name'] == 'noninduced-oriented-erdos-hajnal'), None)
             guidance = ('Use this entry for the collection. When citing a particular result, '
                         'give the full note title and, where useful, the theorem number in the text.')
             if example:
-                guidance += (f' For example: Kravatskiy (2026), “<a href="{ESC(base+example["href"])}">'
-                             f'{ESC(example["title"])}</a>,” Theorem 1.')
+                guidance += (f' For example: Kravatskiy and Oseledets (2026), section “<a href="{ESC(CANONICAL_BASE+example["href"])}">'
+                             f'{ESC(example["title"])}</a>,” by {ESC(example.get("note_author", AUTHOR))}, Theorem 1.')
         bibtex += '\n}'
         return (
             '<section class="area prose" id="citation" aria-labelledby="citation-title">'
             '<h2 id="citation-title">Citation</h2>'
-            f'<p>{COLLECTION_AUTHORS}. <cite>{COLLECTION_TITLE}</cite>. 2026. '
+            f'<p>{ESC(display_authors)}. <cite>{ESC(collection_title)}</cite>. 2026. '
             f'<a href="{ESC(collection_url)}">{ESC(collection_url)}</a>{section}</p>'
             f'<p>{guidance}</p>'
             '<details><summary>BibTeX</summary>'
@@ -570,6 +584,18 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         e['problem_plain']=plain(ast(e['problem'])['blocks']) if e['problem'] else ''
         folder=e['path']
         readme_text = (source/folder/'README.md').read_text(encoding='utf-8')
+        posted_by = re.search(r'^Posted by ([^\r\n]+)\.[ \t]*$', readme_text, re.M)
+        note_author = re.search(r'^Written by ([^\r\n]+)\.[ \t]*$', readme_text, re.M)
+        e['posted_by'] = posted_by.group(1).strip() if posted_by else ''
+        e['note_author'] = note_author.group(1).strip() if note_author else AUTHOR
+        cite_file = source/folder/'citation.json'
+        e['citation_locator'] = ''
+        if cite_file.is_file() and not cite_file.is_symlink():
+            citation = json.loads(cite_file.read_text(encoding='utf-8'))
+            if not isinstance(citation, dict) or set(citation) != {'locator'} or not isinstance(citation['locator'], str) or not re.fullmatch(r'[A-Za-z0-9., ()–-]{1,120}', citation['locator']):
+                raise ValueError(f'Invalid citation locator: {cite_file}')
+            e['citation_locator'] = citation['locator']
+        series_credit = f'<p class="byline">Part of <a href="{ESC(CANONICAL_BASE)}">{ESC(SERIES_NAME)}</a></p>'
         dot_credit = ('<p class="byline">Assisted by OpenAI Dot</p>'
                       if re.search(r'^Assisted by OpenAI Dot\.[ \t]*$', readme_text, re.M) else '')
         link=base+e['href']
@@ -577,7 +603,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         origin=f'{UPSTREAM}/tree/{sha}/{folder}/'
         year=YEAR.search(e['date'])
         year=(year.group() if year else (YEAR.search((source/folder/'README.md').read_text(encoding='utf-8')) or [''])[0])
-        meta=f'<meta name="citation_title" content="{ESC(e["pdf_title"])}"><meta name="citation_author" content="{ESC(AUTHOR)}">'
+        meta=f'<meta name="citation_title" content="{ESC(e["pdf_title"])}"><meta name="citation_author" content="{ESC(e["note_author"])}">'
         if year: meta+=f'<meta name="citation_publication_date" content="{year}">'
         meta+=f'<meta name="citation_pdf_url" content="{ESC(pdf)}"><meta name="description" content="{ESC(plain(ast(e["summary"] or e["status"])["blocks"]))}">'
         e['pkg']['blocks']=[x for i,x in enumerate(e['pkg']['blocks']) if not(i==0 and x['t']=='Header')]
@@ -586,7 +612,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         if e['proof']:
             content=ast((source/folder/e['proof']).read_text(encoding='utf-8'))
             if content['blocks'] and content['blocks'][0]['t']=='Header': content['blocks'].pop(0)
-            content['blocks']=strip_repeated_byline(content['blocks'], AUTHOR, bool(e['date']))
+            content['blocks']=strip_repeated_byline(content['blocks'], e['note_author'], bool(e['date']))
             abstract_blocks, content['blocks'] = extract_abstract(content['blocks'])
             if abstract_blocks:
                 abstract_doc = dict(content, blocks=abstract_blocks)
@@ -621,7 +647,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         date=f' · {ESC(e["date"])}' if e['date'] else ''
         body=(f'<article class="note"><a class="back" href="{ESC(base)}">← All notes</a>'
               f'<p class="eyebrow">{ESC(category)}</p><h1>{e["tt"]}</h1>'
-              f'<p class="byline">{AUTHOR}{date}</p>{dot_credit}{classification(e["name"])}'
+              f'<p class="byline">{ESC(e["note_author"])}{date}</p>{dot_credit}{series_credit}{classification(e["name"])}'
               '<nav class="actions" aria-label="Note resources">'
               f'<a class="button" href="{ESC(pdf)}">Read {ESC(e["pdf_label"])}</a>'
               f'<a href="{ESC(origin)}">Commit-pinned source ↗</a>'
@@ -629,7 +655,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
               f'{abstract_html}{status}'
               + (f'<section class="prose"><h2>Original problem</h2>{e["problem_html"]}</section>' if e['problem_html'] else '')
               + f'<section class="prose"><h2>Result and scope</h2>{synopsis}{announced_dependency(e["name"])}{lean_scope}</section>{proof}{lean_appendix}{citation_section(e)}</article>')
-        save(e['href']+'index.html',page(e['title']+e['year_suffix']+' | OpenSmallProblems',link,body,meta))
+        save(e['href']+'index.html',page(e['title']+e['year_suffix']+' | Math Not Slop',link,body,meta))
         for filename in e['pdfs']:
             data=(source/folder/filename).read_bytes()
             if not data.startswith(b'%PDF-'): raise ValueError(f'Not a PDF: {folder}/{filename}')
@@ -736,7 +762,10 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     overview_link = (f'<p class="byline"><a href="{ESC(overview_url)}">Read the research overview</a></p>'
                      if overview else '')
     if overview:
-        pdfname = 'OpenSmallProblems-Overview.pdf'
+        pdfname = overview.get('pdf', 'OpenSmallProblems-Overview.pdf')
+        previous_pdfs = overview.get('previous_pdfs', [])
+        if not isinstance(previous_pdfs, list) or any(not isinstance(p, str) or not re.fullmatch(r'[A-Za-z0-9_-]+\.pdf', p) for p in [pdfname, *previous_pdfs]):
+            raise ValueError('Invalid overview PDF name.')
         pdf_file = overview_dir/pdfname
         tex_file = overview_dir/'overview.tex'
         if pdf_file.is_symlink() or tex_file.is_symlink():
@@ -747,7 +776,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         for dt in (overview['first_published'],overview['current_version']):
             if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',dt):
                 raise ValueError('Use ISO publication and revision dates.')
-        pdfurl = overview_url+pdfname
+        pdfurl = collection_url+pdfname
         meta = f'<meta name="citation_title" content="{ESC(overview["title"])}">'
         meta += ''.join(f'<meta name="citation_author" content="{ESC(name)}">' for name in overview['authors'])
         def date_markup(value):
@@ -766,7 +795,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             '<article class="note"><a class="back" href="'+ESC(base)+'">← All notes</a>'
             '<p class="eyebrow">Research overview</p>'
             f'<h1>{ESC(overview["title"])}</h1>'
-            f'<p class="byline">{ESC(COLLECTION_AUTHORS)}</p>'
+            f'<p class="byline">{ESC(display_authors)}</p>'
             f'<p class="byline">First edition on {date_markup(overview["first_published"])} · '
             f'Revised on {date_markup(overview["current_version"])}</p>'
             f'<section class="prose" aria-labelledby="abstract-title"><h2 id="abstract-title">Abstract</h2>'
@@ -778,8 +807,16 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             f'<section class="prose"><h2>Results discussed</h2><ol>{notes}</ol></section>'
             f'{citation_section()}</article>'
         )
-        save('overview/index.html',page(overview['title'],overview_url,overview_body,meta))
+        save('overview/index.html',page(overview['title'],collection_url,overview_body,meta))
         save('overview/'+pdfname,data)
+        for filename in previous_pdfs:
+            archive = overview_dir/filename
+            if archive.is_symlink():
+                raise ValueError('Archived overview PDF cannot be a symlink.')
+            previous = archive.read_bytes()
+            if not previous.startswith(b'%PDF-') or len(previous)>5_000_000:
+                raise ValueError('Expected an archived PDF under 5 MB.')
+            save('overview/'+filename,previous)
     lean_legend = (
         '<p class="lean-legend"><strong>Lean verification.</strong> '
         '<strong>Lean · Mathlib</strong>: the result is checked without external mathematical inputs. '
@@ -789,8 +826,8 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         'but the cited results are inputs to this replay. Partial checks are not badged.</p>'
         if lean_status or any(preprint.get('lean') for preprint in config.get('preprints', [])) else ''
     )
-    intro=(f'<div class="hero"><p class="eyebrow">Mathematical research notes</p><h1>OpenSmallProblems</h1>'
-           '<p>Finding and solving small open problems in mathematics with OpenAI Dot.</p>'
+    intro=(f'<div class="hero"><p class="eyebrow">Mathematical research notes</p><h1>Math Not Slop</h1>'
+           '<p>SLOP: Solving Small and Large Open Problems</p>'
            '<p>Proofs, counterexamples and reductions. Each note states what is proved and what remains open.</p>'
            f'<p class="byline">Directed and curated by {AUTHOR} · {len(records)} entries</p>{overview_link}</div>')
     if math_not_slop:
@@ -835,7 +872,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
              'The scope and Lean verification are stated separately.</p></details>'
              '<p id="no-notes" class="catalogue-empty" hidden>No results match these filters.</p>'
              +cards+'</section>')
-    home_brand = NEW_BRAND if math_not_slop else 'OpenSmallProblems'
+    home_brand = SITE_BRAND
     save('index.html',page(f'{home_brand} | Mathematical research notes',base,
                            intro+controls+listing+lean_legend+citation_section()
                            +f'<script defer src="{ESC(base)}catalogue.js?v={catalogue_version}"></script>',
@@ -859,7 +896,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             meta = ('<meta name="robots" content="noindex,follow">'
                     f'<meta http-equiv="refresh" content="2;url={ESC(target)}">'
                     f'<script defer src="{ESC(base)}note-redirect.js"></script>')
-            save(alias_dir+'index.html',page('Note moved | OpenSmallProblems',target,body,meta))
+            save(alias_dir+'index.html',page('Note moved | Math Not Slop',target,body,meta))
             save(alias_dir+'note.pdf',(output/note['href']/note['primary']).read_bytes())
     urls=[base]+([overview_url] if overview else [])+[base+e['href'] for e in entries]
     save('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join('<url><loc>'+xml(u)+'</loc></url>' for u in urls)+'</urlset>\n')
