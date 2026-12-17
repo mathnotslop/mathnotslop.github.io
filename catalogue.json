@@ -33,6 +33,7 @@
     "bipartite-edge-connectivity-threshold": 2,
     "bipartite-strongly-common-not-sidorenko": 2,
     "block-behrend-endpoint": 3,
+    "bilyk-spherical-volume-moments": 3,
     "bondy-cycle-cover-rounding-gap": 3,
     "bondy-small-cycle-double-cover-subquartic": 3,
     "borg-cross-intersecting-hereditary": 3,
