@@ -47,6 +47,8 @@ jobs:
           test -s dist/index.html
           test -s dist/sitemap.xml
           test -s dist/robots.txt
+          # Keep the stable Skolem PDF URL in sync with the canonical manuscript.
+          cmp upstream/results/number-theory/skolem-effective-vojta/note.pdf dist/notes/skolem-effective-vojta/note.pdf
           test "$(find dist/notes -name index.html | wc -l)" -gt 0
       - name: Name the Pages artifact for this build attempt
         if: github.event_name != 'pull_request'
