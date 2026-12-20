@@ -19,7 +19,6 @@ AUTHOR = 'Alexey Kravatskiy'
 CANONICAL_BASE = 'https://mathnotslop.github.io/'
 SITE_BRAND = 'Math Not Slop'
 SERIES_NAME = 'SLOP: Solving Small and Large Open Problems'
-LEGACY_BASE = 'https://opensmallproblems.github.io/'
 NEW_BRAND = 'Math Not Slop'
 ESC = html.escape
 
@@ -871,8 +870,6 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             '<div class="hero"><p class="eyebrow">Mathematical research notes</p>'
             f'<h1>{NEW_BRAND}</h1><p>{ESC(collection_title)}</p>'
             '<p>Proofs, counterexamples and reductions. Each note states what is proved and what remains open.</p>'
-            f'<p>Previously published as <a href="{LEGACY_BASE}">OpenSmallProblems</a>. '
-            'Earlier notes retain their original authors, dates and citations.</p>'
             f'<p class="byline">Directed and curated by {AUTHOR} · {len(records)} entries</p>{overview_link}</div>'
         )
     chips = '<button class="catalogue-tag" type="button" data-filter-area="" aria-pressed="true">All areas</button>'
@@ -957,7 +954,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--source',required=True,type=Path)
     p.add_argument('--output',required=True,type=Path)
-    p.add_argument('--base-url',default='https://opensmallproblems.github.io/')
+    p.add_argument('--base-url',default=CANONICAL_BASE)
     p.add_argument('--source-sha',help='Pinned upstream commit, when no .git is available')
     p.add_argument('--math-not-slop',action='store_true',help='Use the Math Not Slop homepage and keep legacy collection citations')
     p.add_argument('--plain-math',action='store_true',help='Emit TeX as readable text instead of native MathML')
