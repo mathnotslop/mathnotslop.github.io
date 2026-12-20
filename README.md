@@ -41,7 +41,7 @@ The [Erdős–Szemerédi note](https://mathnotslop.github.io/notes/erdos-szemere
 ## Homepage catalogue
 
 The default is global publication chronology, with a significance sort and single-area tag filters.
-Search, order and area can be shared with the catalogue URL. The two “Most significant” notes are pinned first within the five-star group. Remaining ties fall back to date;
+Search, order and area can be shared with the catalogue URL. The two “Most significant” notes are pinned first within the five-star group. The `within_tier_order` lists set the editorial order within the three-, four-, and five-star groups. Unranked entries fall back to date;
 entries without ratings sort below rated entries. The no-JavaScript reading order remains chronological.
 
 The 1–5 significance ratings in `catalogue.json` are subjective editorial assessments, separate from

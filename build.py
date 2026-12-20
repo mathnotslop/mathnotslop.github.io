@@ -702,7 +702,18 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                    for slug in most_significant)
             or len(set(most_significant)) != len(most_significant)):
         raise ValueError('Most significant entries must be distinct five-star catalogue slugs.')
-    priority = {slug: len(most_significant) - i for i, slug in enumerate(most_significant)}
+    editorial_order = config.get('within_tier_order', {})
+    if not isinstance(editorial_order, dict) or any(
+        tier not in {'3', '4', '5'} or not isinstance(order, list) or any(
+            not isinstance(slug, str) or slug not in expected_slugs or ratings.get(slug) != int(tier)
+            for slug in order
+        ) or len(set(order)) != len(order)
+        for tier, order in editorial_order.items()
+    ):
+        raise ValueError('Editorial order must list distinct catalogue slugs within their own star tier.')
+    priority = {slug: len(order) - i for order in editorial_order.values() for i, slug in enumerate(order)}
+    top_priority = max(priority.values(), default=0)
+    priority.update({slug: top_priority + len(most_significant) - i for i, slug in enumerate(most_significant)})
     area_by_name = {}
     records = []
 
@@ -719,7 +730,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                  f'<span aria-hidden="true">{"★"*rating}{"☆"*(5-rating)}</span></span>'
                  if rating else '<span class="catalogue-unrated">Not rated</span>')
         rank = priority.get(slug, 0)
-        distinction = '<span class="catalogue-distinction">Most significant</span>' if rank else ''
+        distinction = '<span class="catalogue-distinction">Most significant</span>' if slug in most_significant else ''
         stamp = int(moment.timestamp()) if moment else 0
         records.append((stamp, f'<article id="{ESC(slug)}" class="entry" data-note data-area="{ESC(key)}" '
                         f'data-posted="{stamp}" data-significance="{rating}" data-priority="{rank}" data-search="{ESC(search)}">'
@@ -898,6 +909,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         '3 major improvement or substantial open question settled; 4 standout advance; '
         '5 answers the exact question stated on Wikipedia. '
         'Four stars are reserved for standout results, not every complete proof. A related or restricted result does not earn five stars. '
+        'Within a star group, results are ordered by editorial significance, with unranked entries ordered by date. '
         'Most significant marks a featured result within the five-star group. '
         'Years in titles refer to the question or an identified variant, not the posting date of the note.</p></details>'
         '<p id="count" role="status"></p></div>'

@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const bs=[
   {name:'New geometry', area:'convex-geometry', posted:'500', significance:'2', search:'body'},
   {name:'Erdős–Rényi', area:'number-theory', posted:'400', significance:'3', search:'prime'},
-  {name:'Old geometry', area:'convex-geometry', posted:'300', significance:'3', search:'polytope'},
+  {name:'Old geometry', area:'convex-geometry', posted:'300', significance:'3', priority:'1', search:'polytope'},
   {name:'Newer unrated',area:'number-theory',posted:'600',significance:'0',search:''},
   {name:'Rudin',area:'number-theory',posted:'200',significance:'5',priority:'2',search:'square'},
   {name:'Skolem',area:'number-theory',posted:'190',significance:'5',priority:'1',search:'recurrences'},
@@ -39,7 +39,7 @@ field.value='does not exist';field.events.input();
 assert.equal(empty.hidden,false); assert.equal(count.textContent,'0 of 8 entries');
 field.value='';field.events.input();
 tools.events.click({target:{closest(){return filters[0];}}});
-assert.deepEqual(visible(),['Rudin','Skolem','Another five-star note','Erdős–Rényi','Old geometry','Equal chronology','New geometry','Newer unrated']);
+assert.deepEqual(visible(),['Rudin','Skolem','Another five-star note','Old geometry','Erdős–Rényi','Equal chronology','New geometry','Newer unrated']);
 order.value='newest';order.events.change();
 assert.deepEqual(visible(),['Another five-star note','Newer unrated','New geometry','Erdős–Rényi','Old geometry','Equal chronology','Rudin','Skolem']);
 catalogue.events.click({target:{closest(){return {dataset:{cardArea:'convex-geometry'}};}}});
