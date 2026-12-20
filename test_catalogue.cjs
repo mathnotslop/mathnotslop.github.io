@@ -7,7 +7,9 @@ const bs=[
   {name:'Erdős–Rényi', area:'number-theory', posted:'400', significance:'3', search:'prime'},
   {name:'Old geometry', area:'convex-geometry', posted:'300', significance:'3', search:'polytope'},
   {name:'Newer unrated',area:'number-theory',posted:'600',significance:'0',search:''},
-  {name:'Rudin',area:'number-theory',posted:'200',significance:'4',search:'square'},
+  {name:'Rudin',area:'number-theory',posted:'200',significance:'5',priority:'2',search:'square'},
+  {name:'Skolem',area:'number-theory',posted:'190',significance:'5',priority:'1',search:'recurrences'},
+  {name:'Another five-star note',area:'number-theory',posted:'700',significance:'5',search:''},
   {name:'Equal chronology',area:'convex-geometry',posted:'300',significance:'3',search:'also polytope'}
 ];
 const cards=bs.map(({name,...dataset})=>({textContent:name,dataset,hidden:false}));
@@ -26,7 +28,7 @@ const location={get href(){return route;}};
 const history={state:null,replaceState(_,__,next){route=next.href;}};
 vm.runInNewContext(fs.readFileSync('catalogue.js','utf8'),{URL,document,location,history});
 const visible=()=>shown.filter(c=>!c.hidden).map(c=>c.textContent);
-assert.deepEqual(visible(),['Rudin','Erdős–Rényi','Newer unrated']);
+assert.deepEqual(visible(),['Rudin','Skolem','Another five-star note','Erdős–Rényi','Newer unrated']);
 assert.equal(filters[1]['aria-pressed'],'true');
 assert.equal(tools.hidden,false);
 field.value='erdos';
@@ -34,12 +36,12 @@ field.events.input();
 assert.deepEqual(visible(),['Erdős–Rényi']);
 assert.ok(route.includes('utm=x')&&route.includes('q=erdos'));
 field.value='does not exist';field.events.input();
-assert.equal(empty.hidden,false); assert.equal(count.textContent,'0 of 6 entries');
+assert.equal(empty.hidden,false); assert.equal(count.textContent,'0 of 8 entries');
 field.value='';field.events.input();
 tools.events.click({target:{closest(){return filters[0];}}});
-assert.deepEqual(visible(),['Rudin','Erdős–Rényi','Old geometry','Equal chronology','New geometry','Newer unrated']);
+assert.deepEqual(visible(),['Rudin','Skolem','Another five-star note','Erdős–Rényi','Old geometry','Equal chronology','New geometry','Newer unrated']);
 order.value='newest';order.events.change();
-assert.deepEqual(visible(),['Newer unrated','New geometry','Erdős–Rényi','Old geometry','Equal chronology','Rudin']);
+assert.deepEqual(visible(),['Another five-star note','Newer unrated','New geometry','Erdős–Rényi','Old geometry','Equal chronology','Rudin','Skolem']);
 catalogue.events.click({target:{closest(){return {dataset:{cardArea:'convex-geometry'}};}}});
 assert.deepEqual(visible(),['New geometry','Old geometry','Equal chronology']);
 assert.equal(filters[2].focused,true);

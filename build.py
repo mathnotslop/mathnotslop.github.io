@@ -696,6 +696,13 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     ratings = config['ratings']
     if not isinstance(ratings, dict) or any(type(v) is not int or not 1 <= v <= 5 for v in ratings.values()):
         raise ValueError('Significance ratings must be integers between 1 and 5.')
+    most_significant = config.get('most_significant', [])
+    if (not isinstance(most_significant, list)
+            or any(not isinstance(slug, str) or slug not in expected_slugs or ratings.get(slug) != 5
+                   for slug in most_significant)
+            or len(set(most_significant)) != len(most_significant)):
+        raise ValueError('Most significant entries must be distinct five-star catalogue slugs.')
+    priority = {slug: len(most_significant) - i for i, slug in enumerate(most_significant)}
     area_by_name = {}
     records = []
 
@@ -711,12 +718,14 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         stars = (f'<span class="catalogue-stars" role="img" aria-label="Significance {rating} out of 5">'
                  f'<span aria-hidden="true">{"★"*rating}{"☆"*(5-rating)}</span></span>'
                  if rating else '<span class="catalogue-unrated">Not rated</span>')
+        rank = priority.get(slug, 0)
+        distinction = '<span class="catalogue-distinction">Most significant</span>' if rank else ''
         stamp = int(moment.timestamp()) if moment else 0
         records.append((stamp, f'<article id="{ESC(slug)}" class="entry" data-note data-area="{ESC(key)}" '
-                        f'data-posted="{stamp}" data-significance="{rating}" data-search="{ESC(search)}">'
+                        f'data-posted="{stamp}" data-significance="{rating}" data-priority="{rank}" data-search="{ESC(search)}">'
                         f'<div class="entry-content"><h3>{title}</h3><div class="catalogue-meta">{result_badge(kind)}{date}'
                         f'<button class="catalogue-topic" type="button" data-card-area="{ESC(key)}" '
-                        f'aria-label="Filter by {ESC(area)}">{ESC(area)}</button>{stars}</div>'
+                        f'aria-label="Filter by {ESC(area)}">{ESC(area)}</button>{stars}{distinction}</div>'
                         f'<div class="entry-text">{labelled_card_text(question, "Question")}{labelled_card_text(answer, "Answer")}'
                         +(f'<div class="entry-scope">{notes}</div>' if notes else '')
                         +announced_dependency(slug)+'</div></div>'
@@ -889,6 +898,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         '3 major improvement or substantial open question settled; 4 standout advance; '
         '5 answers the exact question stated on Wikipedia. '
         'Four stars are reserved for standout results, not every complete proof. A related or restricted result does not earn five stars. '
+        'Most significant marks a featured result within the five-star group. '
         'Years in titles refer to the question or an identified variant, not the posting date of the note.</p></details>'
         '<p id="count" role="status"></p></div>'
     )

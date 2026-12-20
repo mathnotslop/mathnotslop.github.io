@@ -9,7 +9,7 @@ const areaFilters = [...tools.querySelectorAll('[data-filter-area]')];
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) => ({
   node, index, area: node.dataset.area,
-  time: Number(node.dataset.posted), stars: Number(node.dataset.significance),
+  time: Number(node.dataset.posted), stars: Number(node.dataset.significance), priority: Number(node.dataset.priority || 0),
   search: normalize(node.textContent + ' ' + node.dataset.search)
 }));
 const params = new URL(location.href).searchParams;
@@ -23,7 +23,7 @@ function update(reorder = false) {
   if (reorder) {
     const ranked = order.value === 'significance';
     for (const r of [...rows].sort((a,b) =>
-      (ranked ? b.stars-a.stars : 0) || b.time-a.time || a.index-b.index)) {
+      (ranked ? ((b.stars-a.stars) || (b.priority-a.priority)) : 0) || b.time-a.time || a.index-b.index)) {
       catalogue.append(r.node);
     }
   }
