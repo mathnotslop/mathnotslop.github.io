@@ -291,7 +291,10 @@
       "polyhedral-shadow-graphs",
       "juillet-markov-order-diamond",
       "levin-peres-hidden-coins",
-      "delcourt-random-regular-bipartite-connectivity"
+      "delcourt-random-regular-bipartite-connectivity",
+      "forti-equivalent-equation-stability",
+      "melzak-lp-minimizer-oscillations",
+      "matejicka-digamma-comparison-thresholds"
     ],
     "4": [
       "auerbach-projective-sections",
@@ -386,7 +389,9 @@
       "granville-quadratic-twist-orbits",
       "mubayi-rodl-box-two-colors",
       "kadets-riemann-limit-realization-ell1",
-      "cilleruelo-granville-crt-short-intervals"
+      "cilleruelo-granville-crt-short-intervals",
+      "cai-devroye-nonfringe-universality",
+      "bondesson-multiplicative-closure"
     ],
     "5": [
       "rudin-from-abc",
@@ -1008,7 +1013,12 @@
     "dawson-continuous-symmetric-nests": 3,
     "moszynska-optimal-isometry-selectors": 3,
     "bokov-yagzhev-equation": 2,
-    "cai-devroye-nonfringe-gaussian": 4
+    "cai-devroye-nonfringe-gaussian": 4,
+    "forti-equivalent-equation-stability": 3,
+    "cai-devroye-nonfringe-universality": 4,
+    "bondesson-multiplicative-closure": 4,
+    "melzak-lp-minimizer-oscillations": 3,
+    "matejicka-digamma-comparison-thresholds": 3
   },
   "preprints": [
     {
@@ -1637,7 +1647,12 @@
     "dawson-continuous-symmetric-nests": "2009",
     "moszynska-optimal-isometry-selectors": "2009",
     "bokov-yagzhev-equation": "2009",
-    "cai-devroye-nonfringe-gaussian": "2016"
+    "cai-devroye-nonfringe-gaussian": "2016",
+    "forti-equivalent-equation-stability": "2009",
+    "cai-devroye-nonfringe-universality": "2016",
+    "bondesson-multiplicative-closure": "2013",
+    "melzak-lp-minimizer-oscillations": "1965",
+    "matejicka-digamma-comparison-thresholds": "2018"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
