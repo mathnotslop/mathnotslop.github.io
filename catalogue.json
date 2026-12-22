@@ -457,7 +457,8 @@
       "isralowitz-generalized-fock-berezin",
       "cfg-a29-roads-on-convex-surfaces",
       "aron-holomorphic-factorization-components",
-      "vu-random-polytope-vertex-monotonicity"
+      "vu-random-polytope-vertex-monotonicity",
+      "beermann-reitzner-eventual-hull-volume-monotonicity"
     ],
     "5": [
       "rudin-from-abc",
@@ -1152,7 +1153,8 @@
     "cfg-a29-roads-on-convex-surfaces": 4,
     "greenspan-no-concyclic-quadruple": 3,
     "aron-holomorphic-factorization-components": 4,
-    "vu-random-polytope-vertex-monotonicity": 4
+    "vu-random-polytope-vertex-monotonicity": 4,
+    "beermann-reitzner-eventual-hull-volume-monotonicity": 4
   },
   "preprints": [
     {
@@ -1854,7 +1856,8 @@
     "cfg-a29-roads-on-convex-surfaces": "1991",
     "greenspan-no-concyclic-quadruple": "1958",
     "aron-holomorphic-factorization-components": "2010",
-    "vu-random-polytope-vertex-monotonicity": "2005"
+    "vu-random-polytope-vertex-monotonicity": "2005",
+    "beermann-reitzner-eventual-hull-volume-monotonicity": "2017"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
