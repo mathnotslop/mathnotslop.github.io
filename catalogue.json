@@ -15,6 +15,10 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "compulsive-gambler-galton-watson",
+      "gmpv-degree-dependent-speedup",
+      "shapiro-hyperbolic-commutant",
+      "west-hub-equality",
       "bci-backward-heat-integrability",
       "sokol-hansen-diffusion-counting-endpoint",
       "wickstead-higher-resolvent-poles",
@@ -216,6 +220,8 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "kostochka-cubic-edge-transitive-diameter",
+      "fair-vertex-to-vertex-pentagons",
       "urrutia-zaks-finite-mirror-shadows",
       "hull-two-vertex-rigid-origami",
       "zalgaller-polyhedral-isodiametric-counterexample",
@@ -699,7 +705,13 @@
     "hull-two-vertex-rigid-origami": 4,
     "bci-backward-heat-integrability": 3,
     "sokol-hansen-diffusion-counting-endpoint": 3,
-    "urrutia-zaks-finite-mirror-shadows": 4
+    "urrutia-zaks-finite-mirror-shadows": 4,
+    "shapiro-hyperbolic-commutant": 3,
+    "compulsive-gambler-galton-watson": 3,
+    "west-hub-equality": 3,
+    "gmpv-degree-dependent-speedup": 3,
+    "fair-vertex-to-vertex-pentagons": 4,
+    "kostochka-cubic-edge-transitive-diameter": 4
   },
   "preprints": [
     {
@@ -1171,7 +1183,13 @@
     "hull-two-vertex-rigid-origami": "2020",
     "bci-backward-heat-integrability": "2010",
     "sokol-hansen-diffusion-counting-endpoint": "2012",
-    "urrutia-zaks-finite-mirror-shadows": "1991"
+    "urrutia-zaks-finite-mirror-shadows": "1991",
+    "shapiro-hyperbolic-commutant": "2012",
+    "compulsive-gambler-galton-watson": "2014",
+    "west-hub-equality": "2007",
+    "gmpv-degree-dependent-speedup": "2011",
+    "fair-vertex-to-vertex-pentagons": "2016",
+    "kostochka-cubic-edge-transitive-diameter": "2009"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
