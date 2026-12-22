@@ -240,9 +240,12 @@
       "dgkm-nonpartitionable-simplicial-ball",
       "continuous-blooming-all-dimensions",
       "egge-mansour-layered-symmetry",
+      "esperet-gimbel-king-orientation-covering",
       "nazarov-shapiro-wat-conjecture",
+      "malrieu-constant-rate-growth-spectrum",
       "nazarathy-finite-buffer-bravo",
       "holroyd-martin-deterministic-connected-allocation",
+      "bousquet-melou-symmetric-excursions",
       "pietsch-hilbert-approximation-numbers",
       "broman-infinite-binomial-gw-ordering",
       "wachtel-strong-ladder-renewal",
@@ -790,7 +793,11 @@
     "egge-mansour-layered-symmetry": 4,
     "nazarathy-finite-buffer-bravo": 4,
     "brannen-symmetric-projection-four-dimensions": 3,
-    "daugavet-thickness-weakly-compact": 2
+    "daugavet-thickness-weakly-compact": 2,
+    "esperet-gimbel-king-orientation-covering": 4,
+    "malrieu-constant-rate-growth-spectrum": 4,
+    "bousquet-melou-symmetric-excursions": 4,
+    "barmak-h-regular-face-posets": 2
   },
   "preprints": [
     {
@@ -1309,7 +1316,11 @@
     "egge-mansour-layered-symmetry": "2003",
     "nazarathy-finite-buffer-bravo": "2009",
     "brannen-symmetric-projection-four-dimensions": "1996",
-    "daugavet-thickness-weakly-compact": "2020"
+    "daugavet-thickness-weakly-compact": "2020",
+    "esperet-gimbel-king-orientation-covering": "2009",
+    "malrieu-constant-rate-growth-spectrum": "2014",
+    "bousquet-melou-symmetric-excursions": "2007",
+    "barmak-h-regular-face-posets": "2011"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
