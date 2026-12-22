@@ -23,6 +23,7 @@
       "horn-connected-caterpillar-twins",
       "edge-only-polytopal-symmetry",
       "gautschi-li-induced-jacobi-orthogonality",
+      "gautschi-leopardi-largest-jacobi-zero",
       "dyakonov-h1-model-trace-counterexample",
       "aydinian-multipart-sperner-classification",
       "keady-robin-complete-monotonicity",
@@ -44,6 +45,7 @@
       "ponnusamy-harmonic-coefficient-threshold",
       "west-hub-equality",
       "langi-koebe-centering-nonunique",
+      "miyoshi-rolski-supermodular-converses",
       "pruss-biased-survival-rearrangement",
       "veeger-conditional-departure-order",
       "bci-backward-heat-integrability",
@@ -253,6 +255,7 @@
     "4": [
       "auerbach-projective-sections",
       "adiprasito-benedetti-tight-not-perfect",
+      "cap-and-two-section-nonuniqueness",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
       "inscribed-cyclic-polytope-volume-and-symmetry",
       "grassmann-angle-orbit-nonconvexity",
@@ -897,7 +900,10 @@
     "zalgaller-open-sphere-inspection": 2,
     "zalgaller-polyhedral-isodiametric-counterexample": 4,
     "zero-radius-forest-singletons": 3,
-    "ziegler-nonprescribable-cube-facet": 3
+    "ziegler-nonprescribable-cube-facet": 3,
+    "cap-and-two-section-nonuniqueness": 4,
+    "gautschi-leopardi-largest-jacobi-zero": 3,
+    "miyoshi-rolski-supermodular-converses": 3
   },
   "preprints": [
     {
@@ -1470,7 +1476,10 @@
     "zalgaller-open-sphere-inspection": "1992",
     "zalgaller-polyhedral-isodiametric-counterexample": "2009",
     "zero-radius-forest-singletons": "2020",
-    "ziegler-nonprescribable-cube-facet": "1995"
+    "ziegler-nonprescribable-cube-facet": "1995",
+    "cap-and-two-section-nonuniqueness": "2015",
+    "gautschi-leopardi-largest-jacobi-zero": "2007",
+    "miyoshi-rolski-supermodular-converses": "2004"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
