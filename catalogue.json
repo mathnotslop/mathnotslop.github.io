@@ -4,9 +4,6 @@
     "skolem-effective-vojta"
   ],
   "within_tier_order": {
-    "2": [
-      "bokov-yagzhev-equation"
-    ],
     "3": [
       "koldobsky-discrete-slicing-linear",
       "borg-cross-intersecting-hereditary",
