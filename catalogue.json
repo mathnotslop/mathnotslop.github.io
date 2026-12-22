@@ -312,7 +312,11 @@
       "fochi-viola-equal-norm-condition",
       "melzak-no-planar-monotone-contraction",
       "samanmit-panyanak-ishikawa-trees",
-      "llorens-fuster-ptolemy-conjectures"
+      "llorens-fuster-ptolemy-conjectures",
+      "saito-komuro-tanaka-james-nj",
+      "kagan-malinovsky-confidence-length",
+      "cooper-spencer-rotor-local-discrepancy",
+      "cfg-six-similar-conics"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -426,7 +430,9 @@
       "csaki-foldes-revesz-cutpoint-criterion",
       "whitt-multiserver-delay-order",
       "melzak-two-umbilics-constant-width",
-      "aldous-fill-kemeny-mixing-constant"
+      "aldous-fill-kemeny-mixing-constant",
+      "hajek-kania-russo-symmetric-kottman-nonreflexive",
+      "aldous-bandyopadhyay-poisson-cavity-endogeny"
     ],
     "5": [
       "rudin-from-abc",
@@ -1090,7 +1096,13 @@
     "das-glebov-sudakov-tran-colouring-chains": 4,
     "berzunza-janson-crt-distance-profile": 4,
     "berzunza-janson-finite-variance-distance-profile": 3,
-    "erdos-vincze-multifocal-closure": 4
+    "erdos-vincze-multifocal-closure": 4,
+    "saito-komuro-tanaka-james-nj": 3,
+    "kagan-malinovsky-confidence-length": 3,
+    "cooper-spencer-rotor-local-discrepancy": 3,
+    "cfg-six-similar-conics": 3,
+    "hajek-kania-russo-symmetric-kottman-nonreflexive": 4,
+    "aldous-bandyopadhyay-poisson-cavity-endogeny": 4
   },
   "preprints": [
     {
@@ -1761,7 +1773,13 @@
     "das-glebov-sudakov-tran-colouring-chains": "2018",
     "berzunza-janson-crt-distance-profile": "2020",
     "berzunza-janson-finite-variance-distance-profile": "2020",
-    "erdos-vincze-multifocal-closure": "1982"
+    "erdos-vincze-multifocal-closure": "1982",
+    "saito-komuro-tanaka-james-nj": "2018",
+    "kagan-malinovsky-confidence-length": "2012",
+    "cooper-spencer-rotor-local-discrepancy": "2004",
+    "cfg-six-similar-conics": "1991",
+    "hajek-kania-russo-symmetric-kottman-nonreflexive": "2017",
+    "aldous-bandyopadhyay-poisson-cavity-endogeny": "2004"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
