@@ -18,6 +18,9 @@
       "elizalde-mcnamara-lattice-intervals",
       "shende-mazin-monotone-series",
       "glass-cut-rectangle-dissections",
+      "evans-pitman-tang-brownian-span-invariance",
+      "jsv-perron-explosion",
+      "pales-approximate-wright",
       "melzak-simplex-inscription-universality",
       "holroyd-leng-layered-kempe-colouring",
       "kominek-logarithmic-mean-convexity",
@@ -292,6 +295,7 @@
       "lo-wade-centre-of-mass-escape",
       "aldous-hitting-time-dependence",
       "aldous-nonreversible-exponential-hitting",
+      "melzak-inscribed-right-cylinder",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
       "boros-gurvich-meshulam-difference-graphs",
       "inscribed-cyclic-polytope-volume-and-symmetry",
@@ -977,7 +981,11 @@
     "zalgaller-open-sphere-inspection": 2,
     "zalgaller-polyhedral-isodiametric-counterexample": 4,
     "zero-radius-forest-singletons": 3,
-    "ziegler-nonprescribable-cube-facet": 3
+    "ziegler-nonprescribable-cube-facet": 3,
+    "melzak-inscribed-right-cylinder": 4,
+    "jsv-perron-explosion": 3,
+    "pales-approximate-wright": 3,
+    "evans-pitman-tang-brownian-span-invariance": 3
   },
   "preprints": [
     {
@@ -1590,7 +1598,11 @@
     "zalgaller-open-sphere-inspection": "1992",
     "zalgaller-polyhedral-isodiametric-counterexample": "2009",
     "zero-radius-forest-singletons": "2020",
-    "ziegler-nonprescribable-cube-facet": "1995"
+    "ziegler-nonprescribable-cube-facet": "1995",
+    "melzak-inscribed-right-cylinder": "1965",
+    "jsv-perron-explosion": "2018",
+    "pales-approximate-wright": "2001",
+    "evans-pitman-tang-brownian-span-invariance": "2015"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
