@@ -242,8 +242,10 @@
     ],
     "4": [
       "auerbach-projective-sections",
+      "adiprasito-benedetti-tight-not-perfect",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
       "polytope-approximability-not-combinatorial",
+      "milovanovic-gautschi-jacobi-quadrature",
       "dgkm-nonpartitionable-simplicial-ball",
       "addario-berry-janson-mcdiarmid-spread",
       "pozdnyakov-steele-sharp-max-averages",
@@ -825,7 +827,9 @@
     "soltan-local-quadric-rigidity": 4,
     "polytope-approximability-not-combinatorial": 4,
     "addario-berry-janson-mcdiarmid-spread": 4,
-    "develin-sullivant-poupard-bijection": 3
+    "develin-sullivant-poupard-bijection": 3,
+    "adiprasito-benedetti-tight-not-perfect": 4,
+    "milovanovic-gautschi-jacobi-quadrature": 4
   },
   "preprints": [
     {
@@ -1362,7 +1366,9 @@
     "soltan-local-quadric-rigidity": "2012",
     "polytope-approximability-not-combinatorial": "1969",
     "addario-berry-janson-mcdiarmid-spread": "2009 and 2012",
-    "develin-sullivant-poupard-bijection": "2003"
+    "develin-sullivant-poupard-bijection": "2003",
+    "adiprasito-benedetti-tight-not-perfect": "2012",
+    "milovanovic-gautschi-jacobi-quadrature": "1997"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
