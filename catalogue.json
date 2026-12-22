@@ -18,6 +18,9 @@
       "elizalde-mcnamara-lattice-intervals",
       "shende-mazin-monotone-series",
       "glass-cut-rectangle-dissections",
+      "parallel-exponential-likelihood-ratio-threshold",
+      "rodriguez-shining-boundary",
+      "exceptional-toroid-realization-cones",
       "evans-pitman-tang-brownian-span-invariance",
       "jsv-perron-explosion",
       "pales-approximate-wright",
@@ -985,7 +988,10 @@
     "melzak-inscribed-right-cylinder": 4,
     "jsv-perron-explosion": 3,
     "pales-approximate-wright": 3,
-    "evans-pitman-tang-brownian-span-invariance": 3
+    "evans-pitman-tang-brownian-span-invariance": 3,
+    "rodriguez-shining-boundary": 3,
+    "exceptional-toroid-realization-cones": 3,
+    "parallel-exponential-likelihood-ratio-threshold": 3
   },
   "preprints": [
     {
@@ -1602,7 +1608,10 @@
     "melzak-inscribed-right-cylinder": "1965",
     "jsv-perron-explosion": "2018",
     "pales-approximate-wright": "2001",
-    "evans-pitman-tang-brownian-span-invariance": "2015"
+    "evans-pitman-tang-brownian-span-invariance": "2015",
+    "rodriguez-shining-boundary": "1997",
+    "exceptional-toroid-realization-cones": "2006",
+    "parallel-exponential-likelihood-ratio-threshold": "2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
