@@ -318,7 +318,11 @@
       "cooper-spencer-rotor-local-discrepancy",
       "cfg-six-similar-conics",
       "agler-stankus-dirichlet-wiener-hopf",
-      "supercritical-cheeger-distinct-volumes"
+      "supercritical-cheeger-distinct-volumes",
+      "bandura-skaskiv-basis-directional-index",
+      "favorov-directional-index-sampling",
+      "wong-pointed-absolute-retract",
+      "motzkin-finite-object-visibility"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -437,7 +441,9 @@
       "aldous-bandyopadhyay-poisson-cavity-endogeny",
       "pitman-tang-extreme-order-sharp-tv",
       "convex-planar-generalized-cheeger",
-      "aurzada-baumgarten-ou-persistence"
+      "aurzada-baumgarten-ou-persistence",
+      "foss-ergodic-queue-total-variation",
+      "planar-grid-torus-idla-dispersion"
     ],
     "5": [
       "rudin-from-abc",
@@ -1112,7 +1118,13 @@
     "pitman-tang-extreme-order-sharp-tv": 4,
     "convex-planar-generalized-cheeger": 4,
     "supercritical-cheeger-distinct-volumes": 3,
-    "aurzada-baumgarten-ou-persistence": 4
+    "aurzada-baumgarten-ou-persistence": 4,
+    "bandura-skaskiv-basis-directional-index": 3,
+    "favorov-directional-index-sampling": 3,
+    "foss-ergodic-queue-total-variation": 4,
+    "wong-pointed-absolute-retract": 3,
+    "motzkin-finite-object-visibility": 3,
+    "planar-grid-torus-idla-dispersion": 4
   },
   "preprints": [
     {
@@ -1794,7 +1806,13 @@
     "pitman-tang-extreme-order-sharp-tv": "2021",
     "convex-planar-generalized-cheeger": "1991",
     "supercritical-cheeger-distinct-volumes": "2022",
-    "aurzada-baumgarten-ou-persistence": "2011"
+    "aurzada-baumgarten-ou-persistence": "2011",
+    "bandura-skaskiv-basis-directional-index": "2015",
+    "favorov-directional-index-sampling": "2008",
+    "foss-ergodic-queue-total-variation": "2009",
+    "wong-pointed-absolute-retract": "1977",
+    "motzkin-finite-object-visibility": "1991",
+    "planar-grid-torus-idla-dispersion": "2018"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
