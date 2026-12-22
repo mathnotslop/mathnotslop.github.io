@@ -40,6 +40,9 @@
       "collective-real-hi-isometries",
       "kelly-sadun-well-balanced-cohomology",
       "julien-tiling-complexity-cohomology",
+      "atkinson-rigid-permutations",
+      "fair-hexagonal-tiling",
+      "huillet-mohle-moran-fluctuations",
       "stationary-determinantal-reconstruction",
       "busemann-self-area-counterexample",
       "wreath-product-hamilton-decomposition",
@@ -82,6 +85,9 @@
       "shifted-elliptic-primitive-divisors",
       "unconditional-basis-without-property-k",
       "dilworth-girardi-dinfty-l1",
+      "aldous-fill-antivoter-variance",
+      "kruger-disjoint-maximum-independent-sets",
+      "joret-high-boxicity-subgraphs",
       "sofi-summability-ranges-all-finite-p",
       "sofi-frechet-integration-range",
       "sofi-exact-total-subrange",
@@ -634,7 +640,13 @@
     "levin-peres-hidden-coins": 3,
     "delcourt-random-regular-bipartite-connectivity": 3,
     "loewner-centroidal-sections": 4,
-    "auerbach-projective-sections": 4
+    "auerbach-projective-sections": 4,
+    "aldous-fill-antivoter-variance": 3,
+    "huillet-mohle-moran-fluctuations": 3,
+    "kruger-disjoint-maximum-independent-sets": 3,
+    "joret-high-boxicity-subgraphs": 3,
+    "atkinson-rigid-permutations": 3,
+    "fair-hexagonal-tiling": 3
   },
   "preprints": [
     {
@@ -1073,7 +1085,13 @@
     "levin-peres-hidden-coins": "2003",
     "delcourt-random-regular-bipartite-connectivity": "2017",
     "loewner-centroidal-sections": "1965",
-    "auerbach-projective-sections": "1935"
+    "auerbach-projective-sections": "1935",
+    "aldous-fill-antivoter-variance": "1994",
+    "huillet-mohle-moran-fluctuations": "2009",
+    "kruger-disjoint-maximum-independent-sets": "2015",
+    "joret-high-boxicity-subgraphs": "2018",
+    "atkinson-rigid-permutations": "2007",
+    "fair-hexagonal-tiling": "2022"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
