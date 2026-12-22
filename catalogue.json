@@ -15,6 +15,9 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "holub-xiong-dominating-closed-trails",
+      "finite-choice-projection-threshold",
+      "peris-disjoint-ergodic-operators",
       "compulsive-gambler-galton-watson",
       "gmpv-degree-dependent-speedup",
       "shapiro-hyperbolic-commutant",
@@ -220,6 +223,7 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "pekoz-rollin-ross-urn-fixed-point",
       "kostochka-cubic-edge-transitive-diameter",
       "fair-vertex-to-vertex-pentagons",
       "urrutia-zaks-finite-mirror-shadows",
@@ -711,7 +715,11 @@
     "west-hub-equality": 3,
     "gmpv-degree-dependent-speedup": 3,
     "fair-vertex-to-vertex-pentagons": 4,
-    "kostochka-cubic-edge-transitive-diameter": 4
+    "kostochka-cubic-edge-transitive-diameter": 4,
+    "pekoz-rollin-ross-urn-fixed-point": 4,
+    "peris-disjoint-ergodic-operators": 3,
+    "finite-choice-projection-threshold": 3,
+    "holub-xiong-dominating-closed-trails": 3
   },
   "preprints": [
     {
@@ -1189,7 +1197,11 @@
     "west-hub-equality": "2007",
     "gmpv-degree-dependent-speedup": "2011",
     "fair-vertex-to-vertex-pentagons": "2016",
-    "kostochka-cubic-edge-transitive-diameter": "2009"
+    "kostochka-cubic-edge-transitive-diameter": "2009",
+    "pekoz-rollin-ross-urn-fixed-point": "2016",
+    "peris-disjoint-ergodic-operators": "2006",
+    "finite-choice-projection-threshold": "2024",
+    "holub-xiong-dominating-closed-trails": "2008"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
