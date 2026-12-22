@@ -15,6 +15,9 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "horn-connected-caterpillar-twins",
+      "dyakonov-h1-model-trace-counterexample",
+      "aydinian-multipart-sperner-classification",
       "keady-robin-complete-monotonicity",
       "gupta-osogami-markov-krein-counterexamples",
       "katsnelson-fourier-mellin-endpoint",
@@ -226,6 +229,8 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "wachtel-strong-ladder-renewal",
+      "alexandrov-flat-folding-characterization",
       "glynn-whitt-converse-random-index",
       "larman-point-conjecture-counterexample",
       "pekoz-rollin-ross-urn-fixed-point",
@@ -729,7 +734,12 @@
     "keady-robin-complete-monotonicity": 3,
     "glynn-whitt-converse-random-index": 4,
     "larman-point-conjecture-counterexample": 4,
-    "katsnelson-fourier-mellin-endpoint": 3
+    "katsnelson-fourier-mellin-endpoint": 3,
+    "horn-connected-caterpillar-twins": 3,
+    "wachtel-strong-ladder-renewal": 4,
+    "alexandrov-flat-folding-characterization": 4,
+    "dyakonov-h1-model-trace-counterexample": 3,
+    "aydinian-multipart-sperner-classification": 3
   },
   "preprints": [
     {
@@ -1216,7 +1226,12 @@
     "keady-robin-complete-monotonicity": "2017",
     "glynn-whitt-converse-random-index": "2002",
     "larman-point-conjecture-counterexample": "2023",
-    "katsnelson-fourier-mellin-endpoint": "2012"
+    "katsnelson-fourier-mellin-endpoint": "2012",
+    "horn-connected-caterpillar-twins": "2012",
+    "wachtel-strong-ladder-renewal": "2010",
+    "alexandrov-flat-folding-characterization": "2002",
+    "dyakonov-h1-model-trace-counterexample": "2018",
+    "aydinian-multipart-sperner-classification": "2011"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
