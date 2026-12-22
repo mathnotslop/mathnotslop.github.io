@@ -15,6 +15,12 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "alexandersson-ferrers-weighted-bijection",
+      "callan-jelinek-mansour-inversion-triples-110",
+      "lee-balanced-quiver-mutation",
+      "edwards-low-boundary-sets",
+      "burton-bradley-finite-tail-field",
+      "kadets-wiener-modulus-support-density",
       "mixon-positive-definite-extension",
       "volkov-positive-profinite-theory",
       "waldschmidt-abelian-logarithms-counterexample",
@@ -195,8 +201,9 @@
       "delcourt-random-regular-bipartite-connectivity"
     ],
     "4": [
-      "duchi-noncommutative-amgm",
       "auerbach-projective-sections",
+      "continuous-blooming-all-dimensions",
+      "nazarov-shapiro-wat-conjecture",
       "loewner-centroidal-sections",
       "jesmanowicz-conjecture",
       "word-representable-obstructions",
@@ -651,10 +658,18 @@
     "joret-high-boxicity-subgraphs": 3,
     "atkinson-rigid-permutations": 3,
     "fair-hexagonal-tiling": 3,
-    "duchi-noncommutative-amgm": 4,
+    "duchi-noncommutative-amgm": 2,
     "ziegler-nonprescribable-cube-facet": 3,
     "perarnau-rainbow-perfect-matching": 3,
-    "pemantle-time-dependent-urn-atoms": 3
+    "pemantle-time-dependent-urn-atoms": 3,
+    "continuous-blooming-all-dimensions": 4,
+    "nazarov-shapiro-wat-conjecture": 4,
+    "alexandersson-ferrers-weighted-bijection": 3,
+    "callan-jelinek-mansour-inversion-triples-110": 3,
+    "lee-balanced-quiver-mutation": 3,
+    "edwards-low-boundary-sets": 3,
+    "burton-bradley-finite-tail-field": 3,
+    "kadets-wiener-modulus-support-density": 3
   },
   "preprints": [
     {
@@ -1103,7 +1118,15 @@
     "duchi-noncommutative-amgm": "2012",
     "ziegler-nonprescribable-cube-facet": "1995",
     "perarnau-rainbow-perfect-matching": "2016",
-    "pemantle-time-dependent-urn-atoms": "1990"
+    "pemantle-time-dependent-urn-atoms": "1990",
+    "continuous-blooming-all-dimensions": "2003",
+    "nazarov-shapiro-wat-conjecture": "2005",
+    "alexandersson-ferrers-weighted-bijection": "2018",
+    "callan-jelinek-mansour-inversion-triples-110": "2023",
+    "lee-balanced-quiver-mutation": "2015",
+    "edwards-low-boundary-sets": "2015",
+    "burton-bradley-finite-tail-field": "2005",
+    "kadets-wiener-modulus-support-density": "2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
