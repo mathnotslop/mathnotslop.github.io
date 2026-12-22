@@ -322,7 +322,10 @@
       "bandura-skaskiv-basis-directional-index",
       "favorov-directional-index-sampling",
       "wong-pointed-absolute-retract",
-      "motzkin-finite-object-visibility"
+      "motzkin-finite-object-visibility",
+      "synge-poncelet-no-elementary-formula",
+      "banakh-valov-kdim-factor",
+      "galway-embeddability-bottleneck"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -443,7 +446,9 @@
       "convex-planar-generalized-cheeger",
       "aurzada-baumgarten-ou-persistence",
       "foss-ergodic-queue-total-variation",
-      "planar-grid-torus-idla-dispersion"
+      "planar-grid-torus-idla-dispersion",
+      "pitman-tang-wiener-capacities",
+      "belloni-horstmann-kawohl-cone-apex"
     ],
     "5": [
       "rudin-from-abc",
@@ -1124,7 +1129,12 @@
     "foss-ergodic-queue-total-variation": 4,
     "wong-pointed-absolute-retract": 3,
     "motzkin-finite-object-visibility": 3,
-    "planar-grid-torus-idla-dispersion": 4
+    "planar-grid-torus-idla-dispersion": 4,
+    "synge-poncelet-no-elementary-formula": 3,
+    "banakh-valov-kdim-factor": 3,
+    "pitman-tang-wiener-capacities": 4,
+    "belloni-horstmann-kawohl-cone-apex": 4,
+    "galway-embeddability-bottleneck": 3
   },
   "preprints": [
     {
@@ -1812,7 +1822,12 @@
     "foss-ergodic-queue-total-variation": "2009",
     "wong-pointed-absolute-retract": "1977",
     "motzkin-finite-object-visibility": "1991",
-    "planar-grid-torus-idla-dispersion": "2018"
+    "planar-grid-torus-idla-dispersion": "2018",
+    "synge-poncelet-no-elementary-formula": "1991; earlier formulation: 1985",
+    "banakh-valov-kdim-factor": "2007",
+    "pitman-tang-wiener-capacities": "2014",
+    "belloni-horstmann-kawohl-cone-apex": "2006",
+    "galway-embeddability-bottleneck": "2007; earlier attribution: 2000"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
