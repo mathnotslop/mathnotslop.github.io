@@ -15,6 +15,8 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "bci-backward-heat-integrability",
+      "sokol-hansen-diffusion-counting-endpoint",
       "wickstead-higher-resolvent-poles",
       "caro-random-graph-repetition",
       "benkner-wagner-unordered-fringe-constants",
@@ -214,6 +216,7 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "urrutia-zaks-finite-mirror-shadows",
       "hull-two-vertex-rigid-origami",
       "zalgaller-polyhedral-isodiametric-counterexample",
       "loewner-centroidal-sections",
@@ -693,7 +696,10 @@
     "wickstead-higher-resolvent-poles": 3,
     "caro-random-graph-repetition": 3,
     "benkner-wagner-unordered-fringe-constants": 3,
-    "hull-two-vertex-rigid-origami": 4
+    "hull-two-vertex-rigid-origami": 4,
+    "bci-backward-heat-integrability": 3,
+    "sokol-hansen-diffusion-counting-endpoint": 3,
+    "urrutia-zaks-finite-mirror-shadows": 4
   },
   "preprints": [
     {
@@ -1162,7 +1168,10 @@
     "wickstead-higher-resolvent-poles": "2014",
     "caro-random-graph-repetition": "2007",
     "benkner-wagner-unordered-fringe-constants": "2020",
-    "hull-two-vertex-rigid-origami": "2020"
+    "hull-two-vertex-rigid-origami": "2020",
+    "bci-backward-heat-integrability": "2010",
+    "sokol-hansen-diffusion-counting-endpoint": "2012",
+    "urrutia-zaks-finite-mirror-shadows": "1991"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
