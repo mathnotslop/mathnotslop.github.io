@@ -325,7 +325,9 @@
       "motzkin-finite-object-visibility",
       "synge-poncelet-no-elementary-formula",
       "banakh-valov-kdim-factor",
-      "galway-embeddability-bottleneck"
+      "galway-embeddability-bottleneck",
+      "ricceri-critical-growth-path-connectedness",
+      "donnart-simon-ar-persistence-moments"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -448,7 +450,11 @@
       "foss-ergodic-queue-total-variation",
       "planar-grid-torus-idla-dispersion",
       "pitman-tang-wiener-capacities",
-      "belloni-horstmann-kawohl-cone-apex"
+      "belloni-horstmann-kawohl-cone-apex",
+      "banakh-cauty-zarichnyi-hyperspace-uniform-retract",
+      "baumgarten-polynomial-weight-persistence",
+      "isralowitz-generalized-fock-berezin",
+      "cfg-a29-roads-on-convex-surfaces"
     ],
     "5": [
       "rudin-from-abc",
@@ -1134,7 +1140,13 @@
     "banakh-valov-kdim-factor": 3,
     "pitman-tang-wiener-capacities": 4,
     "belloni-horstmann-kawohl-cone-apex": 4,
-    "galway-embeddability-bottleneck": 3
+    "galway-embeddability-bottleneck": 3,
+    "banakh-cauty-zarichnyi-hyperspace-uniform-retract": 4,
+    "ricceri-critical-growth-path-connectedness": 3,
+    "baumgarten-polynomial-weight-persistence": 4,
+    "isralowitz-generalized-fock-berezin": 4,
+    "donnart-simon-ar-persistence-moments": 3,
+    "cfg-a29-roads-on-convex-surfaces": 4
   },
   "preprints": [
     {
@@ -1823,11 +1835,17 @@
     "wong-pointed-absolute-retract": "1977",
     "motzkin-finite-object-visibility": "1991",
     "planar-grid-torus-idla-dispersion": "2018",
-    "synge-poncelet-no-elementary-formula": "1991; earlier formulation: 1985",
+    "synge-poncelet-no-elementary-formula": "1991",
     "banakh-valov-kdim-factor": "2007",
     "pitman-tang-wiener-capacities": "2014",
     "belloni-horstmann-kawohl-cone-apex": "2006",
-    "galway-embeddability-bottleneck": "2007; earlier attribution: 2000"
+    "galway-embeddability-bottleneck": "2007",
+    "banakh-cauty-zarichnyi-hyperspace-uniform-retract": "2007",
+    "ricceri-critical-growth-path-connectedness": "2004",
+    "baumgarten-polynomial-weight-persistence": "2013",
+    "isralowitz-generalized-fock-berezin": "2013",
+    "donnart-simon-ar-persistence-moments": "2025",
+    "cfg-a29-roads-on-convex-surfaces": "1991"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
