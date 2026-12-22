@@ -14,6 +14,7 @@
       "arbitrary-recurrence-perfect-powers",
       "kim-tensor-f-hyponormal",
       "finite-dependence-not-fiid",
+      "brannen-symmetric-projection-four-dimensions",
       "mader-clique-critical-counterexample",
       "brunner-abel-collocation-stability",
       "shephard-equiprojective-construction",
@@ -236,8 +237,11 @@
     ],
     "4": [
       "auerbach-projective-sections",
+      "dgkm-nonpartitionable-simplicial-ball",
       "continuous-blooming-all-dimensions",
+      "egge-mansour-layered-symmetry",
       "nazarov-shapiro-wat-conjecture",
+      "nazarathy-finite-buffer-bravo",
       "holroyd-martin-deterministic-connected-allocation",
       "pietsch-hilbert-approximation-numbers",
       "broman-infinite-binomial-gw-ordering",
@@ -781,7 +785,12 @@
     "ziegler-nonprescribable-cube-facet": 3,
     "murai-nevo-topological-stacked-filling": 4,
     "hersh-eulerian-regular-cw": 4,
-    "kim-tensor-f-hyponormal": 3
+    "kim-tensor-f-hyponormal": 3,
+    "dgkm-nonpartitionable-simplicial-ball": 4,
+    "egge-mansour-layered-symmetry": 4,
+    "nazarathy-finite-buffer-bravo": 4,
+    "brannen-symmetric-projection-four-dimensions": 3,
+    "daugavet-thickness-weakly-compact": 2
   },
   "preprints": [
     {
@@ -1295,7 +1304,12 @@
     "ziegler-nonprescribable-cube-facet": "1995",
     "murai-nevo-topological-stacked-filling": "2012",
     "hersh-eulerian-regular-cw": "2007",
-    "kim-tensor-f-hyponormal": "2010"
+    "kim-tensor-f-hyponormal": "2010",
+    "dgkm-nonpartitionable-simplicial-ball": "2015",
+    "egge-mansour-layered-symmetry": "2003",
+    "nazarathy-finite-buffer-bravo": "2009",
+    "brannen-symmetric-projection-four-dimensions": "1996",
+    "daugavet-thickness-weakly-compact": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
