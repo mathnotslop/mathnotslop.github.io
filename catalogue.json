@@ -182,9 +182,12 @@
       "yancey-defective-thickness",
       "polyhedral-shadow-graphs",
       "juillet-markov-order-diamond",
-      "levin-peres-hidden-coins"
+      "levin-peres-hidden-coins",
+      "delcourt-random-regular-bipartite-connectivity"
     ],
     "4": [
+      "auerbach-projective-sections",
+      "loewner-centroidal-sections",
       "jesmanowicz-conjecture",
       "word-representable-obstructions",
       "erdos-howorka-distance-critical",
@@ -628,7 +631,10 @@
     "yancey-defective-thickness": 3,
     "polyhedral-shadow-graphs": 3,
     "juillet-markov-order-diamond": 3,
-    "levin-peres-hidden-coins": 3
+    "levin-peres-hidden-coins": 3,
+    "delcourt-random-regular-bipartite-connectivity": 3,
+    "loewner-centroidal-sections": 4,
+    "auerbach-projective-sections": 4
   },
   "preprints": [
     {
@@ -1064,7 +1070,10 @@
     "yancey-defective-thickness": "2012",
     "juillet-markov-order-diamond": "2016",
     "polyhedral-shadow-graphs": "2011",
-    "levin-peres-hidden-coins": "2003"
+    "levin-peres-hidden-coins": "2003",
+    "delcourt-random-regular-bipartite-connectivity": "2017",
+    "loewner-centroidal-sections": "1965",
+    "auerbach-projective-sections": "1935"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
