@@ -18,6 +18,7 @@
       "elizalde-mcnamara-lattice-intervals",
       "shende-mazin-monotone-series",
       "glass-cut-rectangle-dissections",
+      "pales-dimensional-approximate-convexity",
       "parallel-exponential-likelihood-ratio-threshold",
       "rodriguez-shining-boundary",
       "exceptional-toroid-realization-cones",
@@ -299,6 +300,9 @@
       "aldous-hitting-time-dependence",
       "aldous-nonreversible-exponential-hitting",
       "melzak-inscribed-right-cylinder",
+      "cohen-random-evolution-variance",
+      "athreya-lattice-likelihood-powers",
+      "keller-perles-borel-visibility",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
       "boros-gurvich-meshulam-difference-graphs",
       "inscribed-cyclic-polytope-volume-and-symmetry",
@@ -991,7 +995,11 @@
     "evans-pitman-tang-brownian-span-invariance": 3,
     "rodriguez-shining-boundary": 3,
     "exceptional-toroid-realization-cones": 3,
-    "parallel-exponential-likelihood-ratio-threshold": 3
+    "parallel-exponential-likelihood-ratio-threshold": 3,
+    "cohen-random-evolution-variance": 4,
+    "keller-perles-borel-visibility": 4,
+    "pales-dimensional-approximate-convexity": 3,
+    "athreya-lattice-likelihood-powers": 4
   },
   "preprints": [
     {
@@ -1611,7 +1619,11 @@
     "evans-pitman-tang-brownian-span-invariance": "2015",
     "rodriguez-shining-boundary": "1997",
     "exceptional-toroid-realization-cones": "2006",
-    "parallel-exponential-likelihood-ratio-threshold": "2019"
+    "parallel-exponential-likelihood-ratio-threshold": "2019",
+    "cohen-random-evolution-variance": "1984",
+    "keller-perles-borel-visibility": "2020",
+    "pales-dimensional-approximate-convexity": "2002",
+    "athreya-lattice-likelihood-powers": "2018"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
