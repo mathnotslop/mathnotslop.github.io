@@ -294,7 +294,8 @@
       "delcourt-random-regular-bipartite-connectivity",
       "forti-equivalent-equation-stability",
       "melzak-lp-minimizer-oscillations",
-      "matejicka-digamma-comparison-thresholds"
+      "matejicka-digamma-comparison-thresholds",
+      "galway-compact-open-fsigma-universal"
     ],
     "4": [
       "auerbach-projective-sections",
@@ -391,7 +392,10 @@
       "kadets-riemann-limit-realization-ell1",
       "cilleruelo-granville-crt-short-intervals",
       "cai-devroye-nonfringe-universality",
-      "bondesson-multiplicative-closure"
+      "bondesson-multiplicative-closure",
+      "csaki-foldes-revesz-cutpoint-criterion",
+      "whitt-multiserver-delay-order",
+      "melzak-two-umbilics-constant-width"
     ],
     "5": [
       "rudin-from-abc",
@@ -1018,7 +1022,11 @@
     "cai-devroye-nonfringe-universality": 4,
     "bondesson-multiplicative-closure": 4,
     "melzak-lp-minimizer-oscillations": 3,
-    "matejicka-digamma-comparison-thresholds": 3
+    "matejicka-digamma-comparison-thresholds": 3,
+    "galway-compact-open-fsigma-universal": 3,
+    "csaki-foldes-revesz-cutpoint-criterion": 4,
+    "whitt-multiserver-delay-order": 4,
+    "melzak-two-umbilics-constant-width": 4
   },
   "preprints": [
     {
@@ -1652,7 +1660,11 @@
     "cai-devroye-nonfringe-universality": "2016",
     "bondesson-multiplicative-closure": "2013",
     "melzak-lp-minimizer-oscillations": "1965",
-    "matejicka-digamma-comparison-thresholds": "2018"
+    "matejicka-digamma-comparison-thresholds": "2018",
+    "galway-compact-open-fsigma-universal": "2007",
+    "csaki-foldes-revesz-cutpoint-criterion": "2008",
+    "whitt-multiserver-delay-order": "1983",
+    "melzak-two-umbilics-constant-width": "1965"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
