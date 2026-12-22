@@ -14,14 +14,17 @@
       "arbitrary-recurrence-perfect-powers",
       "kim-tensor-f-hyponormal",
       "finite-dependence-not-fiid",
+      "chartrand-planar-tone-colorings",
       "brannen-symmetric-projection-four-dimensions",
       "unlocking-closed-six-square-chain",
+      "hempel-greedy-curve-complex-counterexample",
       "mader-clique-critical-counterexample",
       "brunner-abel-collocation-stability",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
       "horn-connected-caterpillar-twins",
       "edge-only-polytopal-symmetry",
+      "lubinsky-weighted-rational-radii",
       "gautschi-li-induced-jacobi-orthogonality",
       "gautschi-leopardi-largest-jacobi-zero",
       "dyakonov-h1-model-trace-counterexample",
@@ -38,6 +41,7 @@
       "peris-disjoint-ergodic-operators",
       "compulsive-gambler-galton-watson",
       "inhomogeneous-voronoi-strong-law",
+      "bradley-phi-two-dependent-profiles",
       "haggkvist-regular-dirac-hosts",
       "gmpv-degree-dependent-speedup",
       "stochastic-dominance-dumont-permutations",
@@ -257,6 +261,7 @@
       "adiprasito-benedetti-tight-not-perfect",
       "cap-and-two-section-nonuniqueness",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
+      "boros-gurvich-meshulam-difference-graphs",
       "inscribed-cyclic-polytope-volume-and-symmetry",
       "grassmann-angle-orbit-nonconvexity",
       "baernstein-loss-fractional-extremizer",
@@ -903,7 +908,12 @@
     "ziegler-nonprescribable-cube-facet": 3,
     "cap-and-two-section-nonuniqueness": 4,
     "gautschi-leopardi-largest-jacobi-zero": 3,
-    "miyoshi-rolski-supermodular-converses": 3
+    "miyoshi-rolski-supermodular-converses": 3,
+    "boros-gurvich-meshulam-difference-graphs": 4,
+    "chartrand-planar-tone-colorings": 3,
+    "lubinsky-weighted-rational-radii": 3,
+    "bradley-phi-two-dependent-profiles": 3,
+    "hempel-greedy-curve-complex-counterexample": 3
   },
   "preprints": [
     {
@@ -1479,7 +1489,12 @@
     "ziegler-nonprescribable-cube-facet": "1995",
     "cap-and-two-section-nonuniqueness": "2015",
     "gautschi-leopardi-largest-jacobi-zero": "2007",
-    "miyoshi-rolski-supermodular-converses": "2004"
+    "miyoshi-rolski-supermodular-converses": "2004",
+    "boros-gurvich-meshulam-difference-graphs": "2000",
+    "chartrand-planar-tone-colorings": "2011",
+    "lubinsky-weighted-rational-radii": "2000",
+    "bradley-phi-two-dependent-profiles": "2005",
+    "hempel-greedy-curve-complex-counterexample": "2008"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
