@@ -306,12 +306,16 @@
       "boon-boxma-winands-renewal-polling",
       "qi-agarwal-gamma-ratio-shape",
       "fochi-viola-equal-norm-condition",
-      "melzak-no-planar-monotone-contraction"
+      "melzak-no-planar-monotone-contraction",
+      "samanmit-panyanak-ishikawa-trees",
+      "llorens-fuster-ptolemy-conjectures"
     ],
     "4": [
       "montejano-affine-revolution-sections",
       "mazya-cube-holder-exponent",
       "aldous-shkolnikov-downcrossing-variance",
+      "messina-soberon-truncated-ball-helly",
+      "profeta-simon-hitting-velocity-nonid",
       "duffy-meyn-loynes-estimation",
       "auerbach-projective-sections",
       "adiprasito-benedetti-tight-not-perfect",
@@ -1059,7 +1063,11 @@
     "aldous-shkolnikov-downcrossing-variance": 4,
     "duffy-meyn-loynes-estimation": 4,
     "fochi-viola-equal-norm-condition": 3,
-    "melzak-no-planar-monotone-contraction": 3
+    "melzak-no-planar-monotone-contraction": 3,
+    "messina-soberon-truncated-ball-helly": 4,
+    "profeta-simon-hitting-velocity-nonid": 4,
+    "samanmit-panyanak-ishikawa-trees": 3,
+    "llorens-fuster-ptolemy-conjectures": 3
   },
   "preprints": [
     {
@@ -1714,7 +1722,11 @@
     "aldous-shkolnikov-downcrossing-variance": "2012",
     "duffy-meyn-loynes-estimation": "2009",
     "fochi-viola-equal-norm-condition": "2013",
-    "melzak-no-planar-monotone-contraction": "1965"
+    "melzak-no-planar-monotone-contraction": "1965",
+    "messina-soberon-truncated-ball-helly": "2020",
+    "profeta-simon-hitting-velocity-nonid": "2014",
+    "samanmit-panyanak-ishikawa-trees": "2012",
+    "llorens-fuster-ptolemy-conjectures": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
