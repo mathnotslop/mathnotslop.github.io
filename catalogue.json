@@ -327,7 +327,8 @@
       "banakh-valov-kdim-factor",
       "galway-embeddability-bottleneck",
       "ricceri-critical-growth-path-connectedness",
-      "donnart-simon-ar-persistence-moments"
+      "donnart-simon-ar-persistence-moments",
+      "greenspan-no-concyclic-quadruple"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -454,7 +455,9 @@
       "banakh-cauty-zarichnyi-hyperspace-uniform-retract",
       "baumgarten-polynomial-weight-persistence",
       "isralowitz-generalized-fock-berezin",
-      "cfg-a29-roads-on-convex-surfaces"
+      "cfg-a29-roads-on-convex-surfaces",
+      "aron-holomorphic-factorization-components",
+      "vu-random-polytope-vertex-monotonicity"
     ],
     "5": [
       "rudin-from-abc",
@@ -1146,7 +1149,10 @@
     "baumgarten-polynomial-weight-persistence": 4,
     "isralowitz-generalized-fock-berezin": 4,
     "donnart-simon-ar-persistence-moments": 3,
-    "cfg-a29-roads-on-convex-surfaces": 4
+    "cfg-a29-roads-on-convex-surfaces": 4,
+    "greenspan-no-concyclic-quadruple": 3,
+    "aron-holomorphic-factorization-components": 4,
+    "vu-random-polytope-vertex-monotonicity": 4
   },
   "preprints": [
     {
@@ -1845,7 +1851,10 @@
     "baumgarten-polynomial-weight-persistence": "2013",
     "isralowitz-generalized-fock-berezin": "2013",
     "donnart-simon-ar-persistence-moments": "2025",
-    "cfg-a29-roads-on-convex-surfaces": "1991"
+    "cfg-a29-roads-on-convex-surfaces": "1991",
+    "greenspan-no-concyclic-quadruple": "1958",
+    "aron-holomorphic-factorization-components": "2010",
+    "vu-random-polytope-vertex-monotonicity": "2005"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
