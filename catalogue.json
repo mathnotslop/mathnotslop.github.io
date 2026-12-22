@@ -15,6 +15,9 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "wickstead-higher-resolvent-poles",
+      "caro-random-graph-repetition",
+      "benkner-wagner-unordered-fringe-constants",
       "bdw-brownian-color-recovery",
       "injective-zero-defect",
       "mcdiarmid-unlabelled-bridge-fragments",
@@ -211,6 +214,7 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "hull-two-vertex-rigid-origami",
       "zalgaller-polyhedral-isodiametric-counterexample",
       "loewner-centroidal-sections",
       "jesmanowicz-conjecture",
@@ -685,7 +689,11 @@
     "zalgaller-polyhedral-isodiametric-counterexample": 4,
     "thomasse-one-entry-permanent": 3,
     "kosygina-zerner-iid-cookie-quenched-limit": 3,
-    "karapetrovic-weighted-hilbert-matrix": 3
+    "karapetrovic-weighted-hilbert-matrix": 3,
+    "wickstead-higher-resolvent-poles": 3,
+    "caro-random-graph-repetition": 3,
+    "benkner-wagner-unordered-fringe-constants": 3,
+    "hull-two-vertex-rigid-origami": 4
   },
   "preprints": [
     {
@@ -1150,7 +1158,11 @@
     "zalgaller-polyhedral-isodiametric-counterexample": "2009",
     "thomasse-one-entry-permanent": "2016",
     "kosygina-zerner-iid-cookie-quenched-limit": "2012",
-    "karapetrovic-weighted-hilbert-matrix": "2017"
+    "karapetrovic-weighted-hilbert-matrix": "2017",
+    "wickstead-higher-resolvent-poles": "2014",
+    "caro-random-graph-repetition": "2007",
+    "benkner-wagner-unordered-fringe-constants": "2020",
+    "hull-two-vertex-rigid-origami": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
