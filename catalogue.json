@@ -15,6 +15,9 @@
       "mader-clique-critical-counterexample",
       "shephard-equiprojective-construction",
       "spectral-multiplicity-realization",
+      "keady-robin-complete-monotonicity",
+      "gupta-osogami-markov-krein-counterexamples",
+      "katsnelson-fourier-mellin-endpoint",
       "holub-xiong-dominating-closed-trails",
       "finite-choice-projection-threshold",
       "peris-disjoint-ergodic-operators",
@@ -223,6 +226,8 @@
       "auerbach-projective-sections",
       "continuous-blooming-all-dimensions",
       "nazarov-shapiro-wat-conjecture",
+      "glynn-whitt-converse-random-index",
+      "larman-point-conjecture-counterexample",
       "pekoz-rollin-ross-urn-fixed-point",
       "kostochka-cubic-edge-transitive-diameter",
       "fair-vertex-to-vertex-pentagons",
@@ -719,7 +724,12 @@
     "pekoz-rollin-ross-urn-fixed-point": 4,
     "peris-disjoint-ergodic-operators": 3,
     "finite-choice-projection-threshold": 3,
-    "holub-xiong-dominating-closed-trails": 3
+    "holub-xiong-dominating-closed-trails": 3,
+    "gupta-osogami-markov-krein-counterexamples": 3,
+    "keady-robin-complete-monotonicity": 3,
+    "glynn-whitt-converse-random-index": 4,
+    "larman-point-conjecture-counterexample": 4,
+    "katsnelson-fourier-mellin-endpoint": 3
   },
   "preprints": [
     {
@@ -1201,7 +1211,12 @@
     "pekoz-rollin-ross-urn-fixed-point": "2016",
     "peris-disjoint-ergodic-operators": "2006",
     "finite-choice-projection-threshold": "2024",
-    "holub-xiong-dominating-closed-trails": "2008"
+    "holub-xiong-dominating-closed-trails": "2008",
+    "gupta-osogami-markov-krein-counterexamples": "2011",
+    "keady-robin-complete-monotonicity": "2017",
+    "glynn-whitt-converse-random-index": "2002",
+    "larman-point-conjecture-counterexample": "2023",
+    "katsnelson-fourier-mellin-endpoint": "2012"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
