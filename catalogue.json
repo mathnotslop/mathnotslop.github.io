@@ -613,7 +613,11 @@
     "nill-vorwerk-extremal-complexes": 3,
     "barnett-dragomir-weighted-lupas": 3,
     "mailler-randomly-reinforced-urn": 4,
-    "rational-edge-lengths-three-polytopes": 4
+    "rational-edge-lengths-three-polytopes": 4,
+    "santana-descartes-critical": 4,
+    "lazebnik-li-martin-tree-hitting": 4,
+    "higher-index-reflexive-counterexamples": 4,
+    "gruss-hh-coefficients": 3
   },
   "preprints": [
     {
@@ -1041,7 +1045,11 @@
     "nill-vorwerk-extremal-complexes": "2008",
     "barnett-dragomir-weighted-lupas": "2007",
     "mailler-randomly-reinforced-urn": "2017",
-    "rational-edge-lengths-three-polytopes": "1995"
+    "rational-edge-lengths-three-polytopes": "1995",
+    "santana-descartes-critical": "2013",
+    "lazebnik-li-martin-tree-hitting": "1998",
+    "higher-index-reflexive-counterexamples": "2011",
+    "gruss-hh-coefficients": "2009"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
