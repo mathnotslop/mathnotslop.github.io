@@ -1035,13 +1035,13 @@
     "polytope-moment-identifiability": "2013",
     "icosahedral-mobius-net-21-sides": "2008",
     "johnson-level-circular-words": "2020",
-    "gordon-semiorder-down-deck": 2010,
-    "graffiti247-total-domination-path-cover": 2007,
-    "snevily-star-translates": 2009,
-    "nill-vorwerk-extremal-complexes": 2008,
-    "barnett-dragomir-weighted-lupas": 2007,
-    "mailler-randomly-reinforced-urn": 2017,
-    "rational-edge-lengths-three-polytopes": 1995
+    "gordon-semiorder-down-deck": "2010",
+    "graffiti247-total-domination-path-cover": "2007",
+    "snevily-star-translates": "2009",
+    "nill-vorwerk-extremal-complexes": "2008",
+    "barnett-dragomir-weighted-lupas": "2007",
+    "mailler-randomly-reinforced-urn": "2017",
+    "rational-edge-lengths-three-polytopes": "1995"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
