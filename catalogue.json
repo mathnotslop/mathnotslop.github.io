@@ -2634,10 +2634,10 @@
     "two-missing-facets-classification": "2021",
     "ulfarsson-cycle-pattern-bijections": "2010",
     "hadjiloucas-michos-savvidou-cross-wilf": "2016",
-    "lin-largest-uniform-spacing": 2020,
-    "staudte-xia-density-quantile-shift": 2016,
-    "janson-brownian-positive-areas-at-zero": 2007,
-    "zaimi-inward-folded-facet-coverage": 2020
+    "lin-largest-uniform-spacing": "2020",
+    "staudte-xia-density-quantile-shift": "2016",
+    "janson-brownian-positive-areas-at-zero": "2007",
+    "zaimi-inward-folded-facet-coverage": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
