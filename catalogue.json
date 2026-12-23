@@ -372,7 +372,8 @@
       "tetrahedral-containment-by-edge-lengths",
       "nagata-rimcompact-ball-boundaries",
       "barany-domokos-critical-polyhedra",
-      "sandor-bhayo-product-means"
+      "sandor-bhayo-product-means",
+      "jansen-fernandez-procacci-nonpercolation"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -574,7 +575,9 @@
       "nagata-sequence-metric-hilbert-cube",
       "brownian-sheet-local-time-exponent",
       "liz-sharp-weighted-discrete-yorke",
-      "eventual-random-walk-stopping-laws"
+      "eventual-random-walk-stopping-laws",
+      "illanes-circle-hyperspace-cones",
+      "liggett-steif-contact-product-domination"
     ],
     "5": [
       "rudin-from-abc",
@@ -988,6 +991,7 @@
     "icosahedral-mobius-net": 2,
     "icosahedral-mobius-net-21-sides": 2,
     "ikn-monodromy-cross-flips": 4,
+    "illanes-circle-hyperspace-cones": 4,
     "illanes-simon-open-mean-infinite-dendrite": 3,
     "illanes-symmetric-square-crossing": 4,
     "indecomposable-affine-flex": 3,
@@ -999,6 +1003,7 @@
     "isralowitz-generalized-fock-berezin": 4,
     "ito-ohta-ono-hilbert-unique-midsets": 4,
     "jadbabaie-preciado-tahbaz-consensus-cdf": 3,
+    "jansen-fernandez-procacci-nonpercolation": 3,
     "janson-finite-hub-dendron": 4,
     "janson-occupancy-extremes": 3,
     "janson-szpankowski-biased-elimination-limit": 3,
@@ -1054,6 +1059,7 @@
     "levesque-waldschmidt-fixed-field-twisted-thue": 3,
     "levin-peres-hidden-coins": 3,
     "levin-peres-wilmer-ising-finite-time-diameter": 3,
+    "liggett-steif-contact-product-domination": 4,
     "light-bounded-groups-without-pcp": 2,
     "light-not-orbitwise-light": 2,
     "lin-stoyanov-power-product-determinacy": 4,
@@ -1810,6 +1816,7 @@
     "icosahedral-mobius-net": "2008",
     "icosahedral-mobius-net-21-sides": "2008",
     "ikn-monodromy-cross-flips": "2015",
+    "illanes-circle-hyperspace-cones": "2007",
     "illanes-simon-open-mean-infinite-dendrite": "2003",
     "illanes-symmetric-square-crossing": "2008",
     "indecomposable-affine-flex": "2025",
@@ -1821,6 +1828,7 @@
     "isralowitz-generalized-fock-berezin": "2013",
     "ito-ohta-ono-hilbert-unique-midsets": "1999",
     "jadbabaie-preciado-tahbaz-consensus-cdf": "2009",
+    "jansen-fernandez-procacci-nonpercolation": "2019",
     "janson-finite-hub-dendron": "2020",
     "janson-occupancy-extremes": "2011",
     "janson-szpankowski-biased-elimination-limit": "1996",
@@ -1875,6 +1883,7 @@
     "levesque-waldschmidt-fixed-field-twisted-thue": "2013",
     "levin-peres-hidden-coins": "2003",
     "levin-peres-wilmer-ising-finite-time-diameter": "2009",
+    "liggett-steif-contact-product-domination": "2005",
     "light-bounded-groups-without-pcp": "2017",
     "light-not-orbitwise-light": "2018",
     "lin-stoyanov-power-product-determinacy": "2014",
