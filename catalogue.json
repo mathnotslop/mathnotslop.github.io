@@ -357,7 +357,8 @@
       "mako-pales-approximate-supports",
       "balestro-martini-rosenthal-szasz",
       "ehrenborg-level-poset-spectrum",
-      "holmgren-janson-maximal-clades"
+      "holmgren-janson-maximal-clades",
+      "barany-hug-schneider-affine-diameter-finiteness"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -530,7 +531,11 @@
       "bhamidi-hofstad-sen-multiplicative-compactness",
       "lassak-two-additional-pairs",
       "goldschmidt-shortest-gadget",
-      "hasebe-ueda-free-stable-unimodality"
+      "hasebe-ueda-free-stable-unimodality",
+      "balabdaoui-wellner-boundary-estimation",
+      "kovalev-four-point-clustering",
+      "toth-centroid-affine-diameters",
+      "hasebe-sakuma-free-convolution-powers"
     ],
     "5": [
       "rudin-from-abc",
@@ -1298,7 +1303,12 @@
     "bhamidi-hofstad-sen-multiplicative-compactness": 4,
     "lassak-two-additional-pairs": 4,
     "goldschmidt-shortest-gadget": 4,
-    "hasebe-ueda-free-stable-unimodality": 4
+    "hasebe-ueda-free-stable-unimodality": 4,
+    "barany-hug-schneider-affine-diameter-finiteness": 3,
+    "balabdaoui-wellner-boundary-estimation": 4,
+    "kovalev-four-point-clustering": 4,
+    "toth-centroid-affine-diameters": 4,
+    "hasebe-sakuma-free-convolution-powers": 4
   },
   "preprints": [
     {
@@ -2073,7 +2083,12 @@
     "bhamidi-hofstad-sen-multiplicative-compactness": "2015",
     "lassak-two-additional-pairs": "2003",
     "goldschmidt-shortest-gadget": "1987",
-    "hasebe-ueda-free-stable-unimodality": "2017"
+    "hasebe-ueda-free-stable-unimodality": "2017",
+    "barany-hug-schneider-affine-diameter-finiteness": "2014",
+    "balabdaoui-wellner-boundary-estimation": "2005",
+    "kovalev-four-point-clustering": "2022",
+    "toth-centroid-affine-diameters": "2008",
+    "hasebe-sakuma-free-convolution-powers": "2015"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
