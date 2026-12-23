@@ -1763,7 +1763,12 @@
     "alzer-kwong-even-fejer-jackson-sharp-constants": 4,
     "borchert-rampersad-tribonacci-palindrome-pairs": 3,
     "rachev-maximal-distance-hyperbolicity": 4,
-    "muehle-nadeau-williams-type-b-indivisible-noncrossing": 4
+    "muehle-nadeau-williams-type-b-indivisible-noncrossing": 4,
+    "shermer-polygon-visibility-product": 3,
+    "movahedi-lankarani-wells-canonical-profile-stability": 3,
+    "patkos-uniform-intersection-game-quasipolynomial": 3,
+    "larsson-pales-persson-sharp-finite-carlson": 3,
+    "schneider-generic-polar-intersection": 4
   },
   "preprints": [
     {
@@ -2855,7 +2860,12 @@
     "alzer-kwong-even-fejer-jackson-sharp-constants": "2019",
     "borchert-rampersad-tribonacci-palindrome-pairs": "2015",
     "rachev-maximal-distance-hyperbolicity": "1991",
-    "muehle-nadeau-williams-type-b-indivisible-noncrossing": "2019"
+    "muehle-nadeau-williams-type-b-indivisible-noncrossing": "2019",
+    "shermer-polygon-visibility-product": "2002",
+    "movahedi-lankarani-wells-canonical-profile-stability": "2005",
+    "patkos-uniform-intersection-game-quasipolynomial": "2012",
+    "larsson-pales-persson-sharp-finite-carlson": "2005",
+    "schneider-generic-polar-intersection": "2006"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
