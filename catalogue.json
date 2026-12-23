@@ -21,9 +21,11 @@
       "pales-dimensional-approximate-convexity",
       "herburt-dual-volumes-affine-sections",
       "dawson-continuous-symmetric-nests",
+      "manes-k-space-filter-representation",
       "moszynska-optimal-isometry-selectors",
       "parallel-exponential-likelihood-ratio-threshold",
       "rodriguez-shining-boundary",
+      "lonke-five-dimensional-barrel-polar",
       "exceptional-toroid-realization-cones",
       "evans-pitman-tang-brownian-span-invariance",
       "jsv-perron-explosion",
@@ -338,7 +340,9 @@
       "messina-soberon-truncated-ball-helly",
       "profeta-simon-hitting-velocity-nonid",
       "lyons-peres-cantor-harmonic-singularity",
+      "zerner-stationary-poisson-interpolation",
       "gotz-rybarski-convex-sphere",
+      "benjamini-peres-coding-harmonic-dimension",
       "duffy-meyn-loynes-estimation",
       "auerbach-projective-sections",
       "adiprasito-benedetti-tight-not-perfect",
@@ -1160,7 +1164,11 @@
     "beermann-reitzner-eventual-hull-volume-monotonicity": 4,
     "gotz-rybarski-convex-sphere": 4,
     "lyons-peres-cantor-harmonic-singularity": 4,
-    "levin-peres-wilmer-ising-finite-time-diameter": 3
+    "levin-peres-wilmer-ising-finite-time-diameter": 3,
+    "benjamini-peres-coding-harmonic-dimension": 4,
+    "zerner-stationary-poisson-interpolation": 4,
+    "manes-k-space-filter-representation": 3,
+    "lonke-five-dimensional-barrel-polar": 3
   },
   "preprints": [
     {
@@ -1866,7 +1874,11 @@
     "beermann-reitzner-eventual-hull-volume-monotonicity": "2017",
     "gotz-rybarski-convex-sphere": "1951",
     "lyons-peres-cantor-harmonic-singularity": "1992",
-    "levin-peres-wilmer-ising-finite-time-diameter": "2009"
+    "levin-peres-wilmer-ising-finite-time-diameter": "2009",
+    "benjamini-peres-coding-harmonic-dimension": "1992",
+    "zerner-stationary-poisson-interpolation": "2010",
+    "manes-k-space-filter-representation": "2010",
+    "lonke-five-dimensional-barrel-polar": "2017"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
