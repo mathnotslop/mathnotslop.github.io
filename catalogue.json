@@ -439,7 +439,8 @@
       "simic-shifted-stolarsky-log-convexity",
       "alan-equal-support-equilibrium-measures",
       "katona-fork-cofork-middle-level",
-      "qiu-remmel-part-descents-123"
+      "qiu-remmel-part-descents-123",
+      "rachev-schief-weak-minimal-metric-duality"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -716,7 +717,10 @@
       "universal-hexagon-section-host",
       "anstee-sali-growing-two-two-forbidden-configuration",
       "berckmoes-lowen-probability-gauge-coupling-limit",
-      "cohen-kemperman-zbaganu-monotonicity"
+      "cohen-kemperman-zbaganu-monotonicity",
+      "signed-multifocal-hyperbola-density",
+      "gessel-zhuang-runs-peaks-descents",
+      "matkowski-affine-means-reciprocal-exception"
     ],
     "5": [
       "rudin-from-abc",
@@ -1849,7 +1853,11 @@
     "universal-hexagon-section-host": 4,
     "anstee-sali-growing-two-two-forbidden-configuration": 4,
     "berckmoes-lowen-probability-gauge-coupling-limit": 4,
-    "cohen-kemperman-zbaganu-monotonicity": 4
+    "cohen-kemperman-zbaganu-monotonicity": 4,
+    "signed-multifocal-hyperbola-density": 4,
+    "gessel-zhuang-runs-peaks-descents": 4,
+    "matkowski-affine-means-reciprocal-exception": 4,
+    "rachev-schief-weak-minimal-metric-duality": 3
   },
   "preprints": [
     {
@@ -2988,7 +2996,11 @@
     "universal-hexagon-section-host": "1960",
     "anstee-sali-growing-two-two-forbidden-configuration": "2014",
     "berckmoes-lowen-probability-gauge-coupling-limit": "2015",
-    "cohen-kemperman-zbaganu-monotonicity": "2004"
+    "cohen-kemperman-zbaganu-monotonicity": "2004",
+    "signed-multifocal-hyperbola-density": "1991",
+    "gessel-zhuang-runs-peaks-descents": "2017",
+    "matkowski-affine-means-reciprocal-exception": "2003/2004",
+    "rachev-schief-weak-minimal-metric-duality": "1992"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
