@@ -407,7 +407,13 @@
       "sundaram-parabolic-chain-orbits",
       "pales-mixed-wright-stability",
       "dragomir-prescribed-drift-stieltjes",
-      "barnett-dragomir-cubic-lupas"
+      "barnett-dragomir-cubic-lupas",
+      "barkan-bennett-nayyeri-feige-volume",
+      "fechner-alzer-salinas-sharp-global-bounds",
+      "kahlig-matkowski-nonclassical-symmetric-harmonic-mean",
+      "dawson-unbounded-chebyshev-dimensions",
+      "nandakumar-even-congruent-nonconvex-dissection",
+      "mortici-dumitrescu-hu-gamma-remainders"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -635,7 +641,8 @@
       "gerbner-saturating-sperner-diagonal",
       "wang-projections-complete-mixability",
       "elizalde-mcnamara-consecutive-lattice-intervals",
-      "pales-lipschitz-convex-perturbation-strip"
+      "pales-lipschitz-convex-perturbation-strip",
+      "vuillon-discrete-plane-patterns"
     ],
     "5": [
       "rudin-from-abc",
@@ -1508,7 +1515,14 @@
     "sundaram-parabolic-chain-orbits": 3,
     "pales-mixed-wright-stability": 3,
     "dragomir-prescribed-drift-stieltjes": 3,
-    "barnett-dragomir-cubic-lupas": 3
+    "barnett-dragomir-cubic-lupas": 3,
+    "barkan-bennett-nayyeri-feige-volume": 3,
+    "fechner-alzer-salinas-sharp-global-bounds": 3,
+    "kahlig-matkowski-nonclassical-symmetric-harmonic-mean": 3,
+    "dawson-unbounded-chebyshev-dimensions": 3,
+    "nandakumar-even-congruent-nonconvex-dissection": 3,
+    "mortici-dumitrescu-hu-gamma-remainders": 3,
+    "vuillon-discrete-plane-patterns": 4
   },
   "preprints": [
     {
@@ -2388,7 +2402,14 @@
     "sundaram-parabolic-chain-orbits": "2015",
     "pales-mixed-wright-stability": "2001",
     "dragomir-prescribed-drift-stieltjes": "2009",
-    "barnett-dragomir-cubic-lupas": "2007"
+    "barnett-dragomir-cubic-lupas": "2007",
+    "barkan-bennett-nayyeri-feige-volume": "2023",
+    "fechner-alzer-salinas-sharp-global-bounds": "2022",
+    "kahlig-matkowski-nonclassical-symmetric-harmonic-mean": "2020",
+    "dawson-unbounded-chebyshev-dimensions": "2007",
+    "nandakumar-even-congruent-nonconvex-dissection": "2024",
+    "mortici-dumitrescu-hu-gamma-remainders": "2016",
+    "vuillon-discrete-plane-patterns": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
