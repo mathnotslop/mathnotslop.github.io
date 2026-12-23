@@ -401,7 +401,13 @@
       "merentes-sanchez-wiener-variation",
       "wunderlich-closed-two-reflection",
       "du-et-al-joint-reversal-power-avoidance",
-      "hazy-mako-multiplicative-hermite-hadamard"
+      "hazy-mako-multiplicative-hermite-hadamard",
+      "albert-longest-231-avoiding-subsequence",
+      "defant-even-alternating-fertility",
+      "sundaram-parabolic-chain-orbits",
+      "pales-mixed-wright-stability",
+      "dragomir-prescribed-drift-stieltjes",
+      "barnett-dragomir-cubic-lupas"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -1496,7 +1502,13 @@
     "merentes-sanchez-wiener-variation": 3,
     "wunderlich-closed-two-reflection": 3,
     "du-et-al-joint-reversal-power-avoidance": 3,
-    "hazy-mako-multiplicative-hermite-hadamard": 3
+    "hazy-mako-multiplicative-hermite-hadamard": 3,
+    "albert-longest-231-avoiding-subsequence": 3,
+    "defant-even-alternating-fertility": 3,
+    "sundaram-parabolic-chain-orbits": 3,
+    "pales-mixed-wright-stability": 3,
+    "dragomir-prescribed-drift-stieltjes": 3,
+    "barnett-dragomir-cubic-lupas": 3
   },
   "preprints": [
     {
@@ -2370,7 +2382,13 @@
     "merentes-sanchez-wiener-variation": "2011",
     "wunderlich-closed-two-reflection": "1991",
     "du-et-al-joint-reversal-power-avoidance": "2014",
-    "hazy-mako-multiplicative-hermite-hadamard": "2023"
+    "hazy-mako-multiplicative-hermite-hadamard": "2023",
+    "albert-longest-231-avoiding-subsequence": "2007",
+    "defant-even-alternating-fertility": "2020",
+    "sundaram-parabolic-chain-orbits": "2015",
+    "pales-mixed-wright-stability": "2001",
+    "dragomir-prescribed-drift-stieltjes": "2009",
+    "barnett-dragomir-cubic-lupas": "2007"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
