@@ -374,7 +374,9 @@
       "barany-domokos-critical-polyhedra",
       "sandor-bhayo-product-means",
       "jansen-fernandez-procacci-nonpercolation",
-      "baccelli-kauffmann-veitch-hypoexponential-mle"
+      "baccelli-kauffmann-veitch-hypoexponential-mle",
+      "enns-ehlers-secant-variance",
+      "berzunza-cai-holmgren-scale-free-profile"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -581,7 +583,8 @@
       "liggett-steif-contact-product-domination",
       "nykyforchyn-zarichnyi-capacity-openness",
       "deijfen-haggstrom-richardson-coexistence-sets",
-      "menshikov-wade-critical-random-drift"
+      "menshikov-wade-critical-random-drift",
+      "hattori-martin-sorgenfrey-powers"
     ],
     "5": [
       "rudin-from-abc",
@@ -681,6 +684,7 @@
     "benjamini-peres-coding-harmonic-dimension": 4,
     "benkner-wagner-unordered-fringe-constants": 3,
     "bernoulli-factors-not-dbar-closed": 2,
+    "berzunza-cai-holmgren-scale-free-profile": 3,
     "berzunza-janson-crt-distance-profile": 4,
     "berzunza-janson-distance-profile-moment": 4,
     "berzunza-janson-finite-variance-distance-profile": 3,
@@ -851,6 +855,7 @@
     "elliptic-valuation-lattices": 2,
     "embedded-hexagonal-tori": 2,
     "englander-sieben-cookie-branching": 4,
+    "enns-ehlers-secant-variance": 3,
     "equilateral-triangle-max-volume-fold": 2,
     "erde-extensible-no-three-in-line": 3,
     "erdos-137-long-blocks": 2,
@@ -971,6 +976,7 @@
     "harmonic-measure-bias-monotonicity": 4,
     "hasebe-sakuma-free-convolution-powers": 4,
     "hasebe-ueda-free-stable-unimodality": 4,
+    "hattori-martin-sorgenfrey-powers": 4,
     "hattori-ohta-rimcompact-small-midsets": 4,
     "hazy-mako-hadamard-counterexamples": 3,
     "hempel-greedy-curve-complex-counterexample": 3,
@@ -1512,6 +1518,7 @@
     "benjamini-peres-coding-harmonic-dimension": "1992",
     "benkner-wagner-unordered-fringe-constants": "2020",
     "bernoulli-factors-not-dbar-closed": "2014",
+    "berzunza-cai-holmgren-scale-free-profile": "2019",
     "berzunza-janson-crt-distance-profile": "2020",
     "berzunza-janson-distance-profile-moment": "2020",
     "berzunza-janson-finite-variance-distance-profile": "2020",
@@ -1681,6 +1688,7 @@
     "elliptic-valuation-lattices": "2025",
     "embedded-hexagonal-tori": "2009",
     "englander-sieben-cookie-branching": "2010",
+    "enns-ehlers-secant-variance": "1978",
     "equilateral-triangle-max-volume-fold": "2007",
     "erde-extensible-no-three-in-line": "2023",
     "erdos-137-long-blocks": "1982",
@@ -1800,6 +1808,7 @@
     "harmonic-measure-bias-monotonicity": "1997",
     "hasebe-sakuma-free-convolution-powers": "2015",
     "hasebe-ueda-free-stable-unimodality": "2017",
+    "hattori-martin-sorgenfrey-powers": "2009",
     "hattori-ohta-rimcompact-small-midsets": "1993",
     "hazy-mako-hadamard-counterexamples": "2023",
     "hempel-greedy-curve-complex-counterexample": "2008",
