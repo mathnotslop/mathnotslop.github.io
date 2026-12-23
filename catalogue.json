@@ -413,7 +413,8 @@
       "kahlig-matkowski-nonclassical-symmetric-harmonic-mean",
       "dawson-unbounded-chebyshev-dimensions",
       "nandakumar-even-congruent-nonconvex-dissection",
-      "mortici-dumitrescu-hu-gamma-remainders"
+      "mortici-dumitrescu-hu-gamma-remainders",
+      "galvin-partial-permutation-words"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -642,7 +643,10 @@
       "wang-projections-complete-mixability",
       "elizalde-mcnamara-consecutive-lattice-intervals",
       "pales-lipschitz-convex-perturbation-strip",
-      "vuillon-discrete-plane-patterns"
+      "vuillon-discrete-plane-patterns",
+      "garcia-ferreira-ortiz-castillo-rational-sequences",
+      "soltan-prescribed-face-partition-caratheodory",
+      "gabric-sawada-debruijn-max-discrepancy"
     ],
     "5": [
       "rudin-from-abc",
@@ -1522,7 +1526,11 @@
     "dawson-unbounded-chebyshev-dimensions": 3,
     "nandakumar-even-congruent-nonconvex-dissection": 3,
     "mortici-dumitrescu-hu-gamma-remainders": 3,
-    "vuillon-discrete-plane-patterns": 4
+    "vuillon-discrete-plane-patterns": 4,
+    "garcia-ferreira-ortiz-castillo-rational-sequences": 4,
+    "soltan-prescribed-face-partition-caratheodory": 4,
+    "galvin-partial-permutation-words": 3,
+    "gabric-sawada-debruijn-max-discrepancy": 4
   },
   "preprints": [
     {
@@ -2409,7 +2417,11 @@
     "dawson-unbounded-chebyshev-dimensions": "2007",
     "nandakumar-even-congruent-nonconvex-dissection": "2024",
     "mortici-dumitrescu-hu-gamma-remainders": "2016",
-    "vuillon-discrete-plane-patterns": "2010"
+    "vuillon-discrete-plane-patterns": "2010",
+    "garcia-ferreira-ortiz-castillo-rational-sequences": "2015",
+    "soltan-prescribed-face-partition-caratheodory": "2011",
+    "galvin-partial-permutation-words": "2011",
+    "gabric-sawada-debruijn-max-discrepancy": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
