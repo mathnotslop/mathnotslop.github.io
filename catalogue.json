@@ -713,7 +713,10 @@
       "kolyada-critical-besov-rearrangement",
       "bernini-ferrari-induced-bruhat-pattern-avoidance",
       "mauldin-bernoulli-equivalence-finite",
-      "universal-hexagon-section-host"
+      "universal-hexagon-section-host",
+      "anstee-sali-growing-two-two-forbidden-configuration",
+      "berckmoes-lowen-probability-gauge-coupling-limit",
+      "cohen-kemperman-zbaganu-monotonicity"
     ],
     "5": [
       "rudin-from-abc",
@@ -1843,7 +1846,10 @@
     "alan-equal-support-equilibrium-measures": 3,
     "katona-fork-cofork-middle-level": 3,
     "qiu-remmel-part-descents-123": 3,
-    "universal-hexagon-section-host": 4
+    "universal-hexagon-section-host": 4,
+    "anstee-sali-growing-two-two-forbidden-configuration": 4,
+    "berckmoes-lowen-probability-gauge-coupling-limit": 4,
+    "cohen-kemperman-zbaganu-monotonicity": 4
   },
   "preprints": [
     {
@@ -2979,7 +2985,10 @@
     "alan-equal-support-equilibrium-measures": "2010",
     "katona-fork-cofork-middle-level": "2008",
     "qiu-remmel-part-descents-123": "2018",
-    "universal-hexagon-section-host": "1960"
+    "universal-hexagon-section-host": "1960",
+    "anstee-sali-growing-two-two-forbidden-configuration": "2014",
+    "berckmoes-lowen-probability-gauge-coupling-limit": "2015",
+    "cohen-kemperman-zbaganu-monotonicity": "2004"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
