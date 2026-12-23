@@ -1659,7 +1659,11 @@
     "pitman-tang-finite-mean-positive-windows": 4,
     "darsow-olsen-copula-semigroups": 3,
     "gyarfas-ruszinko-exact-intersection-growth": 3,
-    "aim-central-section-stability": 4
+    "aim-central-section-stability": 4,
+    "bouthat-quadratic-riemann-sums": 4,
+    "claesson-partial-permutation-bijections": 3,
+    "daykin-kleitman-west-compact-meets": 3,
+    "johnson-size-bias-modified-log-sobolev": 4
   },
   "preprints": [
     {
@@ -2647,7 +2651,11 @@
     "pitman-tang-finite-mean-positive-windows": "2014",
     "darsow-olsen-copula-semigroups": "1995",
     "gyarfas-ruszinko-exact-intersection-growth": "2003",
-    "aim-central-section-stability": "2013"
+    "aim-central-section-stability": "2013",
+    "bouthat-quadratic-riemann-sums": "2023",
+    "claesson-partial-permutation-bijections": "2010",
+    "daykin-kleitman-west-compact-meets": "1979",
+    "johnson-size-bias-modified-log-sobolev": "2015"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
