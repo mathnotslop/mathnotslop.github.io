@@ -427,7 +427,9 @@
       "matkowski-nowicka-witkowski-factorized-invariant-means",
       "brass-lassak-circumscribed-triangle-equality",
       "cheong-goaoc-nicaud-permutation-trace-threshold",
-      "glasauer-affine-support-simplices"
+      "glasauer-affine-support-simplices",
+      "haddad-regular-polygon-convolution",
+      "kolpakov-kucherov-tarannikov-walter-density"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -691,7 +693,9 @@
       "elizalde-123-joint-statistics",
       "leve-richomme-ultimately-periodic-witness",
       "strict-inside-out-hinged-dissections",
-      "chistyakov-galkin-critical-p-variation-selection"
+      "chistyakov-galkin-critical-p-variation-selection",
+      "pekoz-rollin-ross-immigration-urn-limit",
+      "finite-prescribed-area-triangle-dissections"
     ],
     "5": [
       "rudin-from-abc",
@@ -1799,7 +1803,11 @@
     "kittipassorn-grid-chains-greedy-refutation": 3,
     "chistyakov-galkin-critical-p-variation-selection": 4,
     "cheong-goaoc-nicaud-permutation-trace-threshold": 3,
-    "glasauer-affine-support-simplices": 3
+    "glasauer-affine-support-simplices": 3,
+    "pekoz-rollin-ross-immigration-urn-limit": 4,
+    "haddad-regular-polygon-convolution": 3,
+    "kolpakov-kucherov-tarannikov-walter-density": 3,
+    "finite-prescribed-area-triangle-dissections": 4
   },
   "preprints": [
     {
@@ -2913,7 +2921,11 @@
     "kittipassorn-grid-chains-greedy-refutation": "2014; public 2021",
     "chistyakov-galkin-critical-p-variation-selection": "1998",
     "cheong-goaoc-nicaud-permutation-trace-threshold": "2009",
-    "glasauer-affine-support-simplices": "1997"
+    "glasauer-affine-support-simplices": "1997",
+    "pekoz-rollin-ross-immigration-urn-limit": "2016; 2017",
+    "haddad-regular-polygon-convolution": "2024",
+    "kolpakov-kucherov-tarannikov-walter-density": "1999",
+    "finite-prescribed-area-triangle-dissections": "1990; 2016; 2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
