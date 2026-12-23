@@ -346,7 +346,9 @@
       "ger-almost-higher-order-jensen-convexity",
       "janson-szpankowski-biased-elimination-limit",
       "comets-menshikov-volkov-wade-barycentric-transience",
-      "illanes-simon-open-mean-infinite-dendrite"
+      "illanes-simon-open-mean-infinite-dendrite",
+      "nikodem-variable-weights-midpoint",
+      "holroyd-liggett-two-dependent-hard-core"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -501,7 +503,11 @@
       "berzunza-janson-distance-profile-moment",
       "castaneda-illanes-cross-order-recognition",
       "castaneda-unicoherence-cantor-suspension",
-      "soltan-arbitrary-point-quadric-sections"
+      "soltan-arbitrary-point-quadric-sections",
+      "kiss-pales-one-sided-rational-convexity",
+      "holroyd-one-dependent-lattice-coloring",
+      "steinhaus-three-shortest-paths",
+      "cervetti-ferrari-two-cyclic-patterns"
     ],
     "5": [
       "rudin-from-abc",
@@ -1240,7 +1246,13 @@
     "castaneda-illanes-cross-order-recognition": 4,
     "castaneda-unicoherence-cantor-suspension": 4,
     "illanes-simon-open-mean-infinite-dendrite": 3,
-    "soltan-arbitrary-point-quadric-sections": 4
+    "soltan-arbitrary-point-quadric-sections": 4,
+    "nikodem-variable-weights-midpoint": 3,
+    "kiss-pales-one-sided-rational-convexity": 4,
+    "holroyd-liggett-two-dependent-hard-core": 3,
+    "holroyd-one-dependent-lattice-coloring": 4,
+    "steinhaus-three-shortest-paths": 4,
+    "cervetti-ferrari-two-cyclic-patterns": 4
   },
   "preprints": [
     {
@@ -1986,7 +1998,13 @@
     "castaneda-illanes-cross-order-recognition": "2006",
     "castaneda-unicoherence-cantor-suspension": "1998",
     "illanes-simon-open-mean-infinite-dendrite": "2003",
-    "soltan-arbitrary-point-quadric-sections": "2010"
+    "soltan-arbitrary-point-quadric-sections": "2010",
+    "nikodem-variable-weights-midpoint": "2005",
+    "kiss-pales-one-sided-rational-convexity": "2015",
+    "holroyd-liggett-two-dependent-hard-core": "2014",
+    "holroyd-one-dependent-lattice-coloring": "2023",
+    "steinhaus-three-shortest-paths": "1991",
+    "cervetti-ferrari-two-cyclic-patterns": "2022"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
