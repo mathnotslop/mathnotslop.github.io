@@ -125,6 +125,7 @@
       "orthodiagonal-grid-dissections",
       "edwards-low-boundary-sets",
       "burton-bradley-finite-tail-field",
+      "biro-hamburger-por-trotter-fractional-interval-gap",
       "kadets-wiener-modulus-support-density",
       "mixon-positive-definite-extension",
       "simic-reverse-power-mean-gaps",
@@ -445,10 +446,12 @@
       "gotz-rybarski-convex-sphere",
       "benjamini-peres-coding-harmonic-dimension",
       "duffy-meyn-loynes-estimation",
+      "goenka-etal-inscribed-rectangles-prescribed-area",
       "auerbach-projective-sections",
       "adiprasito-benedetti-tight-not-perfect",
       "lipecki-c0-vector-measure",
       "hadwiger-concentric-surfaces",
+      "baricz-generalized-modulus-parameter-monotonicity",
       "erdos-vincze-multifocal-closure",
       "berzunza-janson-crt-distance-profile",
       "das-glebov-sudakov-tran-colouring-chains",
@@ -464,6 +467,7 @@
       "cohen-random-evolution-variance",
       "athreya-lattice-likelihood-powers",
       "keller-perles-borel-visibility",
+      "ma-exact-rotational-equivalence-cutoff",
       "cai-devroye-nonfringe-gaussian",
       "biro-trotter-segment-order-ordinal-rigidity",
       "benjamini-izkovsky-kesten-superdiffusive-bridges",
@@ -1779,7 +1783,11 @@
     "rademacher-vempala-random-section-convexity": 4,
     "richter-equilateral-hexagon-tilings": 3,
     "robert-vargas-sigma-positive-kernels": 4,
-    "biro-trotter-segment-order-ordinal-rigidity": 4
+    "biro-trotter-segment-order-ordinal-rigidity": 4,
+    "goenka-etal-inscribed-rectangles-prescribed-area": 4,
+    "biro-hamburger-por-trotter-fractional-interval-gap": 3,
+    "ma-exact-rotational-equivalence-cutoff": 4,
+    "baricz-generalized-modulus-parameter-monotonicity": 4
   },
   "preprints": [
     {
@@ -2883,7 +2891,11 @@
     "rademacher-vempala-random-section-convexity": "2004",
     "richter-equilateral-hexagon-tilings": "2019",
     "robert-vargas-sigma-positive-kernels": "2008",
-    "biro-trotter-segment-order-ordinal-rigidity": "2010"
+    "biro-trotter-segment-order-ordinal-rigidity": "2010",
+    "goenka-etal-inscribed-rectangles-prescribed-area": "2023",
+    "biro-hamburger-por-trotter-fractional-interval-gap": "2015",
+    "ma-exact-rotational-equivalence-cutoff": "2018",
+    "baricz-generalized-modulus-parameter-monotonicity": "2008"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
