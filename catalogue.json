@@ -1675,7 +1675,12 @@
     "larsson-carlson-product-simplex": 3,
     "topp67-exact-fair-convex-optimization": 3,
     "wergen-majumdar-schehr-levy-record-maxwell": 4,
-    "intersection-body-periods-global-attraction": 4
+    "intersection-body-periods-global-attraction": 4,
+    "brunel-density-rearrangement-entropy-missing-mass": 3,
+    "zhivkov-ambiguous-farthest-convex-hyperspace": 4,
+    "sjodin-metric-projection-sharp-p-three": 4,
+    "anisiu-blazsik-kasa-maximal-complexity-count": 3,
+    "sroysang-hardy-hilbert-arbitrary-transform": 3
   },
   "preprints": [
     {
@@ -2679,7 +2684,12 @@
     "larsson-carlson-product-simplex": "2003",
     "topp67-exact-fair-convex-optimization": "2007",
     "wergen-majumdar-schehr-levy-record-maxwell": "2012",
-    "intersection-body-periods-global-attraction": "2010"
+    "intersection-body-periods-global-attraction": "2010",
+    "brunel-density-rearrangement-entropy-missing-mass": "2017",
+    "zhivkov-ambiguous-farthest-convex-hyperspace": "1995",
+    "sjodin-metric-projection-sharp-p-three": "2018",
+    "anisiu-blazsik-kasa-maximal-complexity-count": "2002",
+    "sroysang-hardy-hilbert-arbitrary-transform": "2013"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
