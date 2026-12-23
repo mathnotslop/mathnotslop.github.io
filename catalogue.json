@@ -675,7 +675,11 @@
       "elizalde-powered-catalan-asymptotics",
       "bcz-finite-gromov-hausdorff-sigma",
       "frigyik-gupta-bayes-error-moments",
-      "bauer-schneider-enclosing-ball-probability"
+      "bauer-schneider-enclosing-ball-probability",
+      "nagy-tukey-depth-simplex-finite-moments",
+      "elizalde-123-joint-statistics",
+      "leve-richomme-ultimately-periodic-witness",
+      "strict-inside-out-hinged-dissections"
     ],
     "5": [
       "rudin-from-abc",
@@ -1593,7 +1597,11 @@
     "bcz-finite-gromov-hausdorff-sigma": 4,
     "frigyik-gupta-bayes-error-moments": 4,
     "brass-lassak-circumscribed-triangle-equality": 3,
-    "bauer-schneider-enclosing-ball-probability": 4
+    "bauer-schneider-enclosing-ball-probability": 4,
+    "nagy-tukey-depth-simplex-finite-moments": 4,
+    "elizalde-123-joint-statistics": 4,
+    "leve-richomme-ultimately-periodic-witness": 4,
+    "strict-inside-out-hinged-dissections": 4
   },
   "preprints": [
     {
@@ -2518,7 +2526,11 @@
     "bcz-finite-gromov-hausdorff-sigma": "2007",
     "frigyik-gupta-bayes-error-moments": "2011",
     "brass-lassak-circumscribed-triangle-equality": "2000",
-    "bauer-schneider-enclosing-ball-probability": "2004"
+    "bauer-schneider-enclosing-ball-probability": "2004",
+    "nagy-tukey-depth-simplex-finite-moments": "2019",
+    "elizalde-123-joint-statistics": "2003",
+    "leve-richomme-ultimately-periodic-witness": "2013",
+    "strict-inside-out-hinged-dissections": "2014"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
