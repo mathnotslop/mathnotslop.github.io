@@ -526,7 +526,6 @@
       "cox-palm-variability-and-mmpp",
       "zalgaller-polyhedral-isodiametric-counterexample",
       "mohar-light-infinite-paths",
-      "loewner-centroidal-sections",
       "jesmanowicz-conjecture",
       "word-representable-obstructions",
       "erdos-howorka-distance-critical",
@@ -1222,7 +1221,7 @@
     "liz-sharp-weighted-discrete-yorke": 4,
     "llorens-fuster-ptolemy-conjectures": 3,
     "lo-wade-centre-of-mass-escape": 4,
-    "loewner-centroidal-sections": 4,
+    "loewner-centroidal-sections": 2,
     "lonely-runner-five-replacements": 1,
     "lonke-five-dimensional-barrel-polar": 3,
     "lorek-markowski-mobius-realizable-monotonicity": 3,
@@ -1639,7 +1638,11 @@
     "schaffer-central-section-self-perimeter": 4,
     "freydenberger-finite-ambiguity-degrees": 4,
     "banakh-repovs-zarichnyi-distortion-two-open-arcs": 4,
-    "mcredmond-wade-heavy-tail-hull-perimeter": 4
+    "mcredmond-wade-heavy-tail-hull-perimeter": 4,
+    "schlemm-poisson-binomial-validity-region": 3,
+    "demaine-ku-unknotted-origami-boundary": 4,
+    "nouiehed-ross-many-armed-bandit": 4,
+    "frankl-katona-three-rank-profiles": 4
   },
   "preprints": [
     {
@@ -2606,7 +2609,11 @@
     "schaffer-central-section-self-perimeter": "2004",
     "freydenberger-finite-ambiguity-degrees": "2014",
     "banakh-repovs-zarichnyi-distortion-two-open-arcs": "2009",
-    "mcredmond-wade-heavy-tail-hull-perimeter": "2018"
+    "mcredmond-wade-heavy-tail-hull-perimeter": "2018",
+    "schlemm-poisson-binomial-validity-region": "2014",
+    "demaine-ku-unknotted-origami-boundary": "2014",
+    "nouiehed-ross-many-armed-bandit": "2018",
+    "frankl-katona-three-rank-profiles": "1985"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
