@@ -557,7 +557,12 @@
       "bellamy-lysko-fupcon-solenoid-products",
       "hubal-zarichnyi-ultrametric-probability-algebras",
       "cencelj-repovs-zarichnyi-max-min-symmetric-lifts",
-      "kulik-szekli-palm-gap-count-variance"
+      "kulik-szekli-palm-gap-count-variance",
+      "aarts-oversteegen-irrational-torus-orbits",
+      "aldous-mean-field-win-fractions",
+      "hattori-ohta-rimcompact-small-midsets",
+      "random-graph-spanner-stretch",
+      "coroianu-costarelli-neural-saturation"
     ],
     "5": [
       "rudin-from-abc",
@@ -568,6 +573,7 @@
     ]
   },
   "ratings": {
+    "aarts-oversteegen-irrational-torus-orbits": 4,
     "abc-cramer-erdos-smooth-runs": 2,
     "abc-square-implies-brocard-ramanujan": 2,
     "abc-square-implies-primitive-jesmanowicz": 1,
@@ -591,6 +597,7 @@
     "aldous-geometric-metropolis-relaxation": 3,
     "aldous-hitting-time-dependence": 4,
     "aldous-krikun-log-tour-window": 3,
+    "aldous-mean-field-win-fractions": 4,
     "aldous-nonreversible-exponential-hitting": 4,
     "aldous-online-mst-limit": 4,
     "aldous-rotation-relaxation-log": 3,
@@ -759,6 +766,7 @@
     "convex-quadrangular-tori": 2,
     "conway-thrackle-curvature-bound": 2,
     "cooper-spencer-rotor-local-discrepancy": 3,
+    "coroianu-costarelli-neural-saturation": 4,
     "costakis-manoussos-sum-j-class": 2,
     "cox-palm-variability-and-mmpp": 4,
     "crease-free-pita-form": 3,
@@ -937,6 +945,7 @@
     "harmonic-measure-bias-monotonicity": 4,
     "hasebe-sakuma-free-convolution-powers": 4,
     "hasebe-ueda-free-stable-unimodality": 4,
+    "hattori-ohta-rimcompact-small-midsets": 4,
     "hazy-mako-hadamard-counterexamples": 3,
     "hempel-greedy-curve-complex-counterexample": 3,
     "herburt-dual-volumes-affine-sections": 3,
@@ -1182,6 +1191,7 @@
     "ramified-simple-abelian-maps": 2,
     "ramm-coupled-elliptic-nonuniqueness": 3,
     "ramras-fundamental-path": 3,
+    "random-graph-spanner-stretch": 4,
     "random-half-implies-small-transversal": 2,
     "rank-four-hasse-threefolds": 2,
     "rational-approximation-octahedron": 3,
@@ -1375,6 +1385,7 @@
     "strong-rudin-finite-extension": "Eventual equality would follow if the announced effective Mordell proof is confirmed; the finite gap remains."
   },
   "question_years": {
+    "aarts-oversteegen-irrational-torus-orbits": "1995",
     "abc-cramer-erdos-smooth-runs": "1955",
     "abc-square-implies-brocard-ramanujan": "1876",
     "abc-square-implies-primitive-jesmanowicz": "1956",
@@ -1398,6 +1409,7 @@
     "aldous-geometric-metropolis-relaxation": "2009",
     "aldous-hitting-time-dependence": "2010",
     "aldous-krikun-log-tour-window": "2005",
+    "aldous-mean-field-win-fractions": "2015",
     "aldous-nonreversible-exponential-hitting": "2010",
     "aldous-online-mst-limit": "2008",
     "aldous-rotation-relaxation-log": "2003",
@@ -1565,6 +1577,7 @@
     "convex-quadrangular-tori": "2009",
     "conway-thrackle-curvature-bound": "1971",
     "cooper-spencer-rotor-local-discrepancy": "2004",
+    "coroianu-costarelli-neural-saturation": "2024",
     "costakis-manoussos-sum-j-class": "2009",
     "cox-palm-variability-and-mmpp": "2018",
     "crease-free-pita-form": "2009",
@@ -1742,6 +1755,7 @@
     "harmonic-measure-bias-monotonicity": "1997",
     "hasebe-sakuma-free-convolution-powers": "2015",
     "hasebe-ueda-free-stable-unimodality": "2017",
+    "hattori-ohta-rimcompact-small-midsets": "1993",
     "hazy-mako-hadamard-counterexamples": "2023",
     "hempel-greedy-curve-complex-counterexample": "2008",
     "herburt-dual-volumes-affine-sections": "2009",
@@ -1986,6 +2000,7 @@
     "ramified-simple-abelian-maps": "2021; effective variant: 2026",
     "ramm-coupled-elliptic-nonuniqueness": "2006",
     "ramras-fundamental-path": "1997",
+    "random-graph-spanner-stretch": "2009",
     "random-half-implies-small-transversal": "1991",
     "rank-four-hasse-threefolds": "2022",
     "rational-approximation-octahedron": "2008",
