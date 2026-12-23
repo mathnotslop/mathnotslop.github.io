@@ -1642,7 +1642,11 @@
     "schlemm-poisson-binomial-validity-region": 3,
     "demaine-ku-unknotted-origami-boundary": 4,
     "nouiehed-ross-many-armed-bandit": 4,
-    "frankl-katona-three-rank-profiles": 4
+    "frankl-katona-three-rank-profiles": 4,
+    "fill-macdonald-disintegration-and-local-lipschitz": 3,
+    "liang-sagan-zhuang-cyclic-parity": 3,
+    "rudolf-sprungk-importance-mse": 3,
+    "benner-frechet-centers-and-costs": 2
   },
   "preprints": [
     {
@@ -2613,7 +2617,11 @@
     "schlemm-poisson-binomial-validity-region": "2014",
     "demaine-ku-unknotted-origami-boundary": "2014",
     "nouiehed-ross-many-armed-bandit": "2018",
-    "frankl-katona-three-rank-profiles": "1985"
+    "frankl-katona-three-rank-profiles": "1985",
+    "fill-macdonald-disintegration-and-local-lipschitz": "2025",
+    "liang-sagan-zhuang-cyclic-parity": "2022",
+    "rudolf-sprungk-importance-mse": "2018",
+    "benner-frechet-centers-and-costs": "2016"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
