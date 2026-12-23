@@ -1623,7 +1623,11 @@
     "durante-diagonal-hyperplane-copulas": 3,
     "mesiar-kalicka-bertino-all-diagonals": 4,
     "lewko-proportional-boolean-covering": 3,
-    "zitikis-singular-normalized-gini": 3
+    "zitikis-singular-normalized-gini": 3,
+    "shimane-mizokami-moore-mapping-spaces": 4,
+    "noel-scott-sudakov-hypergrid-supersaturation": 4,
+    "godbole-goyt-herdan-pudwell-eventual-monotonicity": 4,
+    "barany-furedi-sharp-simplex-cylinders": 4
   },
   "preprints": [
     {
@@ -2574,7 +2578,11 @@
     "durante-diagonal-hyperplane-copulas": "2015",
     "mesiar-kalicka-bertino-all-diagonals": "2018",
     "lewko-proportional-boolean-covering": "2016",
-    "zitikis-singular-normalized-gini": "2002"
+    "zitikis-singular-normalized-gini": "2002",
+    "shimane-mizokami-moore-mapping-spaces": "1999, 2002",
+    "noel-scott-sudakov-hypergrid-supersaturation": "2016",
+    "godbole-goyt-herdan-pudwell-eventual-monotonicity": "2012",
+    "barany-furedi-sharp-simplex-cylinders": "1988, 2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
