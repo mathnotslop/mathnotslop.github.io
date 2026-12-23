@@ -1699,7 +1699,11 @@
     "karhumaki-puzynina-rao-whiteland-class-growth": 4,
     "peric-vukovic-nonconjugate-hilbert-sharpness": 3,
     "janson-polya-uniform-rates": 4,
-    "gonzalez-merino-generalized-cone-extremum": 4
+    "gonzalez-merino-generalized-cone-extremum": 4,
+    "cox-obloj-ui-embedding-local-dimension": 4,
+    "benjamini-izkovsky-kesten-bridge-range-upper": 4,
+    "brightwell-thin-poset-balance": 4,
+    "himmelmann-schulze-winter-affine-rigidity": 4
   },
   "preprints": [
     {
@@ -2727,7 +2731,11 @@
     "karhumaki-puzynina-rao-whiteland-class-growth": "2016",
     "peric-vukovic-nonconjugate-hilbert-sharpness": "2009",
     "janson-polya-uniform-rates": "2019",
-    "gonzalez-merino-generalized-cone-extremum": "2020"
+    "gonzalez-merino-generalized-cone-extremum": "2020",
+    "cox-obloj-ui-embedding-local-dimension": "2006",
+    "benjamini-izkovsky-kesten-bridge-range-upper": "2006",
+    "brightwell-thin-poset-balance": "1989",
+    "himmelmann-schulze-winter-affine-rigidity": "2025"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
