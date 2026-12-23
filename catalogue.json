@@ -683,6 +683,7 @@
     "5": [
       "rudin-from-abc",
       "skolem-effective-vojta",
+      "presutti-stromquist-packing-2413-two-bubbles",
       "zaks-finite-rational-beckman-quarles",
       "gcd-matrix-multiples",
       "erdos-woods-twenty-terms"
@@ -1729,7 +1730,10 @@
     "alsina-reciprocal-involution": 4,
     "tabachnikov-mobius-conjugacy-one-secant": 4,
     "plakhov-maximal-trapped-set-dimension": 3,
-    "leskela-nonmonotone-supermodular-speed-chain": 3
+    "leskela-nonmonotone-supermodular-speed-chain": 3,
+    "dumitran-stewart-bounded-duplication": 4,
+    "sharp-minimum-squared-vertex-distances": 4,
+    "presutti-stromquist-packing-2413-two-bubbles": 5
   },
   "preprints": [
     {
@@ -2787,7 +2791,10 @@
     "alsina-reciprocal-involution": "1986",
     "tabachnikov-mobius-conjugacy-one-secant": "2021",
     "plakhov-maximal-trapped-set-dimension": "2021",
-    "leskela-nonmonotone-supermodular-speed-chain": "2022"
+    "leskela-nonmonotone-supermodular-speed-chain": "2022",
+    "dumitran-stewart-bounded-duplication": "2015",
+    "sharp-minimum-squared-vertex-distances": "2008",
+    "presutti-stromquist-packing-2413-two-bubbles": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
@@ -2796,6 +2803,7 @@
     "skolem-effective-vojta": "https://en.wikipedia.org/wiki/Skolem_problem",
     "word-representable-obstructions": "https://en.wikipedia.org/wiki/Word-representable_graph#Open_problems",
     "zaks-finite-rational-beckman-quarles": "https://de.wikipedia.org/wiki/Satz_von_Beckman_und_Quarles#Verallgemeinerungen_und_weitere_Ergebnisse",
-    "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung"
+    "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
+    "presutti-stromquist-packing-2413-two-bubbles": "https://en.wikipedia.org/wiki/Permutation_pattern#Packing_densities"
   }
 }
