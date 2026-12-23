@@ -433,7 +433,11 @@
       "strauch-four-l2-moment-problem",
       "strauch-scalar-product-distribution",
       "tokushige-sharp-star-stability-coefficient",
-      "eskenazis-nayar-tkocz-sharp-mixture-b-defect"
+      "eskenazis-nayar-tkocz-sharp-mixture-b-defect",
+      "orthogonal-square-dissections",
+      "lieby-antichain-overshoot",
+      "simic-shifted-stolarsky-log-convexity",
+      "alan-equal-support-equilibrium-measures"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -705,7 +709,8 @@
       "steiner-average-polar-volume",
       "lubinsky-modified-jackson-counterexample",
       "kolyada-critical-besov-rearrangement",
-      "bernini-ferrari-induced-bruhat-pattern-avoidance"
+      "bernini-ferrari-induced-bruhat-pattern-avoidance",
+      "mauldin-bernoulli-equivalence-finite"
     ],
     "5": [
       "rudin-from-abc",
@@ -1827,7 +1832,12 @@
     "eskenazis-nayar-tkocz-sharp-mixture-b-defect": 3,
     "lubinsky-modified-jackson-counterexample": 4,
     "kolyada-critical-besov-rearrangement": 4,
-    "bernini-ferrari-induced-bruhat-pattern-avoidance": 4
+    "bernini-ferrari-induced-bruhat-pattern-avoidance": 4,
+    "mauldin-bernoulli-equivalence-finite": 4,
+    "orthogonal-square-dissections": 3,
+    "lieby-antichain-overshoot": 3,
+    "simic-shifted-stolarsky-log-convexity": 3,
+    "alan-equal-support-equilibrium-measures": 3
   },
   "preprints": [
     {
@@ -2955,7 +2965,12 @@
     "eskenazis-nayar-tkocz-sharp-mixture-b-defect": "2016; 2018",
     "lubinsky-modified-jackson-counterexample": "2005; 2006",
     "kolyada-critical-besov-rearrangement": "2006; 2007",
-    "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006"
+    "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006",
+    "mauldin-bernoulli-equivalence-finite": "1990",
+    "orthogonal-square-dissections": "2023",
+    "lieby-antichain-overshoot": "1999",
+    "simic-shifted-stolarsky-log-convexity": "2008; 2009",
+    "alan-equal-support-equilibrium-measures": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
