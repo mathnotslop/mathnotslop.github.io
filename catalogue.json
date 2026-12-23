@@ -418,7 +418,9 @@
       "frankl-pach-separability-threshold",
       "equiangular-midpoint-circle-rigidity",
       "cooper-pattern-expectancy",
-      "nandakumar-longest-first-equipartition"
+      "nandakumar-longest-first-equipartition",
+      "arab-lando-oliveira-ias-distributional-order",
+      "matkowski-nowicka-witkowski-factorized-invariant-means"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -663,7 +665,13 @@
       "translated-central-sections-star-bodies",
       "strong-k-abelian-power-counts",
       "karasova-vejnar-two-map-topological-graphs",
-      "gessel-szego-not-n-rational"
+      "gessel-szego-not-n-rational",
+      "caffarelli-doust-weston-roundness-converse",
+      "kanel-belov-markelov-quadrilateral-straight-cuts",
+      "frankl-maximum-vc-class-count",
+      "sipacheva-lindelof-free-boolean",
+      "brass-lassak-inner-isosceles-triangle",
+      "elizalde-powered-catalan-asymptotics"
     ],
     "5": [
       "rudin-from-abc",
@@ -1569,7 +1577,15 @@
     "zamfirescu-nonopposite-intrinsic-diameter": 3,
     "zerner-stationary-poisson-interpolation": 4,
     "zero-radius-forest-singletons": 3,
-    "ziegler-nonprescribable-cube-facet": 3
+    "ziegler-nonprescribable-cube-facet": 3,
+    "arab-lando-oliveira-ias-distributional-order": 3,
+    "caffarelli-doust-weston-roundness-converse": 4,
+    "kanel-belov-markelov-quadrilateral-straight-cuts": 4,
+    "frankl-maximum-vc-class-count": 4,
+    "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
+    "sipacheva-lindelof-free-boolean": 4,
+    "brass-lassak-inner-isosceles-triangle": 4,
+    "elizalde-powered-catalan-asymptotics": 4
   },
   "preprints": [
     {
@@ -2482,7 +2498,15 @@
     "zamfirescu-nonopposite-intrinsic-diameter": "2009",
     "zerner-stationary-poisson-interpolation": "2010",
     "zero-radius-forest-singletons": "2020",
-    "ziegler-nonprescribable-cube-facet": "1995"
+    "ziegler-nonprescribable-cube-facet": "1995",
+    "arab-lando-oliveira-ias-distributional-order": "2024",
+    "caffarelli-doust-weston-roundness-converse": "2010",
+    "kanel-belov-markelov-quadrilateral-straight-cuts": "1998",
+    "frankl-maximum-vc-class-count": "1989",
+    "matkowski-nowicka-witkowski-factorized-invariant-means": "2015",
+    "sipacheva-lindelof-free-boolean": "2015",
+    "brass-lassak-inner-isosceles-triangle": "2000",
+    "elizalde-powered-catalan-asymptotics": "2005"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
