@@ -397,7 +397,11 @@
       "tabachnikov-null-geodesic-cayley",
       "gartside-pitz-suabedissen-locally-finite-point-decks",
       "orourke-joseph-six-shadows",
-      "gaetz-gao-ranked-sperner-codimension"
+      "gaetz-gao-ranked-sperner-codimension",
+      "merentes-sanchez-wiener-variation",
+      "wunderlich-closed-two-reflection",
+      "du-et-al-joint-reversal-power-avoidance",
+      "hazy-mako-multiplicative-hermite-hadamard"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -624,7 +628,8 @@
       "pitz-zfc-reconstruction-normality",
       "gerbner-saturating-sperner-diagonal",
       "wang-projections-complete-mixability",
-      "elizalde-mcnamara-consecutive-lattice-intervals"
+      "elizalde-mcnamara-consecutive-lattice-intervals",
+      "pales-lipschitz-convex-perturbation-strip"
     ],
     "5": [
       "rudin-from-abc",
@@ -1486,7 +1491,12 @@
     "gartside-pitz-suabedissen-locally-finite-point-decks": 3,
     "orourke-joseph-six-shadows": 3,
     "gaetz-gao-ranked-sperner-codimension": 3,
-    "elizalde-mcnamara-consecutive-lattice-intervals": 4
+    "elizalde-mcnamara-consecutive-lattice-intervals": 4,
+    "pales-lipschitz-convex-perturbation-strip": 4,
+    "merentes-sanchez-wiener-variation": 3,
+    "wunderlich-closed-two-reflection": 3,
+    "du-et-al-joint-reversal-power-avoidance": 3,
+    "hazy-mako-multiplicative-hermite-hadamard": 3
   },
   "preprints": [
     {
@@ -2355,7 +2365,12 @@
     "gartside-pitz-suabedissen-locally-finite-point-decks": "2015",
     "orourke-joseph-six-shadows": "1998",
     "gaetz-gao-ranked-sperner-codimension": "2019",
-    "elizalde-mcnamara-consecutive-lattice-intervals": "2015"
+    "elizalde-mcnamara-consecutive-lattice-intervals": "2015",
+    "pales-lipschitz-convex-perturbation-strip": "2002",
+    "merentes-sanchez-wiener-variation": "2011",
+    "wunderlich-closed-two-reflection": "1991",
+    "du-et-al-joint-reversal-power-avoidance": "2014",
+    "hazy-mako-multiplicative-hermite-hadamard": "2023"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
