@@ -369,7 +369,8 @@
       "altenberg-perron-monotonicity",
       "cccm-low-upper-shadow",
       "banakh-cauty-zarichnyi-almost-convex-metrics",
-      "tetrahedral-containment-by-edge-lengths"
+      "tetrahedral-containment-by-edge-lengths",
+      "nagata-rimcompact-ball-boundaries"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -567,7 +568,9 @@
       "random-graph-spanner-stretch",
       "coroianu-costarelli-neural-saturation",
       "ito-ohta-ono-hilbert-unique-midsets",
-      "holmgren-janson-quenched-cmj-depth"
+      "holmgren-janson-quenched-cmj-depth",
+      "nagata-sequence-metric-hilbert-cube",
+      "brownian-sheet-local-time-exponent"
     ],
     "5": [
       "rudin-from-abc",
@@ -712,6 +715,7 @@
     "brignall-ekhad-smith-vatter-almost-avoiding": 4,
     "britnell-wildon-involutive-reversibility": 4,
     "broman-infinite-binomial-gw-ordering": 4,
+    "brownian-sheet-local-time-exponent": 4,
     "brunner-abel-collocation-stability": 3,
     "bugeaud-luca-weighted-powers": 3,
     "bugeaud-radicals-two-powers": 3,
@@ -1113,6 +1117,8 @@
     "multibrot-surjective-holomorphic-maps": 3,
     "murai-nevo-topological-stacked-filling": 4,
     "murugan-saloff-coste-jump-threshold": 4,
+    "nagata-rimcompact-ball-boundaries": 3,
+    "nagata-sequence-metric-hilbert-cube": 4,
     "nagell-ljunggren-signed": 3,
     "nandakumar-near-perfect-connected-d3": 3,
     "nandakumar-near-perfect-connected-partitions": 3,
@@ -1528,6 +1534,7 @@
     "brignall-ekhad-smith-vatter-almost-avoiding": "2008",
     "britnell-wildon-involutive-reversibility": "2021",
     "broman-infinite-binomial-gw-ordering": "2014",
+    "brownian-sheet-local-time-exponent": "2002",
     "brunner-abel-collocation-stability": "1999",
     "bugeaud-luca-weighted-powers": "2006",
     "bugeaud-radicals-two-powers": "2016",
@@ -1927,6 +1934,8 @@
     "multibrot-surjective-holomorphic-maps": "2014",
     "murai-nevo-topological-stacked-filling": "2012",
     "murugan-saloff-coste-jump-threshold": "2014",
+    "nagata-rimcompact-ball-boundaries": "1982",
+    "nagata-sequence-metric-hilbert-cube": "1981",
     "nagell-ljunggren-signed": "2002",
     "nandakumar-near-perfect-connected-d3": "2010",
     "nandakumar-near-perfect-connected-partitions": "2010",
