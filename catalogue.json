@@ -356,7 +356,8 @@
       "aldous-shkolnikov-wright-fisher-crossing-laws",
       "mako-pales-approximate-supports",
       "balestro-martini-rosenthal-szasz",
-      "ehrenborg-level-poset-spectrum"
+      "ehrenborg-level-poset-spectrum",
+      "holmgren-janson-maximal-clades"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -524,7 +525,12 @@
       "englander-sieben-cookie-branching",
       "illanes-symmetric-square-crossing",
       "chebolu-frieze-melsted-sorkin-vickrey-factor-two",
-      "cdm-spearman-fixed-points"
+      "cdm-spearman-fixed-points",
+      "lassak-universal-cyclic-octagons",
+      "bhamidi-hofstad-sen-multiplicative-compactness",
+      "lassak-two-additional-pairs",
+      "goldschmidt-shortest-gadget",
+      "hasebe-ueda-free-stable-unimodality"
     ],
     "5": [
       "rudin-from-abc",
@@ -1286,7 +1292,13 @@
     "cdm-spearman-fixed-points": 4,
     "mako-pales-approximate-supports": 3,
     "balestro-martini-rosenthal-szasz": 3,
-    "ehrenborg-level-poset-spectrum": 3
+    "ehrenborg-level-poset-spectrum": 3,
+    "lassak-universal-cyclic-octagons": 4,
+    "holmgren-janson-maximal-clades": 3,
+    "bhamidi-hofstad-sen-multiplicative-compactness": 4,
+    "lassak-two-additional-pairs": 4,
+    "goldschmidt-shortest-gadget": 4,
+    "hasebe-ueda-free-stable-unimodality": 4
   },
   "preprints": [
     {
@@ -2055,7 +2067,13 @@
     "cdm-spearman-fixed-points": "2004",
     "mako-pales-approximate-supports": "2012",
     "balestro-martini-rosenthal-szasz": "2018",
-    "ehrenborg-level-poset-spectrum": "2010"
+    "ehrenborg-level-poset-spectrum": "2010",
+    "lassak-universal-cyclic-octagons": "2003",
+    "holmgren-janson-maximal-clades": "2016",
+    "bhamidi-hofstad-sen-multiplicative-compactness": "2015",
+    "lassak-two-additional-pairs": "2003",
+    "goldschmidt-shortest-gadget": "1987",
+    "hasebe-ueda-free-stable-unimodality": "2017"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
