@@ -420,7 +420,8 @@
       "cooper-pattern-expectancy",
       "nandakumar-longest-first-equipartition",
       "arab-lando-oliveira-ias-distributional-order",
-      "matkowski-nowicka-witkowski-factorized-invariant-means"
+      "matkowski-nowicka-witkowski-factorized-invariant-means",
+      "brass-lassak-circumscribed-triangle-equality"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -671,7 +672,10 @@
       "frankl-maximum-vc-class-count",
       "sipacheva-lindelof-free-boolean",
       "brass-lassak-inner-isosceles-triangle",
-      "elizalde-powered-catalan-asymptotics"
+      "elizalde-powered-catalan-asymptotics",
+      "bcz-finite-gromov-hausdorff-sigma",
+      "frigyik-gupta-bayes-error-moments",
+      "bauer-schneider-enclosing-ball-probability"
     ],
     "5": [
       "rudin-from-abc",
@@ -1585,7 +1589,11 @@
     "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
     "sipacheva-lindelof-free-boolean": 4,
     "brass-lassak-inner-isosceles-triangle": 4,
-    "elizalde-powered-catalan-asymptotics": 4
+    "elizalde-powered-catalan-asymptotics": 4,
+    "bcz-finite-gromov-hausdorff-sigma": 4,
+    "frigyik-gupta-bayes-error-moments": 4,
+    "brass-lassak-circumscribed-triangle-equality": 3,
+    "bauer-schneider-enclosing-ball-probability": 4
   },
   "preprints": [
     {
@@ -2506,7 +2514,11 @@
     "matkowski-nowicka-witkowski-factorized-invariant-means": "2015",
     "sipacheva-lindelof-free-boolean": "2015",
     "brass-lassak-inner-isosceles-triangle": "2000",
-    "elizalde-powered-catalan-asymptotics": "2005"
+    "elizalde-powered-catalan-asymptotics": "2005",
+    "bcz-finite-gromov-hausdorff-sigma": "2007",
+    "frigyik-gupta-bayes-error-moments": "2011",
+    "brass-lassak-circumscribed-triangle-equality": "2000",
+    "bauer-schneider-enclosing-ball-probability": "2004"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
