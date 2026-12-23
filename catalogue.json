@@ -414,14 +414,15 @@
       "dawson-unbounded-chebyshev-dimensions",
       "nandakumar-even-congruent-nonconvex-dissection",
       "mortici-dumitrescu-hu-gamma-remainders",
-      "galvin-partial-permutation-words"
+      "galvin-partial-permutation-words",
+      "matejicka-sharp-digamma-logmean-thresholds",
+      "frankl-pach-separability-threshold"
     ],
     "4": [
       "montejano-affine-revolution-sections",
       "mazya-cube-holder-exponent",
       "aldous-shkolnikov-downcrossing-variance",
       "messina-soberon-truncated-ball-helly",
-      "shephard-logarithmic-plane-sections",
       "zamfirescu-four-shortest-paths-open",
       "profeta-simon-hitting-velocity-nonid",
       "ciesielski-bounded-genocchi-peano-degrees",
@@ -646,7 +647,9 @@
       "vuillon-discrete-plane-patterns",
       "garcia-ferreira-ortiz-castillo-rational-sequences",
       "soltan-prescribed-face-partition-caratheodory",
-      "gabric-sawada-debruijn-max-discrepancy"
+      "gabric-sawada-debruijn-max-discrepancy",
+      "kaufmann-lipschitz-arc-annulus",
+      "wen-zhang-cyclic-polygon-area"
     ],
     "5": [
       "rudin-from-abc",
@@ -1367,7 +1370,7 @@
     "sharp-right-angle-diameter": 4,
     "shende-mazin-monotone-series": 3,
     "shephard-equiprojective-construction": 3,
-    "shephard-logarithmic-plane-sections": 4,
+    "shephard-logarithmic-plane-sections": 2,
     "shifted-elliptic-primitive-divisors": 3,
     "shorey-four-term-prime-supports": 2,
     "shorey-sparse-polynomial-powers": 3,
@@ -1530,7 +1533,11 @@
     "garcia-ferreira-ortiz-castillo-rational-sequences": 4,
     "soltan-prescribed-face-partition-caratheodory": 4,
     "galvin-partial-permutation-words": 3,
-    "gabric-sawada-debruijn-max-discrepancy": 4
+    "gabric-sawada-debruijn-max-discrepancy": 4,
+    "matejicka-sharp-digamma-logmean-thresholds": 3,
+    "kaufmann-lipschitz-arc-annulus": 4,
+    "frankl-pach-separability-threshold": 3,
+    "wen-zhang-cyclic-polygon-area": 4
   },
   "preprints": [
     {
@@ -2421,7 +2428,11 @@
     "garcia-ferreira-ortiz-castillo-rational-sequences": "2015",
     "soltan-prescribed-face-partition-caratheodory": "2011",
     "galvin-partial-permutation-words": "2011",
-    "gabric-sawada-debruijn-max-discrepancy": "2020"
+    "gabric-sawada-debruijn-max-discrepancy": "2020",
+    "matejicka-sharp-digamma-logmean-thresholds": "2018",
+    "kaufmann-lipschitz-arc-annulus": "2013",
+    "frankl-pach-separability-threshold": "2020",
+    "wen-zhang-cyclic-polygon-area": "2002"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
