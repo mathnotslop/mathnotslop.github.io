@@ -1745,7 +1745,12 @@
     "pillwein-eventual-jacobi-positivity": 4,
     "zhu-singleton-double-descent-alternation": 4,
     "hanni-prescribed-consecutive-pattern-asymptotics": 3,
-    "melzak-random-connected-sections": 4
+    "melzak-random-connected-sections": 4,
+    "orourke-perturbed-mirror-dark-rooms": 3,
+    "frankl-kupavskii-cross-iu-square-conjecture": 3,
+    "duffus-sands-two-level-interval-cover": 4,
+    "gfalop-perimeter-halving-finite-fibres": 3,
+    "dragomir-gosa-metric-sharp-constants": 3
   },
   "preprints": [
     {
@@ -2818,7 +2823,12 @@
     "pillwein-eventual-jacobi-positivity": "2008",
     "zhu-singleton-double-descent-alternation": "2019",
     "hanni-prescribed-consecutive-pattern-asymptotics": "2020",
-    "melzak-random-connected-sections": "1968"
+    "melzak-random-connected-sections": "1968",
+    "orourke-perturbed-mirror-dark-rooms": "2011",
+    "frankl-kupavskii-cross-iu-square-conjecture": "2022",
+    "duffus-sands-two-level-interval-cover": "2024",
+    "gfalop-perimeter-halving-finite-fibres": "2007",
+    "dragomir-gosa-metric-sharp-constants": "2004"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
