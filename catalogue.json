@@ -668,7 +668,6 @@
       "gessel-szego-not-n-rational",
       "caffarelli-doust-weston-roundness-converse",
       "kanel-belov-markelov-quadrilateral-straight-cuts",
-      "frankl-maximum-vc-class-count",
       "sipacheva-lindelof-free-boolean",
       "brass-lassak-inner-isosceles-triangle",
       "elizalde-powered-catalan-asymptotics",
@@ -1589,7 +1588,7 @@
     "arab-lando-oliveira-ias-distributional-order": 3,
     "caffarelli-doust-weston-roundness-converse": 4,
     "kanel-belov-markelov-quadrilateral-straight-cuts": 4,
-    "frankl-maximum-vc-class-count": 4,
+    "frankl-maximum-vc-class-count": 1,
     "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
     "sipacheva-lindelof-free-boolean": 4,
     "brass-lassak-inner-isosceles-triangle": 4,
@@ -1760,7 +1759,11 @@
     "alzer-berg-reciprocal-gini-gamma": 3,
     "strauch-totient-interval-laws": 4,
     "kell-busemann-concavity-quotients-midpoints": 4,
-    "rothschild-shahriari-geometric-cutset": 3
+    "rothschild-shahriari-geometric-cutset": 3,
+    "alzer-kwong-even-fejer-jackson-sharp-constants": 4,
+    "borchert-rampersad-tribonacci-palindrome-pairs": 3,
+    "rachev-maximal-distance-hyperbolicity": 4,
+    "muehle-nadeau-williams-type-b-indivisible-noncrossing": 4
   },
   "preprints": [
     {
@@ -2848,7 +2851,11 @@
     "alzer-berg-reciprocal-gini-gamma": "2006",
     "strauch-totient-interval-laws": "2013",
     "kell-busemann-concavity-quotients-midpoints": "2016",
-    "rothschild-shahriari-geometric-cutset": "2006"
+    "rothschild-shahriari-geometric-cutset": "2006",
+    "alzer-kwong-even-fejer-jackson-sharp-constants": "2019",
+    "borchert-rampersad-tribonacci-palindrome-pairs": "2015",
+    "rachev-maximal-distance-hyperbolicity": "1991",
+    "muehle-nadeau-williams-type-b-indivisible-noncrossing": "2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",

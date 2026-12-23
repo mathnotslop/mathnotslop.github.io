@@ -385,7 +385,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     kind_file = source/'result-types.json'
     result_types = (json.loads(kind_file.read_text(encoding='utf-8'))
                     if kind_file.is_file() and not kind_file.is_symlink() else {})
-    kinds = {'Proof', 'Refutation', 'Reduction', 'Reformulation', 'Case reduction', 'Proof via reduction', 'Restricted proof', 'Finite verification', 'Example', 'Counterexample', 'Bounds', 'Certified approximation'}
+    kinds = {'Proof', 'Refutation', 'Reduction', 'Reformulation', 'Case reduction', 'Proof via reduction', 'Restricted proof', 'Finite verification', 'Example', 'Counterexample', 'Bounds', 'Certified approximation', 'Priority correction'}
     if not isinstance(result_types, dict) or any(
             key not in slugs or not isinstance(val, str) or val not in kinds
             for key, val in result_types.items()):
@@ -924,6 +924,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
              '<strong>Refutation</strong> or <strong>Counterexample</strong> shows that the specified claim fails. '
              '<strong>Reduction</strong> gives an implication but does not claim an unconditional solution. '
              '<strong>Bounds</strong>, <strong>Certified approximation</strong>, and <strong>Finite verification</strong> report exactly those kinds of partial progress. '
+             '<strong>Priority correction</strong> records a rediscovery or withdrawn novelty claim; it is not a new solution. ' 
              'The scope and Lean verification are stated separately.</p></details>'
              '<p id="no-notes" class="catalogue-empty" hidden>No results match these filters.</p>'
              +cards+'</section>')
