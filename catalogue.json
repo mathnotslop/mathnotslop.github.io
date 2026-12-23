@@ -341,7 +341,10 @@
       "donnart-simon-ar-persistence-moments",
       "greenspan-no-concyclic-quadruple",
       "levin-peres-wilmer-ising-finite-time-diameter",
-      "steinerberger-strauch-iterated-difference-density"
+      "steinerberger-strauch-iterated-difference-density",
+      "grove-distinct-fan-areas",
+      "ger-almost-higher-order-jensen-convexity",
+      "janson-szpankowski-biased-elimination-limit"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -484,7 +487,10 @@
       "vu-random-polytope-vertex-monotonicity",
       "beermann-reitzner-eventual-hull-volume-monotonicity",
       "almira-muntz-series-zeros",
-      "bkyy-transient-range-entropy"
+      "bkyy-transient-range-entropy",
+      "eggleston-valentine-vector-sums",
+      "fagin-backoff-null-limits",
+      "janson-finite-hub-dendron"
     ],
     "5": [
       "rudin-from-abc",
@@ -1206,7 +1212,13 @@
     "steiner-ball-cover-anchor": 3,
     "almira-muntz-series-zeros": 4,
     "bkyy-transient-range-entropy": 4,
-    "steinerberger-strauch-iterated-difference-density": 3
+    "steinerberger-strauch-iterated-difference-density": 3,
+    "eggleston-valentine-vector-sums": 4,
+    "grove-distinct-fan-areas": 3,
+    "fagin-backoff-null-limits": 4,
+    "ger-almost-higher-order-jensen-convexity": 3,
+    "janson-szpankowski-biased-elimination-limit": 3,
+    "janson-finite-hub-dendron": 4
   },
   "preprints": [
     {
@@ -1935,7 +1947,13 @@
     "steiner-ball-cover-anchor": "2013",
     "almira-muntz-series-zeros": "2006",
     "bkyy-transient-range-entropy": "2009",
-    "steinerberger-strauch-iterated-difference-density": "2010"
+    "steinerberger-strauch-iterated-difference-density": "2010",
+    "eggleston-valentine-vector-sums": "1982",
+    "grove-distinct-fan-areas": "1990",
+    "fagin-backoff-null-limits": "2001",
+    "ger-almost-higher-order-jensen-convexity": "2011",
+    "janson-szpankowski-biased-elimination-limit": "1996",
+    "janson-finite-hub-dendron": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
