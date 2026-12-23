@@ -432,7 +432,8 @@
       "kolpakov-kucherov-tarannikov-walter-density",
       "strauch-four-l2-moment-problem",
       "strauch-scalar-product-distribution",
-      "tokushige-sharp-star-stability-coefficient"
+      "tokushige-sharp-star-stability-coefficient",
+      "eskenazis-nayar-tkocz-sharp-mixture-b-defect"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -701,7 +702,10 @@
       "finite-prescribed-area-triangle-dissections",
       "gerbner-lemons-palmer-patkos-szecsi-almost-intersecting",
       "bounded-incongruent-unit-area-rectangles",
-      "steiner-average-polar-volume"
+      "steiner-average-polar-volume",
+      "lubinsky-modified-jackson-counterexample",
+      "kolyada-critical-besov-rearrangement",
+      "bernini-ferrari-induced-bruhat-pattern-avoidance"
     ],
     "5": [
       "rudin-from-abc",
@@ -1819,7 +1823,11 @@
     "bounded-incongruent-unit-area-rectangles": 4,
     "strauch-scalar-product-distribution": 3,
     "steiner-average-polar-volume": 4,
-    "tokushige-sharp-star-stability-coefficient": 3
+    "tokushige-sharp-star-stability-coefficient": 3,
+    "eskenazis-nayar-tkocz-sharp-mixture-b-defect": 3,
+    "lubinsky-modified-jackson-counterexample": 4,
+    "kolyada-critical-besov-rearrangement": 4,
+    "bernini-ferrari-induced-bruhat-pattern-avoidance": 4
   },
   "preprints": [
     {
@@ -2943,7 +2951,11 @@
     "bounded-incongruent-unit-area-rectangles": "2014; 2016",
     "strauch-scalar-product-distribution": "2003",
     "steiner-average-polar-volume": "2010",
-    "tokushige-sharp-star-stability-coefficient": "2021; 2022"
+    "tokushige-sharp-star-stability-coefficient": "2021; 2022",
+    "eskenazis-nayar-tkocz-sharp-mixture-b-defect": "2016; 2018",
+    "lubinsky-modified-jackson-counterexample": "2005; 2006",
+    "kolyada-critical-besov-rearrangement": "2006; 2007",
+    "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
