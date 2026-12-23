@@ -340,7 +340,8 @@
       "ricceri-critical-growth-path-connectedness",
       "donnart-simon-ar-persistence-moments",
       "greenspan-no-concyclic-quadruple",
-      "levin-peres-wilmer-ising-finite-time-diameter"
+      "levin-peres-wilmer-ising-finite-time-diameter",
+      "steinerberger-strauch-iterated-difference-density"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -481,7 +482,9 @@
       "cfg-a29-roads-on-convex-surfaces",
       "aron-holomorphic-factorization-components",
       "vu-random-polytope-vertex-monotonicity",
-      "beermann-reitzner-eventual-hull-volume-monotonicity"
+      "beermann-reitzner-eventual-hull-volume-monotonicity",
+      "almira-muntz-series-zeros",
+      "bkyy-transient-range-entropy"
     ],
     "5": [
       "rudin-from-abc",
@@ -1200,7 +1203,10 @@
     "ciesielski-bounded-genocchi-peano-degrees": 4,
     "raducan-sample-coordinatewise-extremes": 4,
     "hazy-mako-hadamard-counterexamples": 3,
-    "steiner-ball-cover-anchor": 3
+    "steiner-ball-cover-anchor": 3,
+    "almira-muntz-series-zeros": 4,
+    "bkyy-transient-range-entropy": 4,
+    "steinerberger-strauch-iterated-difference-density": 3
   },
   "preprints": [
     {
@@ -1926,7 +1932,10 @@
     "ciesielski-bounded-genocchi-peano-degrees": "2018",
     "raducan-sample-coordinatewise-extremes": "2022",
     "hazy-mako-hadamard-counterexamples": "2023",
-    "steiner-ball-cover-anchor": "2013"
+    "steiner-ball-cover-anchor": "2013",
+    "almira-muntz-series-zeros": "2006",
+    "bkyy-transient-range-entropy": "2009",
+    "steinerberger-strauch-iterated-difference-density": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
