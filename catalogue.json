@@ -360,7 +360,10 @@
       "holmgren-janson-maximal-clades",
       "barany-hug-schneider-affine-diameter-finiteness",
       "rogalski-saint-raymond-symmetric-perimeter-ratio",
-      "fejes-toth-concentric-polytope-shell"
+      "fejes-toth-concentric-polytope-shell",
+      "arbel-deblasi-prunster-conditional-stick-breaking",
+      "bieri-minimum-width-diameter-perimeter",
+      "bogdan-burdzy-chen-stable-exit-depth"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -546,7 +549,9 @@
       "gilanyi-pales-fixed-step-wright-convexity",
       "mertens-roommates-odd-cycle-law",
       "gilanyi-pales-cyclic-step-convexity",
-      "caravenna-deuschel-bridge-persistence"
+      "caravenna-deuschel-bridge-persistence",
+      "banakh-voytsitskyy-uniform-hyperspace-characterization",
+      "bellamy-lysko-fupcon-solenoid-products"
     ],
     "5": [
       "rudin-from-abc",
@@ -1330,7 +1335,12 @@
     "gilanyi-pales-cyclic-step-convexity": 4,
     "rogalski-saint-raymond-symmetric-perimeter-ratio": 3,
     "fejes-toth-concentric-polytope-shell": 3,
-    "caravenna-deuschel-bridge-persistence": 4
+    "caravenna-deuschel-bridge-persistence": 4,
+    "banakh-voytsitskyy-uniform-hyperspace-characterization": 4,
+    "arbel-deblasi-prunster-conditional-stick-breaking": 3,
+    "bieri-minimum-width-diameter-perimeter": 3,
+    "bogdan-burdzy-chen-stable-exit-depth": 3,
+    "bellamy-lysko-fupcon-solenoid-products": 4
   },
   "preprints": [
     {
@@ -2121,7 +2131,12 @@
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "rogalski-saint-raymond-symmetric-perimeter-ratio": "1985",
     "fejes-toth-concentric-polytope-shell": "1948",
-    "caravenna-deuschel-bridge-persistence": "2007"
+    "caravenna-deuschel-bridge-persistence": "2007",
+    "banakh-voytsitskyy-uniform-hyperspace-characterization": "2005",
+    "arbel-deblasi-prunster-conditional-stick-breaking": "2018",
+    "bieri-minimum-width-diameter-perimeter": "1979",
+    "bogdan-burdzy-chen-stable-exit-depth": "2003",
+    "bellamy-lysko-fupcon-solenoid-products": "2014"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
