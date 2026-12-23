@@ -416,7 +416,8 @@
       "mortici-dumitrescu-hu-gamma-remainders",
       "galvin-partial-permutation-words",
       "matejicka-sharp-digamma-logmean-thresholds",
-      "frankl-pach-separability-threshold"
+      "frankl-pach-separability-threshold",
+      "equiangular-midpoint-circle-rigidity"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -649,7 +650,9 @@
       "soltan-prescribed-face-partition-caratheodory",
       "gabric-sawada-debruijn-max-discrepancy",
       "kaufmann-lipschitz-arc-annulus",
-      "wen-zhang-cyclic-polygon-area"
+      "wen-zhang-cyclic-polygon-area",
+      "kloeckner-minkowski-ultrametric-skeletons",
+      "patkos-trace-sperner"
     ],
     "5": [
       "rudin-from-abc",
@@ -1537,7 +1540,13 @@
     "matejicka-sharp-digamma-logmean-thresholds": 3,
     "kaufmann-lipschitz-arc-annulus": 4,
     "frankl-pach-separability-threshold": 3,
-    "wen-zhang-cyclic-polygon-area": 4
+    "wen-zhang-cyclic-polygon-area": 4,
+    "kloeckner-minkowski-ultrametric-skeletons": 4,
+    "equiangular-midpoint-circle-rigidity": 3,
+    "patkos-trace-sperner": 4,
+    "trenk-total-weak-discrepancy-flow": 2,
+    "unlocking-open-nine-square-chain": 3,
+    "illanes-nadler-contractible-finite-subset-hyperspaces": 3
   },
   "preprints": [
     {
@@ -2432,7 +2441,13 @@
     "matejicka-sharp-digamma-logmean-thresholds": "2018",
     "kaufmann-lipschitz-arc-annulus": "2013",
     "frankl-pach-separability-threshold": "2020",
-    "wen-zhang-cyclic-polygon-area": "2002"
+    "wen-zhang-cyclic-polygon-area": "2002",
+    "kloeckner-minkowski-ultrametric-skeletons": 2013,
+    "equiangular-midpoint-circle-rigidity": 2015,
+    "patkos-trace-sperner": 2011,
+    "trenk-total-weak-discrepancy-flow": 2010,
+    "unlocking-open-nine-square-chain": 2010,
+    "illanes-nadler-contractible-finite-subset-hyperspaces": 1999
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
