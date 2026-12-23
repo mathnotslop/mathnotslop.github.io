@@ -394,7 +394,10 @@
       "sojka-exterior-near-far-tomography",
       "ye-li-periodic-analytic-optimal-quadrature",
       "huova-saarela-strong-abelian-powers",
-      "tabachnikov-null-geodesic-cayley"
+      "tabachnikov-null-geodesic-cayley",
+      "gartside-pitz-suabedissen-locally-finite-point-decks",
+      "orourke-joseph-six-shadows",
+      "gaetz-gao-ranked-sperner-codimension"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -619,7 +622,9 @@
       "li-varentropy-equality-gamma-contraction",
       "makeev-central-regular-hexagon",
       "pitz-zfc-reconstruction-normality",
-      "gerbner-saturating-sperner-diagonal"
+      "gerbner-saturating-sperner-diagonal",
+      "wang-projections-complete-mixability",
+      "elizalde-mcnamara-consecutive-lattice-intervals"
     ],
     "5": [
       "rudin-from-abc",
@@ -1476,7 +1481,12 @@
     "ye-li-periodic-analytic-optimal-quadrature": 3,
     "huova-saarela-strong-abelian-powers": 3,
     "gerbner-saturating-sperner-diagonal": 4,
-    "tabachnikov-null-geodesic-cayley": 3
+    "tabachnikov-null-geodesic-cayley": 3,
+    "wang-projections-complete-mixability": 4,
+    "gartside-pitz-suabedissen-locally-finite-point-decks": 3,
+    "orourke-joseph-six-shadows": 3,
+    "gaetz-gao-ranked-sperner-codimension": 3,
+    "elizalde-mcnamara-consecutive-lattice-intervals": 4
   },
   "preprints": [
     {
@@ -2340,7 +2350,12 @@
     "ye-li-periodic-analytic-optimal-quadrature": "2011",
     "huova-saarela-strong-abelian-powers": "2013",
     "gerbner-saturating-sperner-diagonal": "2011",
-    "tabachnikov-null-geodesic-cayley": "2012"
+    "tabachnikov-null-geodesic-cayley": "2012",
+    "wang-projections-complete-mixability": "2015",
+    "gartside-pitz-suabedissen-locally-finite-point-decks": "2015",
+    "orourke-joseph-six-shadows": "1998",
+    "gaetz-gao-ranked-sperner-codimension": "2019",
+    "elizalde-mcnamara-consecutive-lattice-intervals": "2015"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
