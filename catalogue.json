@@ -348,7 +348,9 @@
       "comets-menshikov-volkov-wade-barycentric-transience",
       "illanes-simon-open-mean-infinite-dendrite",
       "nikodem-variable-weights-midpoint",
-      "holroyd-liggett-two-dependent-hard-core"
+      "holroyd-liggett-two-dependent-hard-core",
+      "mesiar-copula-transforms",
+      "volkov-distant-slit-escape"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -507,7 +509,9 @@
       "kiss-pales-one-sided-rational-convexity",
       "holroyd-one-dependent-lattice-coloring",
       "steinhaus-three-shortest-paths",
-      "cervetti-ferrari-two-cyclic-patterns"
+      "cervetti-ferrari-two-cyclic-patterns",
+      "soltan-recessional-quadric-sections",
+      "chmielinski-nonlinear-orthogonality"
     ],
     "5": [
       "rudin-from-abc",
@@ -1252,7 +1256,11 @@
     "holroyd-liggett-two-dependent-hard-core": 3,
     "holroyd-one-dependent-lattice-coloring": 4,
     "steinhaus-three-shortest-paths": 4,
-    "cervetti-ferrari-two-cyclic-patterns": 4
+    "cervetti-ferrari-two-cyclic-patterns": 4,
+    "mesiar-copula-transforms": 3,
+    "soltan-recessional-quadric-sections": 4,
+    "volkov-distant-slit-escape": 3,
+    "chmielinski-nonlinear-orthogonality": 4
   },
   "preprints": [
     {
@@ -2004,7 +2012,11 @@
     "holroyd-liggett-two-dependent-hard-core": "2014",
     "holroyd-one-dependent-lattice-coloring": "2023",
     "steinhaus-three-shortest-paths": "1991",
-    "cervetti-ferrari-two-cyclic-patterns": "2022"
+    "cervetti-ferrari-two-cyclic-patterns": "2022",
+    "mesiar-copula-transforms": "2014",
+    "soltan-recessional-quadric-sections": "2019",
+    "volkov-distant-slit-escape": "2005",
+    "chmielinski-nonlinear-orthogonality": "2008"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
