@@ -1669,7 +1669,13 @@
     "wergen-majumdar-schehr-finite-variance-records": 4,
     "daykin-kleitman-west-square-divisor-extremum": 3,
     "elizalde-noy-avoidance-reciprocal-pole": 4,
-    "milman-rotem-sharp-geometric-mean-volume": 4
+    "milman-rotem-sharp-geometric-mean-volume": 4,
+    "wagner-odd-diameter-three-chain-free": 4,
+    "denzler-multidimensional-opial-attainment": 4,
+    "larsson-carlson-product-simplex": 3,
+    "topp67-exact-fair-convex-optimization": 3,
+    "wergen-majumdar-schehr-levy-record-maxwell": 4,
+    "intersection-body-periods-global-attraction": 4
   },
   "preprints": [
     {
@@ -2667,7 +2673,13 @@
     "wergen-majumdar-schehr-finite-variance-records": "2012",
     "daykin-kleitman-west-square-divisor-extremum": "1979",
     "elizalde-noy-avoidance-reciprocal-pole": "2012",
-    "milman-rotem-sharp-geometric-mean-volume": "2017"
+    "milman-rotem-sharp-geometric-mean-volume": "2017",
+    "wagner-odd-diameter-three-chain-free": "2019",
+    "denzler-multidimensional-opial-attainment": "2004",
+    "larsson-carlson-product-simplex": "2003",
+    "topp67-exact-fair-convex-optimization": "2007",
+    "wergen-majumdar-schehr-levy-record-maxwell": "2012",
+    "intersection-body-periods-global-attraction": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
