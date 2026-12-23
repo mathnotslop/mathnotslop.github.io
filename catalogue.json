@@ -344,7 +344,8 @@
       "steinerberger-strauch-iterated-difference-density",
       "grove-distinct-fan-areas",
       "ger-almost-higher-order-jensen-convexity",
-      "janson-szpankowski-biased-elimination-limit"
+      "janson-szpankowski-biased-elimination-limit",
+      "comets-menshikov-volkov-wade-barycentric-transience"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -490,7 +491,11 @@
       "bkyy-transient-range-entropy",
       "eggleston-valentine-vector-sums",
       "fagin-backoff-null-limits",
-      "janson-finite-hub-dendron"
+      "janson-finite-hub-dendron",
+      "castaneda-third-finite-subset-product",
+      "pales-stability-monotonicity",
+      "murugan-saloff-coste-jump-threshold",
+      "soltan-planar-chord-division-quadrics"
     ],
     "5": [
       "rudin-from-abc",
@@ -1218,7 +1223,12 @@
     "fagin-backoff-null-limits": 4,
     "ger-almost-higher-order-jensen-convexity": 3,
     "janson-szpankowski-biased-elimination-limit": 3,
-    "janson-finite-hub-dendron": 4
+    "janson-finite-hub-dendron": 4,
+    "comets-menshikov-volkov-wade-barycentric-transience": 3,
+    "castaneda-third-finite-subset-product": 4,
+    "pales-stability-monotonicity": 4,
+    "murugan-saloff-coste-jump-threshold": 4,
+    "soltan-planar-chord-division-quadrics": 4
   },
   "preprints": [
     {
@@ -1953,7 +1963,12 @@
     "fagin-backoff-null-limits": "2001",
     "ger-almost-higher-order-jensen-convexity": "2011",
     "janson-szpankowski-biased-elimination-limit": "1996",
-    "janson-finite-hub-dendron": "2020"
+    "janson-finite-hub-dendron": "2020",
+    "comets-menshikov-volkov-wade-barycentric-transience": "2010",
+    "castaneda-third-finite-subset-product": "2004",
+    "pales-stability-monotonicity": "2019",
+    "murugan-saloff-coste-jump-threshold": "2014",
+    "soltan-planar-chord-division-quadrics": "2011"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
