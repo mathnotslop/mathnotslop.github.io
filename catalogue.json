@@ -352,7 +352,8 @@
       "mesiar-copula-transforms",
       "volkov-distant-slit-escape",
       "cfg-a15-perimeter-symmetry",
-      "stoyanov-rounding-moment-determinacy"
+      "stoyanov-rounding-moment-determinacy",
+      "aldous-shkolnikov-wright-fisher-crossing-laws"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -516,7 +517,10 @@
       "chmielinski-nonlinear-orthogonality",
       "lin-stoyanov-power-product-determinacy",
       "stoyanov-exponential-cube-stieltjes",
-      "turnsek-prehilbert-orthogonality"
+      "turnsek-prehilbert-orthogonality",
+      "englander-sieben-cookie-branching",
+      "illanes-symmetric-square-crossing",
+      "chebolu-frieze-melsted-sorkin-vickrey-factor-two"
     ],
     "5": [
       "rudin-from-abc",
@@ -1270,7 +1274,11 @@
     "lin-stoyanov-power-product-determinacy": 4,
     "stoyanov-rounding-moment-determinacy": 3,
     "stoyanov-exponential-cube-stieltjes": 4,
-    "turnsek-prehilbert-orthogonality": 4
+    "turnsek-prehilbert-orthogonality": 4,
+    "englander-sieben-cookie-branching": 4,
+    "aldous-shkolnikov-wright-fisher-crossing-laws": 3,
+    "illanes-symmetric-square-crossing": 4,
+    "chebolu-frieze-melsted-sorkin-vickrey-factor-two": 4
   },
   "preprints": [
     {
@@ -2031,7 +2039,11 @@
     "lin-stoyanov-power-product-determinacy": "2014",
     "stoyanov-rounding-moment-determinacy": "2014",
     "stoyanov-exponential-cube-stieltjes": "2015",
-    "turnsek-prehilbert-orthogonality": "2010"
+    "turnsek-prehilbert-orthogonality": "2010",
+    "englander-sieben-cookie-branching": "2010",
+    "aldous-shkolnikov-wright-fisher-crossing-laws": "2012",
+    "illanes-symmetric-square-crossing": "2008",
+    "chebolu-frieze-melsted-sorkin-vickrey-factor-two": "2009"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
