@@ -1694,7 +1694,12 @@
     "evans-pitman-tang-all-double-time-projections": 4,
     "kitaev-alternating-co-unimodal-distributions": 3,
     "hirschorn-upper-shades-four-conjectures": 4,
-    "mane-poisson-order-first-double-mode": 3
+    "mane-poisson-order-first-double-mode": 3,
+    "keszegh-palvolgyi-pseudohemisphere-shallow-hitting": 4,
+    "karhumaki-puzynina-rao-whiteland-class-growth": 4,
+    "peric-vukovic-nonconjugate-hilbert-sharpness": 3,
+    "janson-polya-uniform-rates": 4,
+    "gonzalez-merino-generalized-cone-extremum": 4
   },
   "preprints": [
     {
@@ -2717,7 +2722,12 @@
     "evans-pitman-tang-all-double-time-projections": "2015",
     "kitaev-alternating-co-unimodal-distributions": "2006",
     "hirschorn-upper-shades-four-conjectures": "2008",
-    "mane-poisson-order-first-double-mode": "2023"
+    "mane-poisson-order-first-double-mode": "2023",
+    "keszegh-palvolgyi-pseudohemisphere-shallow-hitting": "2015",
+    "karhumaki-puzynina-rao-whiteland-class-growth": "2016",
+    "peric-vukovic-nonconjugate-hilbert-sharpness": "2009",
+    "janson-polya-uniform-rates": "2019",
+    "gonzalez-merino-generalized-cone-extremum": "2020"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
