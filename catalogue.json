@@ -1680,7 +1680,11 @@
     "zhivkov-ambiguous-farthest-convex-hyperspace": 4,
     "sjodin-metric-projection-sharp-p-three": 4,
     "anisiu-blazsik-kasa-maximal-complexity-count": 3,
-    "sroysang-hardy-hilbert-arbitrary-transform": 3
+    "sroysang-hardy-hilbert-arbitrary-transform": 3,
+    "ahsanullah-yanev-onica-fewer-logistic-rank-identities": 3,
+    "das-gan-sudakov-odd-two-fork": 3,
+    "alodat-alrawwash-order-fields-expected-local-maxima": 4,
+    "alsmeyer-kabluchko-marynych-vysotsky-joint-hull-lengths": 4
   },
   "preprints": [
     {
@@ -2689,7 +2693,11 @@
     "zhivkov-ambiguous-farthest-convex-hyperspace": "1995",
     "sjodin-metric-projection-sharp-p-three": "2018",
     "anisiu-blazsik-kasa-maximal-complexity-count": "2002",
-    "sroysang-hardy-hilbert-arbitrary-transform": "2013"
+    "sroysang-hardy-hilbert-arbitrary-transform": "2013",
+    "ahsanullah-yanev-onica-fewer-logistic-rank-identities": "2012",
+    "das-gan-sudakov-odd-two-fork": "2013",
+    "alodat-alrawwash-order-fields-expected-local-maxima": "2013",
+    "alsmeyer-kabluchko-marynych-vysotsky-joint-hull-lengths": "2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
