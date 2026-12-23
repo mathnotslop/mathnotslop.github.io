@@ -19,6 +19,9 @@ python -m http.server --directory dist 8000
 
 The generated pages, sitemap and PDFs are not committed here. The website is
 the reading copy; each note links to its source and downloadable proof.
+Cross-note references in the source notes should use the canonical public URL
+`https://mathnotslop.github.io/notes/<slug>/`; relative links to sibling source
+directories resolve to the repository layout rather than published Pages URLs.
 
 ## Note PDF format
 
