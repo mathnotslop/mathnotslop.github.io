@@ -345,7 +345,8 @@
       "grove-distinct-fan-areas",
       "ger-almost-higher-order-jensen-convexity",
       "janson-szpankowski-biased-elimination-limit",
-      "comets-menshikov-volkov-wade-barycentric-transience"
+      "comets-menshikov-volkov-wade-barycentric-transience",
+      "illanes-simon-open-mean-infinite-dendrite"
     ],
     "4": [
       "montejano-affine-revolution-sections",
@@ -495,7 +496,12 @@
       "castaneda-third-finite-subset-product",
       "pales-stability-monotonicity",
       "murugan-saloff-coste-jump-threshold",
-      "soltan-planar-chord-division-quadrics"
+      "soltan-planar-chord-division-quadrics",
+      "berzunza-janson-modified-width",
+      "berzunza-janson-distance-profile-moment",
+      "castaneda-illanes-cross-order-recognition",
+      "castaneda-unicoherence-cantor-suspension",
+      "soltan-arbitrary-point-quadric-sections"
     ],
     "5": [
       "rudin-from-abc",
@@ -1228,7 +1234,13 @@
     "castaneda-third-finite-subset-product": 4,
     "pales-stability-monotonicity": 4,
     "murugan-saloff-coste-jump-threshold": 4,
-    "soltan-planar-chord-division-quadrics": 4
+    "soltan-planar-chord-division-quadrics": 4,
+    "berzunza-janson-modified-width": 4,
+    "berzunza-janson-distance-profile-moment": 4,
+    "castaneda-illanes-cross-order-recognition": 4,
+    "castaneda-unicoherence-cantor-suspension": 4,
+    "illanes-simon-open-mean-infinite-dendrite": 3,
+    "soltan-arbitrary-point-quadric-sections": 4
   },
   "preprints": [
     {
@@ -1968,7 +1980,13 @@
     "castaneda-third-finite-subset-product": "2004",
     "pales-stability-monotonicity": "2019",
     "murugan-saloff-coste-jump-threshold": "2014",
-    "soltan-planar-chord-division-quadrics": "2011"
+    "soltan-planar-chord-division-quadrics": "2011",
+    "berzunza-janson-modified-width": "2020",
+    "berzunza-janson-distance-profile-moment": "2020",
+    "castaneda-illanes-cross-order-recognition": "2006",
+    "castaneda-unicoherence-cantor-suspension": "1998",
+    "illanes-simon-open-mean-infinite-dendrite": "2003",
+    "soltan-arbitrary-point-quadric-sections": "2010"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
