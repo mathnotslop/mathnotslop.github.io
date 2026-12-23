@@ -429,7 +429,10 @@
       "cheong-goaoc-nicaud-permutation-trace-threshold",
       "glasauer-affine-support-simplices",
       "haddad-regular-polygon-convolution",
-      "kolpakov-kucherov-tarannikov-walter-density"
+      "kolpakov-kucherov-tarannikov-walter-density",
+      "strauch-four-l2-moment-problem",
+      "strauch-scalar-product-distribution",
+      "tokushige-sharp-star-stability-coefficient"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -695,7 +698,10 @@
       "strict-inside-out-hinged-dissections",
       "chistyakov-galkin-critical-p-variation-selection",
       "pekoz-rollin-ross-immigration-urn-limit",
-      "finite-prescribed-area-triangle-dissections"
+      "finite-prescribed-area-triangle-dissections",
+      "gerbner-lemons-palmer-patkos-szecsi-almost-intersecting",
+      "bounded-incongruent-unit-area-rectangles",
+      "steiner-average-polar-volume"
     ],
     "5": [
       "rudin-from-abc",
@@ -1807,7 +1813,13 @@
     "pekoz-rollin-ross-immigration-urn-limit": 4,
     "haddad-regular-polygon-convolution": 3,
     "kolpakov-kucherov-tarannikov-walter-density": 3,
-    "finite-prescribed-area-triangle-dissections": 4
+    "finite-prescribed-area-triangle-dissections": 4,
+    "strauch-four-l2-moment-problem": 3,
+    "gerbner-lemons-palmer-patkos-szecsi-almost-intersecting": 4,
+    "bounded-incongruent-unit-area-rectangles": 4,
+    "strauch-scalar-product-distribution": 3,
+    "steiner-average-polar-volume": 4,
+    "tokushige-sharp-star-stability-coefficient": 3
   },
   "preprints": [
     {
@@ -2925,7 +2937,13 @@
     "pekoz-rollin-ross-immigration-urn-limit": "2016; 2017",
     "haddad-regular-polygon-convolution": "2024",
     "kolpakov-kucherov-tarannikov-walter-density": "1999",
-    "finite-prescribed-area-triangle-dissections": "1990; 2016; 2019"
+    "finite-prescribed-area-triangle-dissections": "1990; 2016; 2019",
+    "strauch-four-l2-moment-problem": "2013",
+    "gerbner-lemons-palmer-patkos-szecsi-almost-intersecting": "2010; 2012",
+    "bounded-incongruent-unit-area-rectangles": "2014; 2016",
+    "strauch-scalar-product-distribution": "2003",
+    "steiner-average-polar-volume": "2010",
+    "tokushige-sharp-star-stability-coefficient": "2021; 2022"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
