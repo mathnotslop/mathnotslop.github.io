@@ -385,6 +385,7 @@
     "divisor-logarithm-discrepancy": "1990 and 1996",
     "dobos-lattice-infinite-metric-products": "1995",
     "dodecahedron-pn-unique": "2019",
+    "domokos-langi-average-normals-over-eight": "2014; 2015",
     "donnart-simon-ar-persistence-moments": "2025",
     "dosly-fisnarova-signed-logarithmic-oscillation": "2003",
     "double-normal-length-packing-dimension": "2018",
@@ -781,6 +782,7 @@
     "langi-holmes-thompson-translation-maximizer": "2014",
     "langi-koebe-centering-nonunique": "2018",
     "langi-pedal-billiards": "2011",
+    "langi-varkonyi-six-normals-every-interior-point": "2024",
     "larman-point-conjecture-counterexample": "2023",
     "larsson-carlson-product-simplex": "2003",
     "larsson-pales-persson-sharp-finite-carlson": "2005",
@@ -801,6 +803,7 @@
     "lee-yang-real-rooted-systems": "2024",
     "lehec-differential-cone-extreme-rays": "2016",
     "leindler-bennett-sharp-reverse-sums": "1997",
+    "lelek-finite-to-one-not-finitely-linear": "1989; 1995",
     "leskela-nonmonotone-supermodular-speed-chain": "2022",
     "leve-richomme-ultimately-periodic-witness": "2013",
     "levesque-waldschmidt-fixed-field-twisted-thue": "2013",
@@ -1710,6 +1713,7 @@
     "divisor-logarithm-discrepancy": 2,
     "dobos-lattice-infinite-metric-products": 4,
     "dodecahedron-pn-unique": 3,
+    "domokos-langi-average-normals-over-eight": 4,
     "donnart-simon-ar-persistence-moments": 3,
     "dosly-fisnarova-signed-logarithmic-oscillation": 4,
     "double-normal-length-packing-dimension": 4,
@@ -2108,6 +2112,7 @@
     "langi-holmes-thompson-translation-maximizer": 4,
     "langi-koebe-centering-nonunique": 3,
     "langi-pedal-billiards": 4,
+    "langi-varkonyi-six-normals-every-interior-point": 3,
     "larman-point-conjecture-counterexample": 2,
     "larsson-carlson-product-simplex": 3,
     "larsson-pales-persson-sharp-finite-carlson": 3,
@@ -2128,6 +2133,7 @@
     "lee-yang-real-rooted-systems": 3,
     "lehec-differential-cone-extreme-rays": 3,
     "leindler-bennett-sharp-reverse-sums": 4,
+    "lelek-finite-to-one-not-finitely-linear": 4,
     "leskela-nonmonotone-supermodular-speed-chain": 3,
     "leve-richomme-ultimately-periodic-witness": 4,
     "levesque-waldschmidt-fixed-field-twisted-thue": 3,
@@ -3149,7 +3155,8 @@
       "baril-toric-closure-av231",
       "gerbner-vizer-tilted-sperner-patterns-order",
       "mendez-hyperspace-no-regular-recurrence",
-      "ehrenborg-readdy-partition-lattice-alternation"
+      "ehrenborg-readdy-partition-lattice-alternation",
+      "langi-varkonyi-six-normals-every-interior-point"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3483,7 +3490,9 @@
       "duffus-sands-grid-splitting",
       "bui-rosenfeld-power-free-tail-precision",
       "mutafchiev-largest-part-area-rank",
-      "hull-flat-vertex-count-spectrum-asymptotics"
+      "hull-flat-vertex-count-spectrum-asymptotics",
+      "lelek-finite-to-one-not-finitely-linear",
+      "domokos-langi-average-normals-over-eight"
     ],
     "5": [
       "rudin-from-abc",
