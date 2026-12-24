@@ -1873,7 +1873,11 @@
     "coupier-davydov-planar-universality": 3,
     "gu-polyanskiy-potts-sharp-asymptotics": 4,
     "overmars-pocket-flip-bound": 4,
-    "fishburn-trotter-maximal-dimension-two": 3
+    "fishburn-trotter-maximal-dimension-two": 3,
+    "santambrogio-transport-density-critical-lorentz": 4,
+    "santambrogio-transport-density-continuity": 4,
+    "trotter-winkler-comparable-pair-agreement": 3,
+    "zhang-chen-sharp-tangent-derivatives": 3
   },
   "preprints": [
     {
@@ -3025,7 +3029,11 @@
     "coupier-davydov-planar-universality": "2012",
     "gu-polyanskiy-potts-sharp-asymptotics": "2020",
     "overmars-pocket-flip-bound": "1998",
-    "fishburn-trotter-maximal-dimension-two": "1992"
+    "fishburn-trotter-maximal-dimension-two": "1992",
+    "santambrogio-transport-density-critical-lorentz": "2022",
+    "santambrogio-transport-density-continuity": "2015",
+    "trotter-winkler-comparable-pair-agreement": "1995",
+    "zhang-chen-sharp-tangent-derivatives": "2019"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
