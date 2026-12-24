@@ -771,6 +771,7 @@
     "koldobsky-discrete-slicing-linear": "2013",
     "kolotilin-wolitzky-unique-posterior-quantiles": "2024",
     "kolpakov-kucherov-tarannikov-walter-density": "1999",
+    "kolyada-anisotropic-rearrangement-tails": "2006; 2007",
     "kolyada-critical-besov-rearrangement": "2006; 2007",
     "kominek-logarithmic-mean-convexity": "2004",
     "kong-litherland-rosenfeld-relative-digital-collapse": "1990",
@@ -880,6 +881,7 @@
     "manes-k-space-filter-representation": "2010",
     "marcus-block-permanent-rank-two": "1965",
     "martin-reyes-ortega-nonmonotone-hardy-weak": "1998",
+    "martini-soltan-infinite-inner-illumination": "1999; 2000",
     "matejicka-digamma-comparison-thresholds": "2018",
     "matejicka-sharp-digamma-logmean-thresholds": "2018",
     "matkowski-affine-means-reciprocal-exception": "2003–2004",
@@ -1362,6 +1364,7 @@
     "zalgaller-polyhedral-isodiametric-counterexample": "2009",
     "zamfirescu-four-shortest-paths-open": "1995",
     "zamfirescu-nonopposite-intrinsic-diameter": "2009",
+    "zare-brownian-permutation-extrema": "2012; 2019",
     "zbaganu-raducan-sample-leaders": "2021, 2022",
     "zbarsky-near-rectangular-strict-unimodality": "2014",
     "zerner-stationary-poisson-interpolation": "2010",
@@ -2124,6 +2127,7 @@
     "koldobsky-discrete-slicing-linear": 3,
     "kolotilin-wolitzky-unique-posterior-quantiles": 4,
     "kolpakov-kucherov-tarannikov-walter-density": 3,
+    "kolyada-anisotropic-rearrangement-tails": 3,
     "kolyada-critical-besov-rearrangement": 4,
     "kominek-logarithmic-mean-convexity": 3,
     "kong-litherland-rosenfeld-relative-digital-collapse": 4,
@@ -2233,6 +2237,7 @@
     "manes-k-space-filter-representation": 3,
     "marcus-block-permanent-rank-two": 2,
     "martin-reyes-ortega-nonmonotone-hardy-weak": 4,
+    "martini-soltan-infinite-inner-illumination": 4,
     "matejicka-digamma-comparison-thresholds": 3,
     "matejicka-sharp-digamma-logmean-thresholds": 3,
     "matkowski-affine-means-reciprocal-exception": 4,
@@ -2717,6 +2722,7 @@
     "zalgaller-polyhedral-isodiametric-counterexample": 4,
     "zamfirescu-four-shortest-paths-open": 4,
     "zamfirescu-nonopposite-intrinsic-diameter": 3,
+    "zare-brownian-permutation-extrema": 4,
     "zbaganu-raducan-sample-leaders": 3,
     "zbarsky-near-rectangular-strict-unimodality": 4,
     "zerner-stationary-poisson-interpolation": 4,
@@ -3209,7 +3215,8 @@
       "kazaniecki-stolyarov-wojciechowski-martingale-transform-ratios",
       "shao-wang-binomial-order2-mode",
       "matkowski-generalized-subadditivity-implication",
-      "evans-humke-omalley-bounded-upa"
+      "evans-humke-omalley-bounded-upa",
+      "kolyada-anisotropic-rearrangement-tails"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3561,7 +3568,9 @@
       "brasco-magnanini-heart-codimension",
       "joe-conjugate-prior-moment-majorization",
       "soltan-antipodal-adjoint-pairs",
-      "cichon-stochel-szafraniec-unique-pd-extension"
+      "cichon-stochel-szafraniec-unique-pd-extension",
+      "martini-soltan-infinite-inner-illumination",
+      "zare-brownian-permutation-extrema"
     ],
     "5": [
       "rudin-from-abc",
