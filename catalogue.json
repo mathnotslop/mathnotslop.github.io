@@ -723,7 +723,8 @@
       "gessel-zhuang-runs-peaks-descents",
       "matkowski-affine-means-reciprocal-exception",
       "srivastava-tomovski-mathieu-inequality",
-      "cross-oddtown-partition-rank"
+      "cross-oddtown-partition-rank",
+      "semenov-zhao-critical-surface-area"
     ],
     "5": [
       "rudin-from-abc",
@@ -1743,7 +1744,7 @@
     "mane-poisson-order-first-double-mode": 3,
     "keszegh-palvolgyi-pseudohemisphere-shallow-hitting": 4,
     "karhumaki-puzynina-rao-whiteland-class-growth": 4,
-    "peric-vukovic-nonconjugate-hilbert-sharpness": 3,
+    "peric-vukovic-nonconjugate-hilbert-sharpness": 2,
     "janson-polya-uniform-rates": 4,
     "gonzalez-merino-generalized-cone-extremum": 4,
     "cox-obloj-ui-embedding-local-dimension": 4,
@@ -1863,7 +1864,8 @@
     "rachev-schief-weak-minimal-metric-duality": 3,
     "kitaev-remmel-egge-mansour-132-two-stack-grammar": 3,
     "srivastava-tomovski-mathieu-inequality": 4,
-    "cross-oddtown-partition-rank": 4
+    "cross-oddtown-partition-rank": 4,
+    "semenov-zhao-critical-surface-area": 4
   },
   "preprints": [
     {
@@ -3009,7 +3011,8 @@
     "rachev-schief-weak-minimal-metric-duality": "1992",
     "kitaev-remmel-egge-mansour-132-two-stack-grammar": "2002; 2009",
     "srivastava-tomovski-mathieu-inequality": "2004",
-    "cross-oddtown-partition-rank": "2020"
+    "cross-oddtown-partition-rank": "2020",
+    "semenov-zhao-critical-surface-area": "2024"
   },
   "wikipedia_questions": {
     "erdos-woods-uniform-length": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
