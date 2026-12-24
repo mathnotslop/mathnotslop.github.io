@@ -728,6 +728,7 @@
     "katona-square-cover-infinite-measure": "1985",
     "katsnelson-fourier-mellin-endpoint": "2012",
     "kaufmann-lipschitz-arc-annulus": "2013",
+    "kazaniecki-stolyarov-wojciechowski-martingale-transform-ratios": "2015; 2017",
     "kdc-opposite-slopes-stieltjes": "2009",
     "keady-robin-complete-monotonicity": "2017",
     "kell-busemann-concavity-quotients-midpoints": "2016",
@@ -1017,6 +1018,7 @@
     "pelantova-starosta-grich-actions": "2011",
     "pemantle-brownian-vertex-sampler-rayleigh": "2015",
     "pemantle-time-dependent-urn-atoms": "1990",
+    "perarnau-godbole-swickheimer-overlap-distinct-patterns": "2012; 2013; 2023; 2024",
     "perarnau-rainbow-perfect-matching": "2016",
     "peric-vukovic-nonconjugate-hilbert-sharpness": "2009",
     "peris-disjoint-ergodic-operators": "2006",
@@ -1338,6 +1340,7 @@
     "yasufuku-three-blowup-gcd-inequalities": "2012",
     "ye-li-periodic-analytic-optimal-quadrature": "2011",
     "yu-entropic-clt-complete-monotonicity": "2008",
+    "yuan-zamfirescu-zhang-minimal-isosceles-triples": "2017",
     "zagorodnyuk-hihliuk-supersymmetric-unbounded": "2020",
     "zaimi-inward-folded-facet-coverage": "2020",
     "zaks-finite-rational-beckman-quarles": "2000",
@@ -2064,6 +2067,7 @@
     "katona-square-cover-infinite-measure": 4,
     "katsnelson-fourier-mellin-endpoint": 3,
     "kaufmann-lipschitz-arc-annulus": 4,
+    "kazaniecki-stolyarov-wojciechowski-martingale-transform-ratios": 3,
     "kdc-opposite-slopes-stieltjes": 2,
     "keady-robin-complete-monotonicity": 3,
     "kell-busemann-concavity-quotients-midpoints": 4,
@@ -2353,6 +2357,7 @@
     "pelantova-starosta-grich-actions": 4,
     "pemantle-brownian-vertex-sampler-rayleigh": 4,
     "pemantle-time-dependent-urn-atoms": 3,
+    "perarnau-godbole-swickheimer-overlap-distinct-patterns": 4,
     "perarnau-rainbow-perfect-matching": 3,
     "peric-vukovic-nonconjugate-hilbert-sharpness": 2,
     "peris-disjoint-ergodic-operators": 3,
@@ -2676,6 +2681,7 @@
     "yasufuku-three-blowup-gcd-inequalities": 2,
     "ye-li-periodic-analytic-optimal-quadrature": 3,
     "yu-entropic-clt-complete-monotonicity": 3,
+    "yuan-zamfirescu-zhang-minimal-isosceles-triples": 4,
     "zagorodnyuk-hihliuk-supersymmetric-unbounded": 3,
     "zaimi-inward-folded-facet-coverage": 3,
     "zaks-finite-rational-beckman-quarles": 5,
@@ -3171,7 +3177,8 @@
       "langi-varkonyi-six-normals-every-interior-point",
       "nikiel-monotone-polyhedra-inverse-limits",
       "latreuch-belaidi-sharp-convex-gruss",
-      "labbe-rote-ziegler-four-connected-even-square"
+      "labbe-rote-ziegler-four-connected-even-square",
+      "kazaniecki-stolyarov-wojciechowski-martingale-transform-ratios"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3510,7 +3517,9 @@
       "domokos-langi-average-normals-over-eight",
       "readdy-ehrenborg-extremal-lower-ideal-mobius",
       "volcic-sequential-reordering-discrepancy",
-      "nacu-pitman-markov-block-count-partitions"
+      "nacu-pitman-markov-block-count-partitions",
+      "perarnau-godbole-swickheimer-overlap-distinct-patterns",
+      "yuan-zamfirescu-zhang-minimal-isosceles-triples"
     ],
     "5": [
       "rudin-from-abc",
