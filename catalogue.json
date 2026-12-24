@@ -1153,6 +1153,7 @@
     "schneider-difference-body-three-dimensions": "1970",
     "schneider-extreme-constant-width-density": "1993",
     "schneider-generic-polar-intersection": "2006",
+    "schneider-hypermetric-hilbert-near-ball": "2005/2006; 2010",
     "schneider-skeleton-minkowski-concavity": "1993",
     "self-crossing-bisecting-double-octagon": "2010",
     "semenov-zhao-critical-surface-area": "2024",
@@ -1246,6 +1247,7 @@
     "strauch-scalar-product-distribution": "2003",
     "strauch-totient-interval-laws": "2013",
     "strauch-totient-weighted-uniform": "2013",
+    "straus-wilf-associative-triples-clt": "1967",
     "strict-inside-out-hinged-dissections": "2014",
     "strict-min-degree-connectivity": "2025",
     "string-intersection-character-tables": "2006",
@@ -2516,6 +2518,7 @@
     "schneider-difference-body-three-dimensions": 2,
     "schneider-extreme-constant-width-density": 4,
     "schneider-generic-polar-intersection": 4,
+    "schneider-hypermetric-hilbert-near-ball": 4,
     "schneider-skeleton-minkowski-concavity": 4,
     "self-crossing-bisecting-double-octagon": 2,
     "semenov-zhao-critical-surface-area": 4,
@@ -2609,6 +2612,7 @@
     "strauch-scalar-product-distribution": 3,
     "strauch-totient-interval-laws": 4,
     "strauch-totient-weighted-uniform": 2,
+    "straus-wilf-associative-triples-clt": 4,
     "strict-inside-out-hinged-dissections": 4,
     "strict-min-degree-connectivity": 2,
     "string-intersection-character-tables": 3,
@@ -3585,7 +3589,9 @@
       "zare-brownian-permutation-extrema",
       "pitman-structural-distribution-flow",
       "thompson-area-convexity-continuity",
-      "jonasson-equalizing-positivity"
+      "jonasson-equalizing-positivity",
+      "schneider-hypermetric-hilbert-near-ball",
+      "straus-wilf-associative-triples-clt"
     ],
     "5": [
       "rudin-from-abc",
