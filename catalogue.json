@@ -368,6 +368,7 @@
     "demaine-always-flat-deflation": "2007",
     "demaine-ku-unknotted-origami-boundary": "2014",
     "demaine-orourke-simultaneous-polygon-cut-punch": "2007",
+    "demaine-saw-cuttable-minimum-partition": "2001",
     "demaine-single-circular-fold-cut": "2012",
     "denzler-multidimensional-opial-attainment": "2004",
     "determinantal-entropy-rates": "2002",
@@ -1042,6 +1043,7 @@
     "pij-not-finite-type": "2007",
     "pillwein-eventual-jacobi-positivity": "2008",
     "pitman-cover-return-occupation-laws": "1995",
+    "pitman-structural-distribution-flow": "1992; 2002",
     "pitman-tang-extreme-order-sharp-tv": "2021",
     "pitman-tang-finite-mean-positive-windows": "2014",
     "pitman-tang-pattern-waiting": "2014",
@@ -1264,6 +1266,7 @@
     "tetrahedral-containment-by-edge-lengths": "1991",
     "thomasse-circular-interval-counterexamples": "2006",
     "thomasse-one-entry-permanent": "2016",
+    "thompson-area-convexity-continuity": "1996",
     "thorisson-exact-coupling-without-stationarity": "2000",
     "thorisson-null-renewal-scaling": "2011",
     "thorisson-setwise-diffuse-time-coupling": "2011",
@@ -1722,6 +1725,7 @@
     "demaine-always-flat-deflation": 4,
     "demaine-ku-unknotted-origami-boundary": 4,
     "demaine-orourke-simultaneous-polygon-cut-punch": 3,
+    "demaine-saw-cuttable-minimum-partition": 3,
     "demaine-single-circular-fold-cut": 4,
     "denzler-multidimensional-opial-attainment": 4,
     "determinantal-entropy-rates": 2,
@@ -2398,6 +2402,7 @@
     "pij-not-finite-type": 2,
     "pillwein-eventual-jacobi-positivity": 4,
     "pitman-cover-return-occupation-laws": 4,
+    "pitman-structural-distribution-flow": 4,
     "pitman-tang-extreme-order-sharp-tv": 4,
     "pitman-tang-finite-mean-positive-windows": 4,
     "pitman-tang-pattern-waiting": 3,
@@ -2622,6 +2627,7 @@
     "tetrahedral-containment-by-edge-lengths": 3,
     "thomasse-circular-interval-counterexamples": 2,
     "thomasse-one-entry-permanent": 3,
+    "thompson-area-convexity-continuity": 4,
     "thorisson-exact-coupling-without-stationarity": 2,
     "thorisson-null-renewal-scaling": 3,
     "thorisson-setwise-diffuse-time-coupling": 4,
@@ -3216,7 +3222,8 @@
       "shao-wang-binomial-order2-mode",
       "matkowski-generalized-subadditivity-implication",
       "evans-humke-omalley-bounded-upa",
-      "kolyada-anisotropic-rearrangement-tails"
+      "kolyada-anisotropic-rearrangement-tails",
+      "demaine-saw-cuttable-minimum-partition"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3570,7 +3577,9 @@
       "soltan-antipodal-adjoint-pairs",
       "cichon-stochel-szafraniec-unique-pd-extension",
       "martini-soltan-infinite-inner-illumination",
-      "zare-brownian-permutation-extrema"
+      "zare-brownian-permutation-extrema",
+      "pitman-structural-distribution-flow",
+      "thompson-area-convexity-continuity"
     ],
     "5": [
       "rudin-from-abc",
