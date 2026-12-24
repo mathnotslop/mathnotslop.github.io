@@ -795,6 +795,7 @@
     "lassak-universal-cyclic-octagons": "2003",
     "lassak-wide-quadrangle-oriented-figures": "2017",
     "lassak-widest-quadrilateral-hexagon-disk": "2017",
+    "latreuch-belaidi-sharp-convex-gruss": "2012",
     "lawrence-shannon-kernel-classification": "1981, 2003",
     "lazebnik-li-martin-tree-hitting": "1998",
     "leck-truncated-multiset-macaulay-powers": "2001",
@@ -961,6 +962,7 @@
     "niculescu-persson-signed-upper-choquet": "2004",
     "niculescu-sharp-induced-logarithmic-mean": "2011",
     "niculescu-signed-log-hermite-hadamard": "2012",
+    "nikiel-monotone-polyhedra-inverse-limits": "1989; 1995",
     "nikliborc-scottish-book-surface-potentials": "1936 sequence",
     "nikodem-variable-weights-midpoint": "2005",
     "nill-vorwerk-extremal-complexes": "2008",
@@ -1087,6 +1089,7 @@
     "rank-four-hasse-threefolds": "2022",
     "rational-approximation-octahedron": "2008",
     "rational-edge-lengths-three-polytopes": "1995",
+    "readdy-ehrenborg-extremal-lower-ideal-mobius": "1992; 1995",
     "readdy-octahedron-interval-mobius": "1992",
     "real-superreflexive-space-no-maximal-norm": "2011",
     "rectangle-ramsey-gyarfas-lehel": "1985",
@@ -2125,6 +2128,7 @@
     "lassak-universal-cyclic-octagons": 4,
     "lassak-wide-quadrangle-oriented-figures": 4,
     "lassak-widest-quadrilateral-hexagon-disk": 4,
+    "latreuch-belaidi-sharp-convex-gruss": 3,
     "lawrence-shannon-kernel-classification": 4,
     "lazebnik-li-martin-tree-hitting": 3,
     "leck-truncated-multiset-macaulay-powers": 3,
@@ -2291,6 +2295,7 @@
     "niculescu-persson-signed-upper-choquet": 3,
     "niculescu-sharp-induced-logarithmic-mean": 3,
     "niculescu-signed-log-hermite-hadamard": 3,
+    "nikiel-monotone-polyhedra-inverse-limits": 3,
     "nikliborc-scottish-book-surface-potentials": 3,
     "nikodem-variable-weights-midpoint": 3,
     "nill-vorwerk-extremal-complexes": 2,
@@ -2417,6 +2422,7 @@
     "rank-four-hasse-threefolds": 2,
     "rational-approximation-octahedron": 3,
     "rational-edge-lengths-three-polytopes": 2,
+    "readdy-ehrenborg-extremal-lower-ideal-mobius": 4,
     "readdy-octahedron-interval-mobius": 4,
     "real-superreflexive-space-no-maximal-norm": 3,
     "rectangle-ramsey-gyarfas-lehel": 2,
@@ -3156,7 +3162,9 @@
       "gerbner-vizer-tilted-sperner-patterns-order",
       "mendez-hyperspace-no-regular-recurrence",
       "ehrenborg-readdy-partition-lattice-alternation",
-      "langi-varkonyi-six-normals-every-interior-point"
+      "langi-varkonyi-six-normals-every-interior-point",
+      "nikiel-monotone-polyhedra-inverse-limits",
+      "latreuch-belaidi-sharp-convex-gruss"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3492,7 +3500,8 @@
       "mutafchiev-largest-part-area-rank",
       "hull-flat-vertex-count-spectrum-asymptotics",
       "lelek-finite-to-one-not-finitely-linear",
-      "domokos-langi-average-normals-over-eight"
+      "domokos-langi-average-normals-over-eight",
+      "readdy-ehrenborg-extremal-lower-ideal-mobius"
     ],
     "5": [
       "rudin-from-abc",
