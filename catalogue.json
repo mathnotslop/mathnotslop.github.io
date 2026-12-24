@@ -141,6 +141,7 @@
     "beatson-zu-castell-xu-gegenbauer-polya-cutoff": "2011",
     "bednarz-sokol-t-neighborhoods": "2010",
     "beermann-reitzner-eventual-hull-volume-monotonicity": "2017",
+    "bellamy-essential-circle-pseudocircle-image": "1983",
     "bellamy-lysko-fupcon-solenoid-products": "2014",
     "bellman-rhombus-diagonal": "1956",
     "belloni-horstmann-kawohl-cone-apex": "2006",
@@ -525,6 +526,7 @@
     "green25-monochromatic-sums": "2024",
     "green69-implies-big-line-big-clique": "2005",
     "greenspan-no-concyclic-quadruple": "1958",
+    "griggs-flat-antichain-spectrum-and-small-constructions": "2023",
     "grove-distinct-fan-areas": "1990",
     "grunbaum-acoptic-complexes": "2003",
     "grunbaum-acoptic-vertices": "2003",
@@ -980,6 +982,7 @@
     "schlemm-poisson-binomial-validity-region": "2014",
     "schmid-boolean-layer-cake-generators": "1999",
     "schneider-difference-body-three-dimensions": "1970",
+    "schneider-extreme-constant-width-density": "1993",
     "schneider-generic-polar-intersection": "2006",
     "self-crossing-bisecting-double-octagon": "2010",
     "semenov-zhao-critical-surface-area": "2024",
@@ -1183,7 +1186,8 @@
     "zhivkov-ambiguous-farthest-convex-hyperspace": "1995",
     "zhu-singleton-double-descent-alternation": "2019",
     "ziegler-nonprescribable-cube-facet": "1995",
-    "zitikis-singular-normalized-gini": "2002"
+    "zitikis-singular-normalized-gini": "2002",
+    "zverev-trapezoid-homothety-conjecture": "2017"
   },
   "ratings": {
     "aarts-oversteegen-irrational-torus-orbits": 4,
@@ -1303,6 +1307,7 @@
     "beatson-zu-castell-xu-gegenbauer-polya-cutoff": 4,
     "bednarz-sokol-t-neighborhoods": 3,
     "beermann-reitzner-eventual-hull-volume-monotonicity": 4,
+    "bellamy-essential-circle-pseudocircle-image": 4,
     "bellamy-lysko-fupcon-solenoid-products": 4,
     "bellman-rhombus-diagonal": 2,
     "belloni-horstmann-kawohl-cone-apex": 4,
@@ -1689,6 +1694,7 @@
     "green25-monochromatic-sums": 2,
     "green69-implies-big-line-big-clique": 2,
     "greenspan-no-concyclic-quadruple": 3,
+    "griggs-flat-antichain-spectrum-and-small-constructions": 3,
     "grove-distinct-fan-areas": 3,
     "grunbaum-acoptic-complexes": 2,
     "grunbaum-acoptic-vertices": 2,
@@ -2147,6 +2153,7 @@
     "schlemm-poisson-binomial-validity-region": 3,
     "schmid-boolean-layer-cake-generators": 3,
     "schneider-difference-body-three-dimensions": 2,
+    "schneider-extreme-constant-width-density": 4,
     "schneider-generic-polar-intersection": 4,
     "self-crossing-bisecting-double-octagon": 2,
     "semenov-zhao-critical-surface-area": 4,
@@ -2350,7 +2357,8 @@
     "zhivkov-ambiguous-farthest-convex-hyperspace": 4,
     "zhu-singleton-double-descent-alternation": 4,
     "ziegler-nonprescribable-cube-facet": 3,
-    "zitikis-singular-normalized-gini": 3
+    "zitikis-singular-normalized-gini": 3,
+    "zverev-trapezoid-homothety-conjecture": 4
   },
   "wikipedia_questions": {
     "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
@@ -2804,7 +2812,8 @@
       "nandakumar-obtuse-isosceles-dissection",
       "coupier-davydov-planar-universality",
       "guo-qi-digamma-polygamma-conjectures",
-      "borkowski-equal-radius-hyperconvexity"
+      "borkowski-equal-radius-hyperconvexity",
+      "griggs-flat-antichain-spectrum-and-small-constructions"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3094,7 +3103,10 @@
       "florian-perimeter-deviation-equality",
       "hoehner-inscribed-mean-width-unique-ball",
       "kalikow-king-stockbroker-marginal",
-      "li-oprocha-distributional-chaos-no-scrambled-triple"
+      "li-oprocha-distributional-chaos-no-scrambled-triple",
+      "zverev-trapezoid-homothety-conjecture",
+      "schneider-extreme-constant-width-density",
+      "bellamy-essential-circle-pseudocircle-image"
     ],
     "5": [
       "rudin-from-abc",
