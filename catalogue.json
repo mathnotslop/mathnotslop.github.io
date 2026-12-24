@@ -712,6 +712,7 @@
     "joe-conjugate-prior-moment-majorization": "1993",
     "johnson-level-circular-words": "2020",
     "johnson-size-bias-modified-log-sobolev": "2015",
+    "jonasson-equalizing-positivity": "2004",
     "jones-stable-quadratic-prime-density": "2006",
     "joret-high-boxicity-subgraphs": "2018",
     "jsv-perron-explosion": "2018",
@@ -964,6 +965,7 @@
     "nakamura-minimal-consecutive-pair": "2011",
     "nandakumar-distinct-rational-edge-triangulation": "2020",
     "nandakumar-even-congruent-nonconvex-dissection": "2024",
+    "nandakumar-isoperimetric-rectangle-counts": "2013",
     "nandakumar-longest-first-equipartition": "2015",
     "nandakumar-near-perfect-connected-d3": "2010",
     "nandakumar-near-perfect-connected-partitions": "2010",
@@ -2071,6 +2073,7 @@
     "joe-conjugate-prior-moment-majorization": 4,
     "johnson-level-circular-words": 3,
     "johnson-size-bias-modified-log-sobolev": 4,
+    "jonasson-equalizing-positivity": 4,
     "jones-stable-quadratic-prime-density": 2,
     "joret-high-boxicity-subgraphs": 3,
     "jsv-perron-explosion": 3,
@@ -2323,6 +2326,7 @@
     "nakamura-minimal-consecutive-pair": 4,
     "nandakumar-distinct-rational-edge-triangulation": 3,
     "nandakumar-even-congruent-nonconvex-dissection": 3,
+    "nandakumar-isoperimetric-rectangle-counts": 3,
     "nandakumar-longest-first-equipartition": 3,
     "nandakumar-near-perfect-connected-d3": 3,
     "nandakumar-near-perfect-connected-partitions": 3,
@@ -3223,7 +3227,8 @@
       "matkowski-generalized-subadditivity-implication",
       "evans-humke-omalley-bounded-upa",
       "kolyada-anisotropic-rearrangement-tails",
-      "demaine-saw-cuttable-minimum-partition"
+      "demaine-saw-cuttable-minimum-partition",
+      "nandakumar-isoperimetric-rectangle-counts"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3579,7 +3584,8 @@
       "martini-soltan-infinite-inner-illumination",
       "zare-brownian-permutation-extrema",
       "pitman-structural-distribution-flow",
-      "thompson-area-convexity-continuity"
+      "thompson-area-convexity-continuity",
+      "jonasson-equalizing-positivity"
     ],
     "5": [
       "rudin-from-abc",
