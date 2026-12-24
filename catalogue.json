@@ -423,6 +423,7 @@
     "eggleston-grunbaum-klee-simplex-volume": "1964",
     "eggleston-valentine-vector-sums": "1982",
     "ehrenborg-level-poset-spectrum": "2010",
+    "ehrenborg-readdy-partition-lattice-alternation": "1995; 1996",
     "ehrenborg-universal-pizza-multisharing": "2025",
     "el-sayed-fraczek-noncompact-convexity": "1996",
     "elizalde-123-joint-statistics": "2003",
@@ -668,6 +669,7 @@
     "hubal-ultrametric-capacities": "2009",
     "hubal-zarichnyi-ultrametric-probability-algebras": "2008",
     "huillet-mohle-moran-fluctuations": "2009",
+    "hull-flat-vertex-count-spectrum-asymptotics": "2011; 2020",
     "hull-square-twist-global-obstruction": "2015",
     "hull-two-vertex-rigid-origami": "2020",
     "huova-saarela-strong-abelian-powers": "2013",
@@ -934,6 +936,7 @@
     "multibrot-surjective-holomorphic-maps": "2014",
     "murai-nevo-topological-stacked-filling": "2012",
     "murugan-saloff-coste-jump-threshold": "2014",
+    "mutafchiev-largest-part-area-rank": "2017",
     "nagata-rimcompact-ball-boundaries": "1982",
     "nagata-sequence-metric-hilbert-cube": "1981",
     "nagell-ljunggren-signed": "2002",
@@ -1745,6 +1748,7 @@
     "eggleston-grunbaum-klee-simplex-volume": 4,
     "eggleston-valentine-vector-sums": 4,
     "ehrenborg-level-poset-spectrum": 3,
+    "ehrenborg-readdy-partition-lattice-alternation": 3,
     "ehrenborg-universal-pizza-multisharing": 4,
     "el-sayed-fraczek-noncompact-convexity": 3,
     "elizalde-123-joint-statistics": 4,
@@ -1991,6 +1995,7 @@
     "hubal-ultrametric-capacities": 4,
     "hubal-zarichnyi-ultrametric-probability-algebras": 4,
     "huillet-mohle-moran-fluctuations": 3,
+    "hull-flat-vertex-count-spectrum-asymptotics": 4,
     "hull-square-twist-global-obstruction": 4,
     "hull-two-vertex-rigid-origami": 4,
     "huova-saarela-strong-abelian-powers": 3,
@@ -2258,6 +2263,7 @@
     "multibrot-surjective-holomorphic-maps": 3,
     "murai-nevo-topological-stacked-filling": 4,
     "murugan-saloff-coste-jump-threshold": 4,
+    "mutafchiev-largest-part-area-rank": 4,
     "nagata-rimcompact-ball-boundaries": 3,
     "nagata-sequence-metric-hilbert-cube": 4,
     "nagell-ljunggren-signed": 3,
@@ -3142,7 +3148,8 @@
       "egge-fishburn-binary-motzkin-bijections",
       "baril-toric-closure-av231",
       "gerbner-vizer-tilted-sperner-patterns-order",
-      "mendez-hyperspace-no-regular-recurrence"
+      "mendez-hyperspace-no-regular-recurrence",
+      "ehrenborg-readdy-partition-lattice-alternation"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3474,7 +3481,9 @@
       "pearson-bellissard-zeta-regular-cantor",
       "boroczky-mixed-rogers-shephard-sharp",
       "duffus-sands-grid-splitting",
-      "bui-rosenfeld-power-free-tail-precision"
+      "bui-rosenfeld-power-free-tail-precision",
+      "mutafchiev-largest-part-area-rank",
+      "hull-flat-vertex-count-spectrum-asymptotics"
     ],
     "5": [
       "rudin-from-abc",
