@@ -777,6 +777,7 @@
     "kuperberg-enclosing-quadrangles": "1983",
     "kurusa-minkowski-equiproduct-points": "2024",
     "kwasnicki-bessel-stable-mixtures": "2015",
+    "labbe-rote-ziegler-four-connected-even-square": "2018; 2020",
     "laczkovich-kemperman-subgroups": "1984",
     "laitila-strictly-singular-composition": "2016",
     "langi-holmes-thompson-translation-maximizer": "2014",
@@ -941,6 +942,7 @@
     "murai-nevo-topological-stacked-filling": "2012",
     "murugan-saloff-coste-jump-threshold": "2014",
     "mutafchiev-largest-part-area-rank": "2017",
+    "nacu-pitman-markov-block-count-partitions": "2003; 2006",
     "nagata-rimcompact-ball-boundaries": "1982",
     "nagata-sequence-metric-hilbert-cube": "1981",
     "nagell-ljunggren-signed": "2002",
@@ -1292,6 +1294,7 @@
     "vojta-cilleruelo-granville-short-arcs": "2006",
     "vojta-erdos-powerful-gap": "1976",
     "vojta-ruzsa-divisors": "1997",
+    "volcic-sequential-reordering-discrepancy": "2009; 2011",
     "volkov-distant-slit-escape": "2005",
     "volkov-infinite-pseudoword-ideal": "2001",
     "volkov-positive-profinite-theory": "2001",
@@ -2110,6 +2113,7 @@
     "kuperberg-enclosing-quadrangles": 2,
     "kurusa-minkowski-equiproduct-points": 3,
     "kwasnicki-bessel-stable-mixtures": 4,
+    "labbe-rote-ziegler-four-connected-even-square": 3,
     "laczkovich-kemperman-subgroups": 4,
     "laitila-strictly-singular-composition": 3,
     "langi-holmes-thompson-translation-maximizer": 4,
@@ -2274,6 +2278,7 @@
     "murai-nevo-topological-stacked-filling": 4,
     "murugan-saloff-coste-jump-threshold": 4,
     "mutafchiev-largest-part-area-rank": 4,
+    "nacu-pitman-markov-block-count-partitions": 4,
     "nagata-rimcompact-ball-boundaries": 3,
     "nagata-sequence-metric-hilbert-cube": 4,
     "nagell-ljunggren-signed": 3,
@@ -2627,6 +2632,7 @@
     "vojta-cilleruelo-granville-short-arcs": 3,
     "vojta-erdos-powerful-gap": 3,
     "vojta-ruzsa-divisors": 3,
+    "volcic-sequential-reordering-discrepancy": 4,
     "volkov-distant-slit-escape": 3,
     "volkov-infinite-pseudoword-ideal": 3,
     "volkov-positive-profinite-theory": 3,
@@ -3164,7 +3170,8 @@
       "ehrenborg-readdy-partition-lattice-alternation",
       "langi-varkonyi-six-normals-every-interior-point",
       "nikiel-monotone-polyhedra-inverse-limits",
-      "latreuch-belaidi-sharp-convex-gruss"
+      "latreuch-belaidi-sharp-convex-gruss",
+      "labbe-rote-ziegler-four-connected-even-square"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3501,7 +3508,9 @@
       "hull-flat-vertex-count-spectrum-asymptotics",
       "lelek-finite-to-one-not-finitely-linear",
       "domokos-langi-average-normals-over-eight",
-      "readdy-ehrenborg-extremal-lower-ideal-mobius"
+      "readdy-ehrenborg-extremal-lower-ideal-mobius",
+      "volcic-sequential-reordering-discrepancy",
+      "nacu-pitman-markov-block-count-partitions"
     ],
     "5": [
       "rudin-from-abc",
