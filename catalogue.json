@@ -503,6 +503,7 @@
     "erdos-woods-uniform-length": "1981",
     "eskenazis-nayar-tkocz-sharp-mixture-b-defect": "2016; 2018",
     "esperet-gimbel-king-orientation-covering": "2009",
+    "essen-harmonic-majorant-log-condition": "1990",
     "etale-polarized-strong-dynamical-hasse": "2013",
     "evans-humke-omalley-bounded-upa": "1999; 2000",
     "evans-pitman-tang-all-double-time-projections": "2015",
@@ -1936,6 +1937,7 @@
     "erdos-woods-uniform-length": 2,
     "eskenazis-nayar-tkocz-sharp-mixture-b-defect": 3,
     "esperet-gimbel-king-orientation-covering": 4,
+    "essen-harmonic-majorant-log-condition": 4,
     "etale-polarized-strong-dynamical-hasse": 3,
     "evans-humke-omalley-bounded-upa": 3,
     "evans-pitman-tang-all-double-time-projections": 4,
@@ -3804,7 +3806,8 @@
       "marschall-injective-chini",
       "reitzner-random-simplex-mean-asymptotics",
       "guo-toth-critical-polar-mean-minkowski",
-      "holmsen-general-position-connectivity-sharp"
+      "holmsen-general-position-connectivity-sharp",
+      "essen-harmonic-majorant-log-condition"
     ],
     "5": [
       "rudin-from-abc",
