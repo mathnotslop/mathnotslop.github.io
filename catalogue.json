@@ -742,6 +742,7 @@
     "kadets-riemann-limit-realization-ell1": "1997",
     "kadets-wiener-modulus-support-density": "2019",
     "kagan-malinovsky-confidence-length": "2012",
+    "kahane-riccati-type-iii-complete-monotonicity": "1993",
     "kahlig-matkowski-nonclassical-symmetric-harmonic-mean": "2020",
     "kalai-downward-absorption": "1995",
     "kalai-perfect-shelling": "1995",
@@ -1156,6 +1157,7 @@
     "richter-equilateral-hexagon-tilings": "2019",
     "rivin-hyperbolic-convex-hull-critical-dimension": "2007 and 2009",
     "robert-vargas-sigma-positive-kernels": "2008",
+    "roberts-rosenthal-transdimensional-harris-counterexamples": "2004",
     "roberts-rosenthal-two-reversible-clt": "2004",
     "rodriguez-hilbert-generated-lp": "2016",
     "rodriguez-shining-boundary": "1997",
@@ -2138,6 +2140,7 @@
     "kadets-riemann-limit-realization-ell1": 4,
     "kadets-wiener-modulus-support-density": 3,
     "kagan-malinovsky-confidence-length": 3,
+    "kahane-riccati-type-iii-complete-monotonicity": 3,
     "kahlig-matkowski-nonclassical-symmetric-harmonic-mean": 3,
     "kalai-downward-absorption": 4,
     "kalai-perfect-shelling": 4,
@@ -2554,6 +2557,7 @@
     "richter-equilateral-hexagon-tilings": 3,
     "rivin-hyperbolic-convex-hull-critical-dimension": 3,
     "robert-vargas-sigma-positive-kernels": 4,
+    "roberts-rosenthal-transdimensional-harris-counterexamples": 4,
     "roberts-rosenthal-two-reversible-clt": 4,
     "rodriguez-hilbert-generated-lp": 3,
     "rodriguez-shining-boundary": 3,
@@ -3309,7 +3313,8 @@
       "sheil-small-hardy-hadamard-space-inclusions",
       "novak-self-normalized-product-fixed-points",
       "thompson-archimedean-hat-box",
-      "schaffer-symmetric-curve-hexagon-sharpness"
+      "schaffer-symmetric-curve-hexagon-sharpness",
+      "kahane-riccati-type-iii-complete-monotonicity"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3690,7 +3695,8 @@
       "figalli-kim-mccann-sharp-supporting-plane-exponent",
       "thompson-isoperimetrix-noncontractivity-volume-product",
       "porod-rosenthal-unitary-reflection-l2-threshold",
-      "ghang-martin-waruhiu-equilateral-pentagon-tiling"
+      "ghang-martin-waruhiu-equilateral-pentagon-tiling",
+      "roberts-rosenthal-transdimensional-harris-counterexamples"
     ],
     "5": [
       "rudin-from-abc",
