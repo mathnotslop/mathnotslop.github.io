@@ -831,6 +831,7 @@
     "kulik-szekli-palm-gap-count-variance": "2001",
     "kuperberg-enclosing-quadrangles": "1983",
     "kuperberg-uniform-covering-paths-arcs": "1973",
+    "kurtz-mixed-muckenhoupt-strong-maximal": "2007",
     "kurusa-minkowski-equiproduct-points": "2024",
     "kwasnicki-bessel-stable-mixtures": "2015",
     "labbe-rote-ziegler-four-connected-even-square": "2018; 2020",
@@ -2269,6 +2270,7 @@
     "kulik-szekli-palm-gap-count-variance": 4,
     "kuperberg-enclosing-quadrangles": 2,
     "kuperberg-uniform-covering-paths-arcs": 4,
+    "kurtz-mixed-muckenhoupt-strong-maximal": 4,
     "kurusa-minkowski-equiproduct-points": 3,
     "kwasnicki-bessel-stable-mixtures": 4,
     "labbe-rote-ziegler-four-connected-even-square": 3,
@@ -3816,7 +3818,8 @@
       "holmsen-general-position-connectivity-sharp",
       "essen-harmonic-majorant-log-condition",
       "zamfirescu-three-farthest-points-open-set",
-      "canfield-janson-zeilberger-mahonian-uniform-fourier"
+      "canfield-janson-zeilberger-mahonian-uniform-fourier",
+      "kurtz-mixed-muckenhoupt-strong-maximal"
     ],
     "5": [
       "rudin-from-abc",
