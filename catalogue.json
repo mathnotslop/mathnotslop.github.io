@@ -828,6 +828,7 @@
     "larsson-carlson-product-simplex": "2003",
     "larsson-pales-persson-sharp-finite-carlson": "2005",
     "lassak-circumscribed-polygon-diameter": "2017",
+    "lassak-even-gon-banach-mazur": "2020",
     "lassak-inscribed-parallelotope-widths": "1993, 2001",
     "lassak-nowicka-outer-axiality-hexagons": "2010",
     "lassak-rectangular-approximation-extremizers": "1993",
@@ -1001,6 +1002,7 @@
     "nandakumar-near-perfect-connected-d3": "2010",
     "nandakumar-near-perfect-connected-partitions": "2010",
     "nandakumar-obtuse-isosceles-dissection": "2023",
+    "nandakumar-perfect-exterior-fans": "2012",
     "nandakumar-ramana-fair-cut-unbounded-gap": "2007",
     "nayar-tkocz-lp-sections": "2018",
     "nazarathy-finite-buffer-bravo": "2009",
@@ -2235,6 +2237,7 @@
     "larsson-carlson-product-simplex": 3,
     "larsson-pales-persson-sharp-finite-carlson": 3,
     "lassak-circumscribed-polygon-diameter": 4,
+    "lassak-even-gon-banach-mazur": 4,
     "lassak-inscribed-parallelotope-widths": 3,
     "lassak-nowicka-outer-axiality-hexagons": 4,
     "lassak-rectangular-approximation-extremizers": 4,
@@ -2408,6 +2411,7 @@
     "nandakumar-near-perfect-connected-d3": 3,
     "nandakumar-near-perfect-connected-partitions": 3,
     "nandakumar-obtuse-isosceles-dissection": 3,
+    "nandakumar-perfect-exterior-fans": 4,
     "nandakumar-ramana-fair-cut-unbounded-gap": 3,
     "nayar-tkocz-lp-sections": 2,
     "nazarathy-finite-buffer-bravo": 4,
@@ -3723,7 +3727,9 @@
       "matkowski-pales-logarithmic-mean-affinity",
       "ghosh-henderson-patchwork-copula-obstruction",
       "geiger-heckerman-pairwise-irrelevance",
-      "iwasaki-polyhedral-harmonic-exhaustion"
+      "iwasaki-polyhedral-harmonic-exhaustion",
+      "nandakumar-perfect-exterior-fans",
+      "lassak-even-gon-banach-mazur"
     ],
     "5": [
       "rudin-from-abc",
