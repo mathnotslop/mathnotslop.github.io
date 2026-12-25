@@ -96,6 +96,7 @@
     "arocha-bracho-montejano-complex-line-disks": "2021; 2023",
     "aron-holomorphic-factorization-components": "2010",
     "arslan-ahsanullah-record-range-uniform": "2005",
+    "arya-mount-narayan-monotonicity": "1996",
     "asymptotically-hilbertian-almost-transitive": "2020",
     "athreya-lattice-likelihood-powers": "2018",
     "atkinson-rigid-permutations": "2007",
@@ -692,6 +693,7 @@
     "holder-almost-isometric-exponents": "2005",
     "holmgren-janson-maximal-clades": "2016",
     "holmgren-janson-quenched-cmj-depth": "2016",
+    "holmsen-general-position-connectivity-sharp": "2014",
     "holroyd-leng-layered-kempe-colouring": "1997",
     "holroyd-liggett-two-dependent-hard-core": "2014",
     "holroyd-martin-deterministic-connected-allocation": "2014",
@@ -1525,6 +1527,7 @@
     "arocha-bracho-montejano-complex-line-disks": 3,
     "aron-holomorphic-factorization-components": 4,
     "arslan-ahsanullah-record-range-uniform": 3,
+    "arya-mount-narayan-monotonicity": 3,
     "asymptotically-hilbertian-almost-transitive": 3,
     "athreya-lattice-likelihood-powers": 4,
     "atkinson-rigid-permutations": 3,
@@ -2123,6 +2126,7 @@
     "holder-almost-isometric-exponents": 3,
     "holmgren-janson-maximal-clades": 3,
     "holmgren-janson-quenched-cmj-depth": 4,
+    "holmsen-general-position-connectivity-sharp": 4,
     "holroyd-leng-layered-kempe-colouring": 3,
     "holroyd-liggett-two-dependent-hard-core": 3,
     "holroyd-martin-deterministic-connected-allocation": 4,
@@ -3388,7 +3392,8 @@
       "mauldin-monticino-second-log-moment-derivative",
       "jottrand-vanishing-segment-directions",
       "domsta-universal-diffeomorphism-conjugation",
-      "domsta-commuting-szekeresian-group"
+      "domsta-commuting-szekeresian-group",
+      "arya-mount-narayan-monotonicity"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3798,7 +3803,8 @@
       "sarkar-mtp2-exact-step-up",
       "marschall-injective-chini",
       "reitzner-random-simplex-mean-asymptotics",
-      "guo-toth-critical-polar-mean-minkowski"
+      "guo-toth-critical-polar-mean-minkowski",
+      "holmsen-general-position-connectivity-sharp"
     ],
     "5": [
       "rudin-from-abc",
