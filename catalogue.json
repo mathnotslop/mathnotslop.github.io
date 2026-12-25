@@ -864,6 +864,7 @@
     "lytchak-petrunin-bounded-weak-topology": "2021",
     "lytchak-petrunin-l2-hausdorff": "2021",
     "ma-exact-rotational-equivalence-cutoff": "2018",
+    "maass-levy-moment-bound": "2003 and 2004",
     "mader-clique-critical-counterexample": "1988",
     "mader-critical-connectivity-large-cliques": "1984; generalization: 2026",
     "mader-critical-graph-order": "2002",
@@ -2229,6 +2230,7 @@
     "lytchak-petrunin-bounded-weak-topology": 4,
     "lytchak-petrunin-l2-hausdorff": 4,
     "ma-exact-rotational-equivalence-cutoff": 4,
+    "maass-levy-moment-bound": 3,
     "mader-clique-critical-counterexample": 3,
     "mader-critical-connectivity-large-cliques": 3,
     "mader-critical-graph-order": 3,
@@ -3237,7 +3239,8 @@
       "kolyada-anisotropic-rearrangement-tails",
       "demaine-saw-cuttable-minimum-partition",
       "nandakumar-isoperimetric-rectangle-counts",
-      "rivin-hyperbolic-convex-hull-critical-dimension"
+      "rivin-hyperbolic-convex-hull-critical-dimension",
+      "maass-levy-moment-bound"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
