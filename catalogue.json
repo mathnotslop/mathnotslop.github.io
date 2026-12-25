@@ -929,6 +929,7 @@
     "matkowski-nowicka-witkowski-factorized-invariant-means": "2015",
     "matkowski-pales-logarithmic-mean-affinity": "2003",
     "mauldin-bernoulli-equivalence-finite": "1990",
+    "mauldin-monticino-second-log-moment-derivative": "1995",
     "maximal-origami-flip-graph-shortest-paths": "2022",
     "maynard-isohedral-compatibility-cm-p3": "2002",
     "mazya-cube-holder-exponent": "2018",
@@ -1260,6 +1261,7 @@
     "sonnleitner-polytope-hausdorff-limits": "2025",
     "spectral-multiplicity-realization": "2011",
     "sphere-prefix-optimal-distance": "2024",
+    "spitzer-renewal-uniformly-summable-tails": "1967",
     "split-order-arithmetic-chaos": "2008",
     "split-periodic-subvarieties": "2017",
     "square-grid-dense-forests": "2023",
@@ -2345,6 +2347,7 @@
     "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
     "matkowski-pales-logarithmic-mean-affinity": 4,
     "mauldin-bernoulli-equivalence-finite": 4,
+    "mauldin-monticino-second-log-moment-derivative": 3,
     "maximal-origami-flip-graph-shortest-paths": 3,
     "maynard-isohedral-compatibility-cm-p3": 3,
     "mazya-cube-holder-exponent": 4,
@@ -2678,6 +2681,7 @@
     "sonnleitner-polytope-hausdorff-limits": 4,
     "spectral-multiplicity-realization": 3,
     "sphere-prefix-optimal-distance": 2,
+    "spitzer-renewal-uniformly-summable-tails": 4,
     "split-order-arithmetic-chaos": 2,
     "split-periodic-subvarieties": 2,
     "square-grid-dense-forests": 2,
@@ -3352,7 +3356,8 @@
       "schaffer-symmetric-curve-hexagon-sharpness",
       "kahane-riccati-type-iii-complete-monotonicity",
       "khrennikov-yamada-van-rooij-change-of-variables",
-      "iwasaki-two-radii-mean-value"
+      "iwasaki-two-radii-mean-value",
+      "mauldin-monticino-second-log-moment-derivative"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3750,7 +3755,8 @@
       "jahn-martini-richter-nonclosed-spindle-hulls",
       "jahn-martini-richter-fixed-space-spindle-hierarchy",
       "ceder-levi-rational-lsc-no-borel1-selection",
-      "ceder-levi-open-borel2-no-borel1-inverse"
+      "ceder-levi-open-borel2-no-borel1-inverse",
+      "spitzer-renewal-uniformly-summable-tails"
     ],
     "5": [
       "rudin-from-abc",
