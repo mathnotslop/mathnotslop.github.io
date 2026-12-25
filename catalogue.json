@@ -673,6 +673,7 @@
     "hopkins-weiler-poset-hill-equality": "2012",
     "horn-connected-caterpillar-twins": "2012",
     "horvath-langi-intermediate-reflection-hulls": "2013",
+    "horvath-regular-simplex-maximal-projection-hull": "2018 and 2019",
     "hubal-ultrametric-capacities": "2009",
     "hubal-zarichnyi-ultrametric-probability-algebras": "2008",
     "huillet-mohle-moran-fluctuations": "2009",
@@ -1130,6 +1131,7 @@
     "ricceri-critical-growth-path-connectedness": "2004",
     "richter-cinfinity-affine-circle-squaring": "2002",
     "richter-equilateral-hexagon-tilings": "2019",
+    "rivin-hyperbolic-convex-hull-critical-dimension": "2007 and 2009",
     "robert-vargas-sigma-positive-kernels": "2008",
     "roberts-rosenthal-two-reversible-clt": "2004",
     "rodriguez-hilbert-generated-lp": "2016",
@@ -2035,6 +2037,7 @@
     "hopkins-weiler-poset-hill-equality": 4,
     "horn-connected-caterpillar-twins": 3,
     "horvath-langi-intermediate-reflection-hulls": 4,
+    "horvath-regular-simplex-maximal-projection-hull": 4,
     "hubal-ultrametric-capacities": 4,
     "hubal-zarichnyi-ultrametric-probability-algebras": 4,
     "huillet-mohle-moran-fluctuations": 3,
@@ -2495,6 +2498,7 @@
     "ricceri-critical-growth-path-connectedness": 3,
     "richter-cinfinity-affine-circle-squaring": 4,
     "richter-equilateral-hexagon-tilings": 3,
+    "rivin-hyperbolic-convex-hull-critical-dimension": 3,
     "robert-vargas-sigma-positive-kernels": 4,
     "roberts-rosenthal-two-reversible-clt": 4,
     "rodriguez-hilbert-generated-lp": 3,
@@ -3232,7 +3236,8 @@
       "evans-humke-omalley-bounded-upa",
       "kolyada-anisotropic-rearrangement-tails",
       "demaine-saw-cuttable-minimum-partition",
-      "nandakumar-isoperimetric-rectangle-counts"
+      "nandakumar-isoperimetric-rectangle-counts",
+      "rivin-hyperbolic-convex-hull-critical-dimension"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3591,7 +3596,8 @@
       "thompson-area-convexity-continuity",
       "jonasson-equalizing-positivity",
       "schneider-hypermetric-hilbert-near-ball",
-      "straus-wilf-associative-triples-clt"
+      "straus-wilf-associative-triples-clt",
+      "horvath-regular-simplex-maximal-projection-hull"
     ],
     "5": [
       "rudin-from-abc",
