@@ -141,6 +141,7 @@
     "barnett-dragomir-cubic-lupas": "2007",
     "barnett-dragomir-weighted-lupas": "2007",
     "baron-jarczyk-daroczy-regular-variation": "2001",
+    "barvinok-veomett-strict-polynomial-norm-approximation": "2006 and 2008",
     "bauer-bennett-two-square-blocks-from-35": "1976; two-block form: 2007",
     "bauer-memoli-codistortion-and-ultrametrics": "2023",
     "bauer-schneider-enclosing-ball-probability": "2004",
@@ -257,6 +258,7 @@
     "bui-boundary-triangle-swaps": "2025",
     "bui-rosenfeld-power-free-tail-precision": "2025",
     "bunkbed-induced-square-grid": "1985",
+    "burai-mako-schur-convexity-parameter-monoids": "2016",
     "burcroff-defant-strong-321-1342": "2019; 2020",
     "burcsi-prefix-normal-average-linear": "2020",
     "burstein-jelinek-unique-occurrence-mobius": "2011",
@@ -1507,6 +1509,7 @@
     "barnett-dragomir-cubic-lupas": 3,
     "barnett-dragomir-weighted-lupas": 2,
     "baron-jarczyk-daroczy-regular-variation": 4,
+    "barvinok-veomett-strict-polynomial-norm-approximation": 4,
     "bauer-bennett-two-square-blocks-from-35": 2,
     "bauer-memoli-codistortion-and-ultrametrics": 4,
     "bauer-schneider-enclosing-ball-probability": 4,
@@ -1624,6 +1627,7 @@
     "bui-boundary-triangle-swaps": 3,
     "bui-rosenfeld-power-free-tail-precision": 4,
     "bunkbed-induced-square-grid": 2,
+    "burai-mako-schur-convexity-parameter-monoids": 3,
     "burcroff-defant-strong-321-1342": 3,
     "burcsi-prefix-normal-average-linear": 3,
     "burstein-jelinek-unique-occurrence-mobius": 4,
@@ -3248,7 +3252,8 @@
       "rivin-hyperbolic-convex-hull-critical-dimension",
       "maass-levy-moment-bound",
       "barnard-central-divided-difference-width",
-      "ghandehari-martini-confocal-minkowski-reflection"
+      "ghandehari-martini-confocal-minkowski-reflection",
+      "burai-mako-schur-convexity-parameter-monoids"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3609,7 +3614,8 @@
       "schneider-hypermetric-hilbert-near-ball",
       "straus-wilf-associative-triples-clt",
       "horvath-regular-simplex-maximal-projection-hull",
-      "bojanov-naidenov-chebyshev-local-integral"
+      "bojanov-naidenov-chebyshev-local-integral",
+      "barvinok-veomett-strict-polynomial-norm-approximation"
     ],
     "5": [
       "rudin-from-abc",
