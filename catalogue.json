@@ -293,6 +293,8 @@
     "cccm-large-not-strongly-minimal": "2009",
     "cccm-low-upper-shadow": "2009",
     "cdm-spearman-fixed-points": "2004",
+    "ceder-levi-open-borel2-no-borel1-inverse": "1985",
+    "ceder-levi-rational-lsc-no-borel1-selection": "1985",
     "cencelj-repovs-zarichnyi-max-min-symmetric-lifts": "2013",
     "cervetti-ferrari-two-cyclic-patterns": "2022",
     "cfg-a15-perimeter-symmetry": "1991",
@@ -1705,6 +1707,8 @@
     "cccm-large-not-strongly-minimal": 4,
     "cccm-low-upper-shadow": 3,
     "cdm-spearman-fixed-points": 4,
+    "ceder-levi-open-borel2-no-borel1-inverse": 4,
+    "ceder-levi-rational-lsc-no-borel1-selection": 4,
     "cencelj-repovs-zarichnyi-max-min-symmetric-lifts": 4,
     "cervetti-ferrari-two-cyclic-patterns": 4,
     "cfg-a15-perimeter-symmetry": 3,
@@ -3744,7 +3748,9 @@
       "jahn-martini-richter-closed-star-not-ball",
       "langi-naszodi-talata-near-sphere-ball-caratheodory",
       "jahn-martini-richter-nonclosed-spindle-hulls",
-      "jahn-martini-richter-fixed-space-spindle-hierarchy"
+      "jahn-martini-richter-fixed-space-spindle-hierarchy",
+      "ceder-levi-rational-lsc-no-borel1-selection",
+      "ceder-levi-open-borel2-no-borel1-inverse"
     ],
     "5": [
       "rudin-from-abc",
