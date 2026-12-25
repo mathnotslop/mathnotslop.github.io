@@ -1344,7 +1344,9 @@
     "trenk-total-weak-discrepancy-flow": "2010",
     "trigonometric-determinantal-block-factors": "2003",
     "trotter-winkler-comparable-pair-agreement": "1995",
+    "turan-dini-interpolation": "1974",
     "turan-maximal-rational-interpolation": "1974",
+    "turan-simple-zeros-straight-arcs": "1974",
     "turnsek-prehilbert-orthogonality": "2010",
     "tuza-fano-minor-equivalence": "1981",
     "two-block-alphabet-size": "2005",
@@ -2770,7 +2772,9 @@
     "trenk-total-weak-discrepancy-flow": 2,
     "trigonometric-determinantal-block-factors": 3,
     "trotter-winkler-comparable-pair-agreement": 3,
+    "turan-dini-interpolation": 4,
     "turan-maximal-rational-interpolation": 4,
+    "turan-simple-zeros-straight-arcs": 4,
     "turnsek-prehilbert-orthogonality": 4,
     "tuza-fano-minor-equivalence": 2,
     "two-block-alphabet-size": 2,
@@ -3774,7 +3778,9 @@
       "jottrand-infinite-skeleton-paths",
       "lehmann-gaussian-correlation-ancillary",
       "strasser-cusp-pitman-uniqueness",
-      "coupier-davydov-random-steiner-exponential"
+      "coupier-davydov-random-steiner-exponential",
+      "turan-dini-interpolation",
+      "turan-simple-zeros-straight-arcs"
     ],
     "5": [
       "rudin-from-abc",
