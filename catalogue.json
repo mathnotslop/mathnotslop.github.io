@@ -1172,6 +1172,7 @@
     "regular-pentagon-volume-fold-bound": "2007",
     "regular-polygon-volume-tail": "2007",
     "rehak-time-scale-hardy-sharpness": "2005",
+    "reitzner-random-simplex-mean-asymptotics": "2017",
     "relative-exceptional-openness": "2021; family formulation: 2024",
     "renyi-locally-perfect": "2016",
     "reverse-copson-real-exponents": "2020",
@@ -2602,6 +2603,7 @@
     "regular-pentagon-volume-fold-bound": 1,
     "regular-polygon-volume-tail": 1,
     "rehak-time-scale-hardy-sharpness": 4,
+    "reitzner-random-simplex-mean-asymptotics": 4,
     "relative-exceptional-openness": 3,
     "renyi-locally-perfect": 2,
     "reverse-copson-real-exponents": 2,
@@ -3786,7 +3788,8 @@
       "turan-dini-interpolation",
       "turan-simple-zeros-straight-arcs",
       "sarkar-mtp2-exact-step-up",
-      "marschall-injective-chini"
+      "marschall-injective-chini",
+      "reitzner-random-simplex-mean-asymptotics"
     ],
     "5": [
       "rudin-from-abc",
