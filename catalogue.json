@@ -253,6 +253,7 @@
     "borwein-sinc-norm-shape": "2009",
     "bounded-incongruent-unit-area-rectangles": "2014; 2016",
     "bourhim-unilateral-weighted-shift-local-spectra": "2003–2004",
+    "bourin-hiai-sharp-schatten-congruence": "2010",
     "bousquet-melou-symmetric-excursions": "2007",
     "bouthat-quadratic-riemann-sums": "2023",
     "bradley-phi-two-dependent-profiles": "2005",
@@ -1233,6 +1234,7 @@
     "rothschild-shahriari-geometric-cutset": "2006",
     "rudin-from-abc": "1960",
     "rudolf-sprungk-importance-mse": "2018",
+    "ryabogin-zvavitch-zonoid-band-threshold": "2013/2014",
     "sababheh-hardy-power-threshold": "2008",
     "sabitov-canonical-volume-polynomial": "2007",
     "saito-komuro-tanaka-james-nj": "2018",
@@ -1396,6 +1398,7 @@
     "translated-central-sections-star-bodies": "2012",
     "trenk-total-weak-discrepancy-flow": "2010",
     "trigonometric-determinantal-block-factors": "2003",
+    "trigub-holder-saturation-fixed-profile": "1968",
     "trotter-winkler-comparable-pair-agreement": "1995",
     "turan-dini-interpolation": "1974",
     "turan-maximal-rational-interpolation": "1974",
@@ -1735,6 +1738,7 @@
     "borwein-sinc-norm-shape": 4,
     "bounded-incongruent-unit-area-rectangles": 4,
     "bourhim-unilateral-weighted-shift-local-spectra": 4,
+    "bourin-hiai-sharp-schatten-congruence": 4,
     "bousquet-melou-symmetric-excursions": 4,
     "bouthat-quadratic-riemann-sums": 4,
     "bradley-phi-two-dependent-profiles": 3,
@@ -2719,6 +2723,7 @@
     "rothschild-shahriari-geometric-cutset": 3,
     "rudin-from-abc": 5,
     "rudolf-sprungk-importance-mse": 3,
+    "ryabogin-zvavitch-zonoid-band-threshold": 3,
     "sababheh-hardy-power-threshold": 3,
     "sabitov-canonical-volume-polynomial": 4,
     "saito-komuro-tanaka-james-nj": 3,
@@ -2882,6 +2887,7 @@
     "translated-central-sections-star-bodies": 4,
     "trenk-total-weak-discrepancy-flow": 2,
     "trigonometric-determinantal-block-factors": 3,
+    "trigub-holder-saturation-fixed-profile": 3,
     "trotter-winkler-comparable-pair-agreement": 3,
     "turan-dini-interpolation": 4,
     "turan-maximal-rational-interpolation": 4,
@@ -3504,7 +3510,9 @@
       "grunbaum-three-line-asymmetry-g-bound",
       "prieto-martinez-analytic-exterior-power-points",
       "isac-persson-lyapunov-four-elements-hilbert-lattices",
-      "martini-montejano-oliveros-regular-binormals"
+      "martini-montejano-oliveros-regular-binormals",
+      "ryabogin-zvavitch-zonoid-band-threshold",
+      "trigub-holder-saturation-fixed-profile"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3952,7 +3960,8 @@
       "ciaurri-varona-fourier-neumann-low-p-limit",
       "almost-avoiding-permutations-all-t",
       "boltyanski-martini-soltan-primitive-polytopes",
-      "gesztesy-pushnitski-simon-koplienko-exact-range"
+      "gesztesy-pushnitski-simon-koplienko-exact-range",
+      "bourin-hiai-sharp-schatten-congruence"
     ],
     "5": [
       "rudin-from-abc",
