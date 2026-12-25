@@ -91,6 +91,7 @@
     "arab-lando-oliveira-ias-distributional-order": "2024",
     "arbel-deblasi-prunster-conditional-stick-breaking": "2018",
     "arbitrary-recurrence-perfect-powers": "2019",
+    "arestov-glazyrina-weyl-bernstein-threshold": "2014",
     "armstrong-fuss-narayana-modes": "2006",
     "arocha-bracho-montejano-complex-line-disks": "2021; 2023",
     "aron-holomorphic-factorization-components": "2010",
@@ -1465,6 +1466,7 @@
     "arab-lando-oliveira-ias-distributional-order": 3,
     "arbel-deblasi-prunster-conditional-stick-breaking": 3,
     "arbitrary-recurrence-perfect-powers": 3,
+    "arestov-glazyrina-weyl-bernstein-threshold": 4,
     "armstrong-fuss-narayana-modes": 4,
     "arocha-bracho-montejano-complex-line-disks": 3,
     "aron-holomorphic-factorization-components": 4,
@@ -3633,7 +3635,8 @@
       "averkov-soprunov-pure-mixed-area-closedness",
       "ushakov-characteristic-asymmetric-extrema",
       "cattaneo-countable-integral-criteria",
-      "haase-analytic-lower-metric-dimension"
+      "haase-analytic-lower-metric-dimension",
+      "arestov-glazyrina-weyl-bernstein-threshold"
     ],
     "5": [
       "rudin-from-abc",
