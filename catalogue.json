@@ -188,6 +188,7 @@
     "beukers-three-s-units-square": "1995",
     "bezdek-litvak-tetrahedral-difference-vertex-index": "2007",
     "bezdek-litvak-vertex-index": "2007",
+    "bezdek-makai-mcmullen-facets-fewest-vertices": "1990",
     "bhamidi-hofstad-sen-multiplicative-compactness": "2015",
     "bhattacharya-das-3-convex-empty-hexagon": "2010",
     "bhattacharya-das-convex-hexagon-pseudoheptagon": "2010",
@@ -772,6 +773,7 @@
     "keszegh-palvolgyi-pseudohemisphere-shallow-hitting": "2015",
     "kezdy-markert-west-exponential-cutset-width": "1990",
     "khabibullin-scalar-sharp-constants": "2018",
+    "khrennikov-yamada-van-rooij-change-of-variables": "1999",
     "kikianty-dragomir-cerone-ostrowski-hilbert-sharpness": "2007",
     "kim-local-dimension-leading-constant": "2018",
     "kim-tensor-f-hyponormal": "2010",
@@ -1585,6 +1587,7 @@
     "beukers-three-s-units-square": 3,
     "bezdek-litvak-tetrahedral-difference-vertex-index": 3,
     "bezdek-litvak-vertex-index": 2,
+    "bezdek-makai-mcmullen-facets-fewest-vertices": 4,
     "bhamidi-hofstad-sen-multiplicative-compactness": 4,
     "bhattacharya-das-3-convex-empty-hexagon": 2,
     "bhattacharya-das-convex-hexagon-pseudoheptagon": 3,
@@ -2172,6 +2175,7 @@
     "keszegh-palvolgyi-pseudohemisphere-shallow-hitting": 4,
     "kezdy-markert-west-exponential-cutset-width": 4,
     "khabibullin-scalar-sharp-constants": 3,
+    "khrennikov-yamada-van-rooij-change-of-variables": 3,
     "kikianty-dragomir-cerone-ostrowski-hilbert-sharpness": 3,
     "kim-local-dimension-leading-constant": 4,
     "kim-tensor-f-hyponormal": 3,
@@ -3318,7 +3322,8 @@
       "novak-self-normalized-product-fixed-points",
       "thompson-archimedean-hat-box",
       "schaffer-symmetric-curve-hexagon-sharpness",
-      "kahane-riccati-type-iii-complete-monotonicity"
+      "kahane-riccati-type-iii-complete-monotonicity",
+      "khrennikov-yamada-van-rooij-change-of-variables"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3702,7 +3707,8 @@
       "ghang-martin-waruhiu-equilateral-pentagon-tiling",
       "roberts-rosenthal-transdimensional-harris-counterexamples",
       "wichiramala-clipped-triangle-convex-worm",
-      "bondesson-steutel-derivative-gnbc-counterexample"
+      "bondesson-steutel-derivative-gnbc-counterexample",
+      "bezdek-makai-mcmullen-facets-fewest-vertices"
     ],
     "5": [
       "rudin-from-abc",
