@@ -735,10 +735,13 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         distinction = '<span class="catalogue-distinction">Most significant</span>' if slug in most_significant else ''
         number = numbers.get(slug)
         locator = f'<span class="note-number">Note {number}</span>' if number else ''
-        ids = ' '.join(str(numbers[k]) for k in [slug, *families.get(slug, [])] if k in numbers)
+        card_numbers = [numbers[k] for k in [slug, *families.get(slug, [])] if k in numbers]
+        ids = ' '.join(map(str, card_numbers))
         stamp = int(moment.timestamp()) if moment else 0
-        records.append((stamp, f'<article id="{ESC(slug)}" class="entry" data-note data-numbers="{ids}" data-area="{ESC(key)}" '
-                        f'data-posted="{stamp}" data-significance="{rating}" data-priority="{rank}" data-search="{ESC(search)}">'
+        # Keep the original catalogue position for ties in the significance view.
+        newest = (stamp, max(card_numbers, default=0))
+        records.append((newest, f'<article id="{ESC(slug)}" class="entry" data-note data-numbers="{ids}" data-area="{ESC(key)}" '
+                        f'data-posted="{stamp}" data-source-order="{len(records)}" data-significance="{rating}" data-priority="{rank}" data-search="{ESC(search)}">'
                         f'<div class="entry-content"><h3>{title}</h3><div class="catalogue-meta">{locator}{result_badge(kind)}{date}'
                         f'<button class="catalogue-topic" type="button" data-card-area="{ESC(key)}" '
                         f'aria-label="Filter by {ESC(area)}">{ESC(area)}</button>{stars}{distinction}</div>'

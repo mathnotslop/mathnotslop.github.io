@@ -7,12 +7,15 @@ const status = document.querySelector('#count');
 const empty = document.querySelector('#no-notes');
 const areaFilters = [...tools.querySelectorAll('[data-filter-area]')];
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) => ({
-  node, index, area: node.dataset.area,
-  numbers: (node.dataset.numbers || '').split(' '),
-  time: Number(node.dataset.posted), stars: Number(node.dataset.significance), priority: Number(node.dataset.priority || 0),
-  search: normalize(node.textContent + ' ' + node.dataset.search)
-}));
+const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) => {
+  const numbers = (node.dataset.numbers || '').split(' ');
+  return {
+    node, numbers, index: Number(node.dataset.sourceOrder ?? index), area: node.dataset.area,
+    lastNumber: Math.max(0, ...numbers.map(Number).filter(Number.isSafeInteger)),
+    time: Number(node.dataset.posted), stars: Number(node.dataset.significance), priority: Number(node.dataset.priority || 0),
+    search: normalize(node.textContent + ' ' + node.dataset.search)
+  };
+});
 const params = new URL(location.href).searchParams;
 let area = areaFilters.some(b => b.dataset.filterArea === params.get('area'))
   ? params.get('area') : '';
@@ -22,9 +25,10 @@ tools.hidden = false;
 
 function update(reorder = false) {
   if (reorder) {
-    const ranked = order.value === 'significance';
-    for (const r of [...rows].sort((a,b) =>
-      (ranked ? ((b.stars-a.stars) || (b.priority-a.priority)) : 0) || b.time-a.time || a.index-b.index)) {
+    const compare = order.value === 'significance'
+      ? (a, b) => b.stars - a.stars || b.priority - a.priority || b.time - a.time || a.index - b.index
+      : (a, b) => b.time - a.time || b.lastNumber - a.lastNumber || a.index - b.index;
+    for (const r of [...rows].sort(compare)) {
       catalogue.append(r.node);
     }
   }

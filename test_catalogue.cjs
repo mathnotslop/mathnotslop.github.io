@@ -66,3 +66,31 @@ assert.deepEqual(search('Note 777'), ['Old geometry']);
 assert.equal(family.open,true);
 assert.deepEqual(search('Rudin'), ['Rudin']);
 console.log('PASS: exact, nested and pasted note numbers, ordinary text and preprints.');
+
+// Two actual publication batches, a grouped entry, and unnumbered preprints.
+cards.length = 0;
+for (const [name,numbers,posted,sourceOrder] of [
+  ['jottrand-infinite-skeleton-paths','1421',1798186527,1],
+  ['lehmann-gaussian-correlation-ancillary','1422',1798186527,2],
+  ['turan-maximal-rational-interpolation','1420',1798185714,4],
+  ['jottrand-vanishing-segment-directions','1419',1798185714,3],
+  ['single','1440',100,5],
+  ['group','12 1441 34',100,6],
+  ['first preprint','',90,7],
+  ['second preprint',undefined,90,8]
+]) {
+  cards.push({textContent:name,dataset:{numbers,posted,sourceOrder,significance:'2',search:''}});
+}
+shown=[...cards];
+route='https://example.org/';
+vm.runInNewContext(fs.readFileSync('catalogue.js','utf8'),{URL,document,location,history});
+const chronology = () => shown.map(c=>c.dataset.numbers || c.textContent);
+const newest = ['1422','1421','1420','1419','12 1441 34','1440','first preprint','second preprint'];
+assert.deepEqual(chronology(),newest);
+assert.deepEqual(search('Note 1420'),['turan-maximal-rational-interpolation']);
+search('');
+order.value='significance';order.events.change();
+assert.deepEqual(chronology(),['1421','1422','1419','1420','1440','12 1441 34','first preprint','second preprint']);
+order.value='newest';order.events.change();
+assert.deepEqual(chronology(),newest);
+console.log('PASS: tied publication times, grouped numbers, stable preprints and unchanged significance ties.');

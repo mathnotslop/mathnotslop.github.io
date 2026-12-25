@@ -32,6 +32,20 @@ def check():
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(BASE)
+        cards = page.locator('[data-note]')
+        def order():
+            return cards.evaluate_all("nodes => nodes.map(n => n.id)")
+
+        newest = order()
+        batch = ['lehmann-gaussian-correlation-ancillary', 'jottrand-infinite-skeleton-paths',
+                 'turan-maximal-rational-interpolation', 'jottrand-vanishing-segment-directions']
+        assert [numbers[slug] for slug in batch] == [1422, 1421, 1420, 1419]
+        assert [slug for slug in newest if slug in batch] == batch
+        sort = page.locator('#catalogue-order')
+        sort.select_option('significance')
+        assert order() != newest
+        sort.select_option('newest')
+        assert order() == newest
         search = page.locator('#filter')
         card = page.locator('[data-note]:visible')
         search.fill('389')
