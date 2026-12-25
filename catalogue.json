@@ -1182,6 +1182,7 @@
     "sharp-contractible-edge-threshold": "2005",
     "sharp-minimum-squared-vertex-distances": "2008",
     "sharp-right-angle-diameter": "1960",
+    "sheil-small-hardy-hadamard-space-inclusions": "1977",
     "shende-mazin-monotone-series": "2012",
     "shephard-equiprojective-construction": "1968",
     "shephard-logarithmic-plane-sections": "1968",
@@ -2563,6 +2564,7 @@
     "sharp-contractible-edge-threshold": 3,
     "sharp-minimum-squared-vertex-distances": 4,
     "sharp-right-angle-diameter": 4,
+    "sheil-small-hardy-hadamard-space-inclusions": 3,
     "shende-mazin-monotone-series": 3,
     "shephard-equiprojective-construction": 3,
     "shephard-logarithmic-plane-sections": 2,
@@ -3271,7 +3273,8 @@
       "ghandehari-martini-confocal-minkowski-reflection",
       "burai-mako-schur-convexity-parameter-monoids",
       "giuliano-antonini-rosenblatt-weighted-bound",
-      "wang-cheng-l-order-parallel-maxima"
+      "wang-cheng-l-order-parallel-maxima",
+      "sheil-small-hardy-hadamard-space-inclusions"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
