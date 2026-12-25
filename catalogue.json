@@ -104,6 +104,7 @@
     "auerbach-projective-sections": "1935",
     "aurzada-baumgarten-ou-persistence": "2011",
     "averkov-bianchi-near-boundary-covariogram": "2007",
+    "averkov-bianchi-origin-germ-covariogram": "2007",
     "averkov-central-symmetry-covariogram": "2009",
     "averkov-soprunov-pure-mixed-area-closedness": "2021 and 2023",
     "avgustinovich-kitaev-valyuzhenich-boxed-mesh-path-bijections": "2011",
@@ -1226,6 +1227,7 @@
     "series-parallel-pathwise-scaling": "2004, 2016",
     "sethuraman-nonreversible-hminusone-clt": "2000",
     "seymour-even-faithful-circuit-cover": "1979",
+    "shafrir-spector-critical-sobolev-sharp-constants": "2018",
     "shao-wang-binomial-order2-mode": "2017",
     "shapiro-hyperbolic-commutant": "2012",
     "shapiro-hyperbolic-commutant-strong-compactness": "2012",
@@ -1542,6 +1544,7 @@
     "auerbach-projective-sections": 4,
     "aurzada-baumgarten-ou-persistence": 4,
     "averkov-bianchi-near-boundary-covariogram": 4,
+    "averkov-bianchi-origin-germ-covariogram": 4,
     "averkov-central-symmetry-covariogram": 4,
     "averkov-soprunov-pure-mixed-area-closedness": 4,
     "avgustinovich-kitaev-valyuzhenich-boxed-mesh-path-bijections": 3,
@@ -2669,6 +2672,7 @@
     "series-parallel-pathwise-scaling": 3,
     "sethuraman-nonreversible-hminusone-clt": 4,
     "seymour-even-faithful-circuit-cover": 2,
+    "shafrir-spector-critical-sobolev-sharp-constants": 4,
     "shao-wang-binomial-order2-mode": 3,
     "shapiro-hyperbolic-commutant": 3,
     "shapiro-hyperbolic-commutant-strong-compactness": 3,
@@ -3823,7 +3827,9 @@
       "essen-harmonic-majorant-log-condition",
       "zamfirescu-three-farthest-points-open-set",
       "canfield-janson-zeilberger-mahonian-uniform-fourier",
-      "kurtz-mixed-muckenhoupt-strong-maximal"
+      "kurtz-mixed-muckenhoupt-strong-maximal",
+      "averkov-bianchi-origin-germ-covariogram",
+      "shafrir-spector-critical-sobolev-sharp-constants"
     ],
     "5": [
       "rudin-from-abc",
