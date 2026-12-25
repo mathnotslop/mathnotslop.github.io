@@ -1538,7 +1538,16 @@
     "ziegler-nonprescribable-cube-facet": "1995",
     "zitikis-singular-normalized-gini": "2002",
     "zverev-trapezoid-homothety-conjecture": "2017",
-    "zwiers-von-storch-ar1-variance-monotonicity": "1995"
+    "zwiers-von-storch-ar1-variance-monotonicity": "1995",
+    "bairamov-record-regression-continuous-hazard": "2005",
+    "boroczky-saroglou-analytic-minkowski-boundary-origin": "2023",
+    "borwein-burke-lewis-nowhere-gateaux-monotone": "2003",
+    "diederich-pointwise-mean-radial-limits": "1974",
+    "foldes-general-pre-island-characterization": "2012",
+    "mcmullen-rotation-mixed-area-polygons": "1987",
+    "miller-mocanu-negative-alpha-nevanlinna": "1975",
+    "qi-guo-carlson-three-parameter-monotonicity": "2009",
+    "szablowski-five-parameter-q-product": "2011"
   },
   "ratings": {
     "aarts-oversteegen-irrational-torus-orbits": 4,
@@ -3060,7 +3069,16 @@
     "ziegler-nonprescribable-cube-facet": 3,
     "zitikis-singular-normalized-gini": 3,
     "zverev-trapezoid-homothety-conjecture": 4,
-    "zwiers-von-storch-ar1-variance-monotonicity": 3
+    "zwiers-von-storch-ar1-variance-monotonicity": 3,
+    "bairamov-record-regression-continuous-hazard": 3,
+    "boroczky-saroglou-analytic-minkowski-boundary-origin": 4,
+    "borwein-burke-lewis-nowhere-gateaux-monotone": 4,
+    "diederich-pointwise-mean-radial-limits": 3,
+    "foldes-general-pre-island-characterization": 3,
+    "mcmullen-rotation-mixed-area-polygons": 4,
+    "miller-mocanu-negative-alpha-nevanlinna": 3,
+    "qi-guo-carlson-three-parameter-monotonicity": 3,
+    "szablowski-five-parameter-q-product": 3
   },
   "wikipedia_questions": {
     "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
