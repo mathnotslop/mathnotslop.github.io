@@ -284,6 +284,7 @@
     "castaneda-third-finite-subset-product": "2004",
     "castaneda-unicoherence-cantor-suspension": "1998",
     "castronuovo-cori-labbe-cycle-parity": "2017",
+    "cattaneo-countable-integral-criteria": "2013 and 2016",
     "cccm-large-not-strongly-minimal": "2009",
     "cccm-low-upper-shadow": "2009",
     "cdm-spearman-fixed-points": "2004",
@@ -1321,6 +1322,7 @@
     "unlocking-closed-six-square-chain": "2010",
     "unlocking-open-nine-square-chain": "2010",
     "urrutia-zaks-finite-mirror-shadows": "1991",
+    "ushakov-characteristic-asymmetric-extrema": "1999",
     "vasin-nikonorov-fejes-toth-section-ratio": "2003",
     "veeger-conditional-departure-order": "2011",
     "vesti-rich-word-joinability-and-plane-extension": "2013",
@@ -1655,6 +1657,7 @@
     "castaneda-third-finite-subset-product": 4,
     "castaneda-unicoherence-cantor-suspension": 4,
     "castronuovo-cori-labbe-cycle-parity": 3,
+    "cattaneo-countable-integral-criteria": 4,
     "cccm-large-not-strongly-minimal": 4,
     "cccm-low-upper-shadow": 3,
     "cdm-spearman-fixed-points": 4,
@@ -2696,6 +2699,7 @@
     "unlocking-closed-six-square-chain": 3,
     "unlocking-open-nine-square-chain": 3,
     "urrutia-zaks-finite-mirror-shadows": 4,
+    "ushakov-characteristic-asymmetric-extrema": 4,
     "vasin-nikonorov-fejes-toth-section-ratio": 4,
     "veeger-conditional-departure-order": 3,
     "vesti-rich-word-joinability-and-plane-extension": 4,
@@ -3621,7 +3625,9 @@
       "horvath-regular-simplex-maximal-projection-hull",
       "bojanov-naidenov-chebyshev-local-integral",
       "barvinok-veomett-strict-polynomial-norm-approximation",
-      "averkov-soprunov-pure-mixed-area-closedness"
+      "averkov-soprunov-pure-mixed-area-closedness",
+      "ushakov-characteristic-asymmetric-extrema",
+      "cattaneo-countable-integral-criteria"
     ],
     "5": [
       "rudin-from-abc",
