@@ -746,6 +746,7 @@
     "jonasson-equalizing-positivity": "2004",
     "jones-stable-quadratic-prime-density": "2006",
     "joret-high-boxicity-subgraphs": "2018",
+    "jottrand-vanishing-segment-directions": "2013",
     "jsv-perron-explosion": "2018",
     "juillet-markov-order-diamond": "2016",
     "julien-tiling-complexity-cohomology": "2016",
@@ -1339,6 +1340,7 @@
     "trenk-total-weak-discrepancy-flow": "2010",
     "trigonometric-determinantal-block-factors": "2003",
     "trotter-winkler-comparable-pair-agreement": "1995",
+    "turan-maximal-rational-interpolation": "1974",
     "turnsek-prehilbert-orthogonality": "2010",
     "tuza-fano-minor-equivalence": "1981",
     "two-block-alphabet-size": "2005",
@@ -2164,6 +2166,7 @@
     "jonasson-equalizing-positivity": 4,
     "jones-stable-quadratic-prime-density": 2,
     "joret-high-boxicity-subgraphs": 3,
+    "jottrand-vanishing-segment-directions": 3,
     "jsv-perron-explosion": 3,
     "juillet-markov-order-diamond": 3,
     "julien-tiling-complexity-cohomology": 3,
@@ -2759,6 +2762,7 @@
     "trenk-total-weak-discrepancy-flow": 2,
     "trigonometric-determinantal-block-factors": 3,
     "trotter-winkler-comparable-pair-agreement": 3,
+    "turan-maximal-rational-interpolation": 4,
     "turnsek-prehilbert-orthogonality": 4,
     "tuza-fano-minor-equivalence": 2,
     "two-block-alphabet-size": 2,
@@ -3357,7 +3361,8 @@
       "kahane-riccati-type-iii-complete-monotonicity",
       "khrennikov-yamada-van-rooij-change-of-variables",
       "iwasaki-two-radii-mean-value",
-      "mauldin-monticino-second-log-moment-derivative"
+      "mauldin-monticino-second-log-moment-derivative",
+      "jottrand-vanishing-segment-directions"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3756,7 +3761,8 @@
       "jahn-martini-richter-fixed-space-spindle-hierarchy",
       "ceder-levi-rational-lsc-no-borel1-selection",
       "ceder-levi-open-borel2-no-borel1-inverse",
-      "spitzer-renewal-uniformly-summable-tails"
+      "spitzer-renewal-uniformly-summable-tails",
+      "turan-maximal-rational-interpolation"
     ],
     "5": [
       "rudin-from-abc",
