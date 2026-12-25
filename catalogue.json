@@ -597,6 +597,7 @@
     "gfalop-perimeter-halving-finite-fibres": "2007",
     "ghandehari-martini-confocal-minkowski-reflection": "2020",
     "ghang-martin-waruhiu-equilateral-pentagon-tiling": "2013",
+    "ghosh-henderson-patchwork-copula-obstruction": "2009",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
     "giuliano-antonini-rosenblatt-weighted-bound": "2000",
@@ -915,6 +916,7 @@
     "matkowski-affine-means-reciprocal-exception": "2003–2004",
     "matkowski-generalized-subadditivity-implication": "2013",
     "matkowski-nowicka-witkowski-factorized-invariant-means": "2015",
+    "matkowski-pales-logarithmic-mean-affinity": "2003",
     "mauldin-bernoulli-equivalence-finite": "1990",
     "maximal-origami-flip-graph-shortest-paths": "2022",
     "maynard-isohedral-compatibility-cm-p3": "2002",
@@ -1998,6 +2000,7 @@
     "gfalop-perimeter-halving-finite-fibres": 3,
     "ghandehari-martini-confocal-minkowski-reflection": 3,
     "ghang-martin-waruhiu-equilateral-pentagon-tiling": 4,
+    "ghosh-henderson-patchwork-copula-obstruction": 4,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
     "giuliano-antonini-rosenblatt-weighted-bound": 3,
@@ -2317,6 +2320,7 @@
     "matkowski-affine-means-reciprocal-exception": 4,
     "matkowski-generalized-subadditivity-implication": 3,
     "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
+    "matkowski-pales-logarithmic-mean-affinity": 4,
     "mauldin-bernoulli-equivalence-finite": 4,
     "maximal-origami-flip-graph-shortest-paths": 3,
     "maynard-isohedral-compatibility-cm-p3": 3,
@@ -3708,7 +3712,9 @@
       "roberts-rosenthal-transdimensional-harris-counterexamples",
       "wichiramala-clipped-triangle-convex-worm",
       "bondesson-steutel-derivative-gnbc-counterexample",
-      "bezdek-makai-mcmullen-facets-fewest-vertices"
+      "bezdek-makai-mcmullen-facets-fewest-vertices",
+      "matkowski-pales-logarithmic-mean-affinity",
+      "ghosh-henderson-patchwork-copula-obstruction"
     ],
     "5": [
       "rudin-from-abc",
