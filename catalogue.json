@@ -1005,6 +1005,7 @@
     "nonprojection-determinantal-tolerance": "2002",
     "nonseparable-homothetic-triangle-chains": "2026",
     "nouiehed-ross-many-armed-bandit": "2018",
+    "novak-self-normalized-product-fixed-points": "2007",
     "nykyforchyn-zarichnyi-capacity-openness": "2011",
     "odonnell-gaussian-cylinder-stability": "2007",
     "okada-brownian-cone-exponents": "2019",
@@ -2385,6 +2386,7 @@
     "nonprojection-determinantal-tolerance": 2,
     "nonseparable-homothetic-triangle-chains": 1,
     "nouiehed-ross-many-armed-bandit": 4,
+    "novak-self-normalized-product-fixed-points": 3,
     "nykyforchyn-zarichnyi-capacity-openness": 4,
     "odonnell-gaussian-cylinder-stability": 4,
     "okada-brownian-cone-exponents": 3,
@@ -3274,7 +3276,8 @@
       "burai-mako-schur-convexity-parameter-monoids",
       "giuliano-antonini-rosenblatt-weighted-bound",
       "wang-cheng-l-order-parallel-maxima",
-      "sheil-small-hardy-hadamard-space-inclusions"
+      "sheil-small-hardy-hadamard-space-inclusions",
+      "novak-self-normalized-product-fixed-points"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
