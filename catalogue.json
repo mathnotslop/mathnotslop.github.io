@@ -1274,6 +1274,7 @@
     "strong-rudin-finite-extension": "2014",
     "strongly-discrete-perturbation-groups-c0": "2017",
     "sun-implies-machale": "2022",
+    "sun-monotone-best-approximation-endpoint-rate": "1989",
     "sun-xiong-subspace-concentration-quermassintegrals": "2024",
     "sundaram-parabolic-chain-orbits": "2015",
     "supercritical-cheeger-distinct-volumes": "2022",
@@ -2661,6 +2662,7 @@
     "strong-rudin-finite-extension": 2,
     "strongly-discrete-perturbation-groups-c0": 3,
     "sun-implies-machale": 2,
+    "sun-monotone-best-approximation-endpoint-rate": 4,
     "sun-xiong-subspace-concentration-quermassintegrals": 3,
     "sundaram-parabolic-chain-orbits": 3,
     "supercritical-cheeger-distinct-volumes": 3,
@@ -3657,7 +3659,8 @@
       "arestov-glazyrina-weyl-bernstein-threshold",
       "firey-kinematic-contact-uniqueness",
       "borelli-forti-alternative-cauchy-cube",
-      "benson-almost-periodic-positive-sense"
+      "benson-almost-periodic-positive-sense",
+      "sun-monotone-best-approximation-endpoint-rate"
     ],
     "5": [
       "rudin-from-abc",
