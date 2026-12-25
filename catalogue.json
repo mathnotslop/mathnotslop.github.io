@@ -746,6 +746,7 @@
     "jonasson-equalizing-positivity": "2004",
     "jones-stable-quadratic-prime-density": "2006",
     "joret-high-boxicity-subgraphs": "2018",
+    "jottrand-infinite-skeleton-paths": "2013",
     "jottrand-vanishing-segment-directions": "2013",
     "jsv-perron-explosion": "2018",
     "juillet-markov-order-diamond": "2016",
@@ -853,6 +854,7 @@
     "lee-noel-disjoint-edge-threshold": "2023",
     "lee-yang-real-rooted-systems": "2024",
     "lehec-differential-cone-extreme-rays": "2016",
+    "lehmann-gaussian-correlation-ancillary": "1986",
     "leindler-bennett-sharp-reverse-sums": "1997",
     "lelek-finite-to-one-not-finitely-linear": "1989; 1995",
     "leskela-nonmonotone-supermodular-speed-chain": "2022",
@@ -2166,6 +2168,7 @@
     "jonasson-equalizing-positivity": 4,
     "jones-stable-quadratic-prime-density": 2,
     "joret-high-boxicity-subgraphs": 3,
+    "jottrand-infinite-skeleton-paths": 4,
     "jottrand-vanishing-segment-directions": 3,
     "jsv-perron-explosion": 3,
     "juillet-markov-order-diamond": 3,
@@ -2273,6 +2276,7 @@
     "lee-noel-disjoint-edge-threshold": 2,
     "lee-yang-real-rooted-systems": 3,
     "lehec-differential-cone-extreme-rays": 3,
+    "lehmann-gaussian-correlation-ancillary": 4,
     "leindler-bennett-sharp-reverse-sums": 4,
     "lelek-finite-to-one-not-finitely-linear": 4,
     "leskela-nonmonotone-supermodular-speed-chain": 3,
@@ -3762,7 +3766,9 @@
       "ceder-levi-rational-lsc-no-borel1-selection",
       "ceder-levi-open-borel2-no-borel1-inverse",
       "spitzer-renewal-uniformly-summable-tails",
-      "turan-maximal-rational-interpolation"
+      "turan-maximal-rational-interpolation",
+      "jottrand-infinite-skeleton-paths",
+      "lehmann-gaussian-correlation-ancillary"
     ],
     "5": [
       "rudin-from-abc",
