@@ -519,6 +519,7 @@
     "fibonacci-automatic-critical-exponent": "2013, 2016",
     "fici-mignosi-sturmian-abelian-square-richness": "2015",
     "fields-abelian-complexity": "2013",
+    "figalli-kim-mccann-sharp-supporting-plane-exponent": "2011",
     "fill-macdonald-disintegration-and-local-lipschitz": "2025",
     "finite-choice-projection-threshold": "2024",
     "finite-dependence-not-fiid": "2014",
@@ -1297,6 +1298,7 @@
     "thomasse-one-entry-permanent": "2016",
     "thompson-archimedean-hat-box": "1996",
     "thompson-area-convexity-continuity": "1996",
+    "thompson-isoperimetrix-noncontractivity-volume-product": "1996",
     "thorisson-exact-coupling-without-stationarity": "2000",
     "thorisson-null-renewal-scaling": "2011",
     "thorisson-setwise-diffuse-time-coupling": "2011",
@@ -1910,6 +1912,7 @@
     "fibonacci-automatic-critical-exponent": 4,
     "fici-mignosi-sturmian-abelian-square-richness": 4,
     "fields-abelian-complexity": 3,
+    "figalli-kim-mccann-sharp-supporting-plane-exponent": 4,
     "fill-macdonald-disintegration-and-local-lipschitz": 3,
     "finite-choice-projection-threshold": 3,
     "finite-dependence-not-fiid": 3,
@@ -2691,6 +2694,7 @@
     "thomasse-one-entry-permanent": 3,
     "thompson-archimedean-hat-box": 3,
     "thompson-area-convexity-continuity": 4,
+    "thompson-isoperimetrix-noncontractivity-volume-product": 4,
     "thorisson-exact-coupling-without-stationarity": 2,
     "thorisson-null-renewal-scaling": 3,
     "thorisson-setwise-diffuse-time-coupling": 4,
@@ -3678,7 +3682,9 @@
       "hasegawa-sugiura-torii-quadrature-positivity",
       "yost-ffs3-minkowski-indecomposable",
       "lions-radial-minimizer-symmetry-breaking",
-      "jarczyk-2-divisibility-removal"
+      "jarczyk-2-divisibility-removal",
+      "figalli-kim-mccann-sharp-supporting-plane-exponent",
+      "thompson-isoperimetrix-noncontractivity-volume-product"
     ],
     "5": [
       "rudin-from-abc",
