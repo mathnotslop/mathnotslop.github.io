@@ -583,6 +583,7 @@
     "gautschi-leopardi-largest-jacobi-zero": "2007",
     "gautschi-li-induced-jacobi-orthogonality": "1993",
     "gcd-matrix-multiples": "1979",
+    "geiger-heckerman-pairwise-irrelevance": "1996",
     "gentil-euclidean-log-sobolev-extremizers": "2007",
     "ger-almost-higher-order-jensen-convexity": "2011",
     "gerbner-keszegh-patkos-full-levels": "2017",
@@ -719,6 +720,8 @@
     "irrational-global-canonical-height": "2018",
     "isralowitz-generalized-fock-berezin": "2013",
     "ito-ohta-ono-hilbert-unique-midsets": "1999",
+    "iwasaki-polyhedral-harmonic-exhaustion": "1997",
+    "iwasaki-two-radii-mean-value": "1999",
     "izmestiev-projective-centroids": "2014",
     "jadbabaie-preciado-tahbaz-consensus-cdf": "2009",
     "jaming-matolcsi-revesz-gaussian-tent-extremality": "2008; 2009",
@@ -1986,6 +1989,7 @@
     "gautschi-leopardi-largest-jacobi-zero": 3,
     "gautschi-li-induced-jacobi-orthogonality": 3,
     "gcd-matrix-multiples": 5,
+    "geiger-heckerman-pairwise-irrelevance": 4,
     "gentil-euclidean-log-sobolev-extremizers": 4,
     "ger-almost-higher-order-jensen-convexity": 3,
     "gerbner-keszegh-patkos-full-levels": 4,
@@ -2122,6 +2126,8 @@
     "irrational-global-canonical-height": 4,
     "isralowitz-generalized-fock-berezin": 4,
     "ito-ohta-ono-hilbert-unique-midsets": 4,
+    "iwasaki-polyhedral-harmonic-exhaustion": 4,
+    "iwasaki-two-radii-mean-value": 3,
     "izmestiev-projective-centroids": 4,
     "jadbabaie-preciado-tahbaz-consensus-cdf": 3,
     "jaming-matolcsi-revesz-gaussian-tent-extremality": 4,
@@ -3327,7 +3333,8 @@
       "thompson-archimedean-hat-box",
       "schaffer-symmetric-curve-hexagon-sharpness",
       "kahane-riccati-type-iii-complete-monotonicity",
-      "khrennikov-yamada-van-rooij-change-of-variables"
+      "khrennikov-yamada-van-rooij-change-of-variables",
+      "iwasaki-two-radii-mean-value"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3714,7 +3721,9 @@
       "bondesson-steutel-derivative-gnbc-counterexample",
       "bezdek-makai-mcmullen-facets-fewest-vertices",
       "matkowski-pales-logarithmic-mean-affinity",
-      "ghosh-henderson-patchwork-copula-obstruction"
+      "ghosh-henderson-patchwork-copula-obstruction",
+      "geiger-heckerman-pairwise-irrelevance",
+      "iwasaki-polyhedral-harmonic-exhaustion"
     ],
     "5": [
       "rudin-from-abc",
