@@ -1036,6 +1036,7 @@
     "nikiel-monotone-polyhedra-inverse-limits": "1989; 1995",
     "nikliborc-scottish-book-surface-potentials": "1936 sequence",
     "nikodem-variable-weights-midpoint": "2005",
+    "nikonorov-nikonorova-consecutive-struts": "2022",
     "nill-vorwerk-extremal-complexes": "2008",
     "nishat-interior-pre-spine-map-folding": "2013",
     "noel-scott-sudakov-hypergrid-supersaturation": "2016",
@@ -2473,6 +2474,7 @@
     "nikiel-monotone-polyhedra-inverse-limits": 3,
     "nikliborc-scottish-book-surface-potentials": 3,
     "nikodem-variable-weights-midpoint": 3,
+    "nikonorov-nikonorova-consecutive-struts": 3,
     "nill-vorwerk-extremal-complexes": 2,
     "nishat-interior-pre-spine-map-folding": 3,
     "noel-scott-sudakov-hypergrid-supersaturation": 4,
@@ -3399,7 +3401,8 @@
       "jottrand-vanishing-segment-directions",
       "domsta-universal-diffeomorphism-conjugation",
       "domsta-commuting-szekeresian-group",
-      "arya-mount-narayan-monotonicity"
+      "arya-mount-narayan-monotonicity",
+      "nikonorov-nikonorova-consecutive-struts"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
