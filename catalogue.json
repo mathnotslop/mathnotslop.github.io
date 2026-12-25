@@ -657,6 +657,7 @@
     "hasebe-sakuma-free-convolution-powers": "2015",
     "hasebe-ueda-brownian-mode-displacement": "2017",
     "hasebe-ueda-free-stable-unimodality": "2017",
+    "hasegawa-sugiura-torii-quadrature-positivity": "1993",
     "hattori-martin-sorgenfrey-powers": "2009",
     "hattori-ohta-rimcompact-small-midsets": "1993",
     "hazy-mako-hadamard-counterexamples": "2023",
@@ -2044,6 +2045,7 @@
     "hasebe-sakuma-free-convolution-powers": 4,
     "hasebe-ueda-brownian-mode-displacement": 4,
     "hasebe-ueda-free-stable-unimodality": 4,
+    "hasegawa-sugiura-torii-quadrature-positivity": 4,
     "hattori-martin-sorgenfrey-powers": 4,
     "hattori-ohta-rimcompact-small-midsets": 4,
     "hazy-mako-hadamard-counterexamples": 3,
@@ -3666,7 +3668,8 @@
       "benson-almost-periodic-positive-sense",
       "sun-monotone-best-approximation-endpoint-rate",
       "duc-nhan-saitoh-sharp-product-sobolev",
-      "kuperberg-uniform-covering-paths-arcs"
+      "kuperberg-uniform-covering-paths-arcs",
+      "hasegawa-sugiura-torii-quadrature-positivity"
     ],
     "5": [
       "rudin-from-abc",
