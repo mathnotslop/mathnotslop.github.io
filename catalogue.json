@@ -348,6 +348,7 @@
     "coroianu-costarelli-neural-saturation": "2024",
     "costakis-manoussos-sum-j-class": "2009",
     "coupier-davydov-planar-universality": "2012",
+    "coupier-davydov-random-steiner-exponential": "2012",
     "cox-obloj-ui-embedding-local-dimension": "2006",
     "cox-palm-variability-and-mmpp": "2018",
     "crease-free-pita-form": "2009",
@@ -1294,6 +1295,7 @@
     "stoyanov-rounding-moment-determinacy": "2014",
     "straight-line-arrangement-reconstruction": "2001",
     "straight-line-extension-without-adjacent-triangles": "1989",
+    "strasser-cusp-pitman-uniqueness": "1982",
     "strauch-four-l2-moment-problem": "2013",
     "strauch-scalar-product-distribution": "2003",
     "strauch-totient-interval-laws": "2013",
@@ -1768,6 +1770,7 @@
     "coroianu-costarelli-neural-saturation": 4,
     "costakis-manoussos-sum-j-class": 2,
     "coupier-davydov-planar-universality": 3,
+    "coupier-davydov-random-steiner-exponential": 4,
     "cox-obloj-ui-embedding-local-dimension": 4,
     "cox-palm-variability-and-mmpp": 4,
     "crease-free-pita-form": 3,
@@ -2718,6 +2721,7 @@
     "stoyanov-rounding-moment-determinacy": 3,
     "straight-line-arrangement-reconstruction": 3,
     "straight-line-extension-without-adjacent-triangles": 3,
+    "strasser-cusp-pitman-uniqueness": 4,
     "strauch-four-l2-moment-problem": 3,
     "strauch-scalar-product-distribution": 3,
     "strauch-totient-interval-laws": 4,
@@ -3768,7 +3772,9 @@
       "spitzer-renewal-uniformly-summable-tails",
       "turan-maximal-rational-interpolation",
       "jottrand-infinite-skeleton-paths",
-      "lehmann-gaussian-correlation-ancillary"
+      "lehmann-gaussian-correlation-ancillary",
+      "strasser-cusp-pitman-uniqueness",
+      "coupier-davydov-random-steiner-exponential"
     ],
     "5": [
       "rudin-from-abc",
