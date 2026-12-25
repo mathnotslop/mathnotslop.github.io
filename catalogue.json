@@ -409,6 +409,7 @@
     "dragomir-pompeiu-gruss-sharp": "2015",
     "dragomir-prescribed-drift-stieltjes": "2009",
     "du-et-al-joint-reversal-power-avoidance": "2014",
+    "duc-nhan-saitoh-sharp-product-sobolev": "2011",
     "duchi-noncommutative-amgm": "2012",
     "duffus-sands-distributive-antichain-packing": "1991, 2001",
     "duffus-sands-grid-splitting": "2005",
@@ -801,6 +802,7 @@
     "kulik-palmowski-discounted-workload": "2011",
     "kulik-szekli-palm-gap-count-variance": "2001",
     "kuperberg-enclosing-quadrangles": "1983",
+    "kuperberg-uniform-covering-paths-arcs": "1973",
     "kurusa-minkowski-equiproduct-points": "2024",
     "kwasnicki-bessel-stable-mixtures": "2015",
     "labbe-rote-ziegler-four-connected-even-square": "2018; 2020",
@@ -1793,6 +1795,7 @@
     "dragomir-pompeiu-gruss-sharp": 3,
     "dragomir-prescribed-drift-stieltjes": 3,
     "du-et-al-joint-reversal-power-avoidance": 3,
+    "duc-nhan-saitoh-sharp-product-sobolev": 4,
     "duchi-noncommutative-amgm": 2,
     "duffus-sands-distributive-antichain-packing": 4,
     "duffus-sands-grid-splitting": 4,
@@ -2187,6 +2190,7 @@
     "kulik-palmowski-discounted-workload": 4,
     "kulik-szekli-palm-gap-count-variance": 4,
     "kuperberg-enclosing-quadrangles": 2,
+    "kuperberg-uniform-covering-paths-arcs": 4,
     "kurusa-minkowski-equiproduct-points": 3,
     "kwasnicki-bessel-stable-mixtures": 4,
     "labbe-rote-ziegler-four-connected-even-square": 3,
@@ -3660,7 +3664,9 @@
       "firey-kinematic-contact-uniqueness",
       "borelli-forti-alternative-cauchy-cube",
       "benson-almost-periodic-positive-sense",
-      "sun-monotone-best-approximation-endpoint-rate"
+      "sun-monotone-best-approximation-endpoint-rate",
+      "duc-nhan-saitoh-sharp-product-sobolev",
+      "kuperberg-uniform-covering-paths-arcs"
     ],
     "5": [
       "rudin-from-abc",
