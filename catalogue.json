@@ -102,6 +102,7 @@
     "aurzada-baumgarten-ou-persistence": "2011",
     "averkov-bianchi-near-boundary-covariogram": "2007",
     "averkov-central-symmetry-covariogram": "2009",
+    "averkov-soprunov-pure-mixed-area-closedness": "2021 and 2023",
     "avgustinovich-kitaev-valyuzhenich-boxed-mesh-path-bijections": "2011",
     "avramidou-optimal-factor-necessity": "2006",
     "ayad-bouchenna-kihel-splitting": "2017",
@@ -588,6 +589,7 @@
     "ghandehari-martini-confocal-minkowski-reflection": "2020",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
+    "giuliano-antonini-rosenblatt-weighted-bound": "2000",
     "glasauer-affine-support-simplices": "1997",
     "glass-cut-rectangle-dissections": "2007",
     "glen-simpson-total-run-length": "2013",
@@ -1470,6 +1472,7 @@
     "aurzada-baumgarten-ou-persistence": 4,
     "averkov-bianchi-near-boundary-covariogram": 4,
     "averkov-central-symmetry-covariogram": 4,
+    "averkov-soprunov-pure-mixed-area-closedness": 4,
     "avgustinovich-kitaev-valyuzhenich-boxed-mesh-path-bijections": 3,
     "avramidou-optimal-factor-necessity": 3,
     "ayad-bouchenna-kihel-splitting": 3,
@@ -1958,6 +1961,7 @@
     "ghandehari-martini-confocal-minkowski-reflection": 3,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
+    "giuliano-antonini-rosenblatt-weighted-bound": 3,
     "glasauer-affine-support-simplices": 3,
     "glass-cut-rectangle-dissections": 3,
     "glen-simpson-total-run-length": 3,
@@ -3253,7 +3257,8 @@
       "maass-levy-moment-bound",
       "barnard-central-divided-difference-width",
       "ghandehari-martini-confocal-minkowski-reflection",
-      "burai-mako-schur-convexity-parameter-monoids"
+      "burai-mako-schur-convexity-parameter-monoids",
+      "giuliano-antonini-rosenblatt-weighted-bound"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3615,7 +3620,8 @@
       "straus-wilf-associative-triples-clt",
       "horvath-regular-simplex-maximal-projection-hull",
       "bojanov-naidenov-chebyshev-local-integral",
-      "barvinok-veomett-strict-polynomial-norm-approximation"
+      "barvinok-veomett-strict-polynomial-norm-approximation",
+      "averkov-soprunov-pure-mixed-area-closedness"
     ],
     "5": [
       "rudin-from-abc",
