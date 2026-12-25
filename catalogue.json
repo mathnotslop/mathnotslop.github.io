@@ -724,6 +724,8 @@
     "iwasaki-two-radii-mean-value": "1999",
     "izmestiev-projective-centroids": "2014",
     "jadbabaie-preciado-tahbaz-consensus-cdf": "2009",
+    "jahn-martini-richter-closed-star-not-ball": "2016",
+    "jahn-martini-richter-spindle-hierarchy": "2016",
     "jaming-matolcsi-revesz-gaussian-tent-extremality": "2008; 2009",
     "jansen-fernandez-procacci-nonpercolation": "2019",
     "janson-brownian-positive-areas-at-zero": "2007",
@@ -2132,6 +2134,8 @@
     "iwasaki-two-radii-mean-value": 3,
     "izmestiev-projective-centroids": 4,
     "jadbabaie-preciado-tahbaz-consensus-cdf": 3,
+    "jahn-martini-richter-closed-star-not-ball": 4,
+    "jahn-martini-richter-spindle-hierarchy": 4,
     "jaming-matolcsi-revesz-gaussian-tent-extremality": 4,
     "jansen-fernandez-procacci-nonpercolation": 3,
     "janson-brownian-positive-areas-at-zero": 4,
@@ -3729,7 +3733,9 @@
       "geiger-heckerman-pairwise-irrelevance",
       "iwasaki-polyhedral-harmonic-exhaustion",
       "nandakumar-perfect-exterior-fans",
-      "lassak-even-gon-banach-mazur"
+      "lassak-even-gon-banach-mazur",
+      "jahn-martini-richter-spindle-hierarchy",
+      "jahn-martini-richter-closed-star-not-ball"
     ],
     "5": [
       "rudin-from-abc",
