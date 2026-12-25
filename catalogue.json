@@ -594,6 +594,7 @@
     "gessel-zhuang-runs-peaks-descents": "2017",
     "gfalop-perimeter-halving-finite-fibres": "2007",
     "ghandehari-martini-confocal-minkowski-reflection": "2020",
+    "ghang-martin-waruhiu-equilateral-pentagon-tiling": "2013",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
     "giuliano-antonini-rosenblatt-weighted-bound": "2000",
@@ -1091,6 +1092,7 @@
     "poonen-smooth-hypersurfaces": "2007",
     "poonen-two-extra-dimensions": "2007",
     "popov-narrow-band-embedding-counterexample": "2008",
+    "porod-rosenthal-unitary-reflection-l2-threshold": "1994",
     "positive-idempotent-joint-spectral-radius": "2000",
     "positive-rational-diophantine-triples-high-powers": "2003",
     "pouzet-duffus-free-distributive-quotient-age": "2017, 2020",
@@ -1987,6 +1989,7 @@
     "gessel-zhuang-runs-peaks-descents": 4,
     "gfalop-perimeter-halving-finite-fibres": 3,
     "ghandehari-martini-confocal-minkowski-reflection": 3,
+    "ghang-martin-waruhiu-equilateral-pentagon-tiling": 4,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
     "giuliano-antonini-rosenblatt-weighted-bound": 3,
@@ -2485,6 +2488,7 @@
     "poonen-smooth-hypersurfaces": 3,
     "poonen-two-extra-dimensions": 2,
     "popov-narrow-band-embedding-counterexample": 2,
+    "porod-rosenthal-unitary-reflection-l2-threshold": 4,
     "positive-idempotent-joint-spectral-radius": 2,
     "positive-rational-diophantine-triples-high-powers": 2,
     "pouzet-duffus-free-distributive-quotient-age": 4,
@@ -3684,7 +3688,9 @@
       "lions-radial-minimizer-symmetry-breaking",
       "jarczyk-2-divisibility-removal",
       "figalli-kim-mccann-sharp-supporting-plane-exponent",
-      "thompson-isoperimetrix-noncontractivity-volume-product"
+      "thompson-isoperimetrix-noncontractivity-volume-product",
+      "porod-rosenthal-unitary-reflection-l2-threshold",
+      "ghang-martin-waruhiu-equilateral-pentagon-tiling"
     ],
     "5": [
       "rudin-from-abc",
