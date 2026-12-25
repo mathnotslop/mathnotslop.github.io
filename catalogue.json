@@ -1116,6 +1116,7 @@
     "parallel-exponential-likelihood-ratio-threshold": "2019",
     "pasten-primitive-powerful-values": "2013",
     "pasten-small-arithmetic-derivatives": "2021",
+    "patel-star-paranormal-nonconvexoid": "1978",
     "patkos-trace-sperner": "2011",
     "patkos-uniform-intersection-game-quasipolynomial": "2012",
     "pearson-bellissard-zeta-regular-cantor": "2008",
@@ -1219,6 +1220,7 @@
     "regular-planar-pentagon-convex-body": "2014",
     "regular-polygon-volume-tail": "2007",
     "rehak-time-scale-hardy-sharpness": "2005",
+    "reitzner-polytopal-intrinsic-volume-nongaussian-limits": "2006",
     "reitzner-random-simplex-mean-asymptotics": "2017",
     "relative-exceptional-openness": "2021; family formulation: 2024",
     "renyi-locally-perfect": "2016",
@@ -1239,6 +1241,7 @@
     "ryabogin-zvavitch-zonoid-band-threshold": "2013–2014",
     "sababheh-hardy-power-threshold": "2008",
     "sabitov-canonical-volume-polynomial": "2007",
+    "sadi-global-not-local-b-regularity": "1992",
     "safar-odd-sign-double-fourier-zero-endpoints": "2009",
     "saito-komuro-tanaka-james-nj": "2018",
     "samanmit-panyanak-ishikawa-trees": "2012",
@@ -1509,7 +1512,8 @@
     "zhu-singleton-double-descent-alternation": "2019",
     "ziegler-nonprescribable-cube-facet": "1995",
     "zitikis-singular-normalized-gini": "2002",
-    "zverev-trapezoid-homothety-conjecture": "2017"
+    "zverev-trapezoid-homothety-conjecture": "2017",
+    "zwiers-von-storch-ar1-variance-monotonicity": "1995"
   },
   "ratings": {
     "aarts-oversteegen-irrational-torus-orbits": 4,
@@ -2607,6 +2611,7 @@
     "parallel-exponential-likelihood-ratio-threshold": 3,
     "pasten-primitive-powerful-values": 3,
     "pasten-small-arithmetic-derivatives": 2,
+    "patel-star-paranormal-nonconvexoid": 4,
     "patkos-trace-sperner": 4,
     "patkos-uniform-intersection-game-quasipolynomial": 3,
     "pearson-bellissard-zeta-regular-cantor": 4,
@@ -2712,6 +2717,7 @@
     "regular-planar-pentagon-convex-body": 4,
     "regular-polygon-volume-tail": 1,
     "rehak-time-scale-hardy-sharpness": 4,
+    "reitzner-polytopal-intrinsic-volume-nongaussian-limits": 4,
     "reitzner-random-simplex-mean-asymptotics": 4,
     "relative-exceptional-openness": 3,
     "renyi-locally-perfect": 2,
@@ -2732,6 +2738,7 @@
     "ryabogin-zvavitch-zonoid-band-threshold": 3,
     "sababheh-hardy-power-threshold": 3,
     "sabitov-canonical-volume-polynomial": 4,
+    "sadi-global-not-local-b-regularity": 4,
     "safar-odd-sign-double-fourier-zero-endpoints": 3,
     "saito-komuro-tanaka-james-nj": 3,
     "samanmit-panyanak-ishikawa-trees": 3,
@@ -3002,7 +3009,8 @@
     "zhu-singleton-double-descent-alternation": 4,
     "ziegler-nonprescribable-cube-facet": 3,
     "zitikis-singular-normalized-gini": 3,
-    "zverev-trapezoid-homothety-conjecture": 4
+    "zverev-trapezoid-homothety-conjecture": 4,
+    "zwiers-von-storch-ar1-variance-monotonicity": 3
   },
   "wikipedia_questions": {
     "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
