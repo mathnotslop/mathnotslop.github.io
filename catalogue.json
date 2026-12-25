@@ -583,6 +583,7 @@
     "gessel-unlabeled-noncomplementary-neighborhoods": "2020",
     "gessel-zhuang-runs-peaks-descents": "2017",
     "gfalop-perimeter-halving-finite-fibres": "2007",
+    "ghandehari-martini-confocal-minkowski-reflection": "2020",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
     "glasauer-affine-support-simplices": "1997",
@@ -1950,6 +1951,7 @@
     "gessel-unlabeled-noncomplementary-neighborhoods": 3,
     "gessel-zhuang-runs-peaks-descents": 4,
     "gfalop-perimeter-halving-finite-fibres": 3,
+    "ghandehari-martini-confocal-minkowski-reflection": 3,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
     "glasauer-affine-support-simplices": 3,
@@ -3245,7 +3247,8 @@
       "nandakumar-isoperimetric-rectangle-counts",
       "rivin-hyperbolic-convex-hull-critical-dimension",
       "maass-levy-moment-bound",
-      "barnard-central-divided-difference-width"
+      "barnard-central-divided-difference-width",
+      "ghandehari-martini-confocal-minkowski-reflection"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
