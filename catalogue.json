@@ -221,6 +221,7 @@
     "boon-boxma-winands-renewal-polling": "2011",
     "borchert-rampersad-tribonacci-palindrome-pairs": "2015",
     "bordalo-caspard-monjardet-convex-geometries": "2008",
+    "borelli-forti-alternative-cauchy-cube": "1994",
     "borg-cross-intersecting-hereditary": "2012",
     "borg-intersecting-triples": "2013",
     "borg-strong-rank-four": "2013",
@@ -1600,6 +1601,7 @@
     "boon-boxma-winands-renewal-polling": 3,
     "borchert-rampersad-tribonacci-palindrome-pairs": 3,
     "bordalo-caspard-monjardet-convex-geometries": 4,
+    "borelli-forti-alternative-cauchy-cube": 4,
     "borg-cross-intersecting-hereditary": 3,
     "borg-intersecting-triples": 2,
     "borg-strong-rank-four": 2,
@@ -3645,7 +3647,8 @@
       "cattaneo-countable-integral-criteria",
       "haase-analytic-lower-metric-dimension",
       "arestov-glazyrina-weyl-bernstein-threshold",
-      "firey-kinematic-contact-uniqueness"
+      "firey-kinematic-contact-uniqueness",
+      "borelli-forti-alternative-cauchy-cube"
     ],
     "5": [
       "rudin-from-abc",
