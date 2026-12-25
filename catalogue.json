@@ -649,6 +649,7 @@
     "gu-polyanskiy-potts-sharp-asymptotics": "2020",
     "guillotin-plantard-ladret-scenery-record": "2005",
     "guo-qi-digamma-polygamma-conjectures": "2009",
+    "guo-toth-critical-polar-mean-minkowski": "2015",
     "gupta-osogami-markov-krein-counterexamples": "2011",
     "gurarii-isometry-group-not-light": "2017",
     "gyarfas-ruszinko-exact-intersection-growth": "2003",
@@ -2079,6 +2080,7 @@
     "gu-polyanskiy-potts-sharp-asymptotics": 4,
     "guillotin-plantard-ladret-scenery-record": 4,
     "guo-qi-digamma-polygamma-conjectures": 3,
+    "guo-toth-critical-polar-mean-minkowski": 4,
     "gupta-osogami-markov-krein-counterexamples": 3,
     "gurarii-isometry-group-not-light": 3,
     "gyarfas-ruszinko-exact-intersection-growth": 3,
@@ -3795,7 +3797,8 @@
       "turan-simple-zeros-straight-arcs",
       "sarkar-mtp2-exact-step-up",
       "marschall-injective-chini",
-      "reitzner-random-simplex-mean-asymptotics"
+      "reitzner-random-simplex-mean-asymptotics",
+      "guo-toth-critical-polar-mean-minkowski"
     ],
     "5": [
       "rudin-from-abc",
