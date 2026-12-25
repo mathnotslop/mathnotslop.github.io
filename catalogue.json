@@ -636,6 +636,7 @@
     "gupta-osogami-markov-krein-counterexamples": "2011",
     "gurarii-isometry-group-not-light": "2017",
     "gyarfas-ruszinko-exact-intersection-growth": "2003",
+    "haase-analytic-lower-metric-dimension": "1988",
     "haddad-regular-polygon-convolution": "2024",
     "hadjiloucas-michos-savvidou-cross-wilf": "2016",
     "hadwiger-concentric-surfaces": "1968",
@@ -1344,6 +1345,7 @@
     "waldschmidt-abelian-logarithms-counterexample": "1994",
     "waldschmidt-algebraic-powers-density": "1997",
     "waldschmidt-sharp-abelian-density": "1998",
+    "wang-cheng-l-order-parallel-maxima": "2021 and 2022",
     "wang-projections-complete-mixability": "2015",
     "wang-zhang-quadratic-period-five": "2015",
     "weak-lebesgue-cardinal-threshold": "2015",
@@ -2010,6 +2012,7 @@
     "gupta-osogami-markov-krein-counterexamples": 3,
     "gurarii-isometry-group-not-light": 3,
     "gyarfas-ruszinko-exact-intersection-growth": 3,
+    "haase-analytic-lower-metric-dimension": 4,
     "haddad-regular-polygon-convolution": 3,
     "hadjiloucas-michos-savvidou-cross-wilf": 3,
     "hadwiger-concentric-surfaces": 4,
@@ -2721,6 +2724,7 @@
     "waldschmidt-abelian-logarithms-counterexample": 3,
     "waldschmidt-algebraic-powers-density": 3,
     "waldschmidt-sharp-abelian-density": 3,
+    "wang-cheng-l-order-parallel-maxima": 3,
     "wang-projections-complete-mixability": 4,
     "wang-zhang-quadratic-period-five": 4,
     "weak-lebesgue-cardinal-threshold": 3,
@@ -3262,7 +3266,8 @@
       "barnard-central-divided-difference-width",
       "ghandehari-martini-confocal-minkowski-reflection",
       "burai-mako-schur-convexity-parameter-monoids",
-      "giuliano-antonini-rosenblatt-weighted-bound"
+      "giuliano-antonini-rosenblatt-weighted-bound",
+      "wang-cheng-l-order-parallel-maxima"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3627,7 +3632,8 @@
       "barvinok-veomett-strict-polynomial-norm-approximation",
       "averkov-soprunov-pure-mixed-area-closedness",
       "ushakov-characteristic-asymmetric-extrema",
-      "cattaneo-countable-integral-criteria"
+      "cattaneo-countable-integral-criteria",
+      "haase-analytic-lower-metric-dimension"
     ],
     "5": [
       "rudin-from-abc",
