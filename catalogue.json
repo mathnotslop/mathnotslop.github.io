@@ -137,6 +137,7 @@
     "barkan-bennett-nayyeri-feige-volume": "2023",
     "barker-larman-even-period": "2001",
     "barmak-h-regular-face-posets": "2011",
+    "barnard-central-divided-difference-width": "1990",
     "barnett-dragomir-cubic-lupas": "2007",
     "barnett-dragomir-weighted-lupas": "2007",
     "baron-jarczyk-daroczy-regular-variation": "2001",
@@ -206,6 +207,7 @@
     "bobkov-madiman-wang-fractional-young-counterexample": "2010",
     "bochi-milet-holder-smooth-footprints": "2014",
     "bogdan-burdzy-chen-stable-exit-depth": "2003",
+    "bojanov-naidenov-chebyshev-local-integral": "2012",
     "bokov-yagzhev-equation": "2009",
     "bonami-furstenberg-exponential-moments": "1975",
     "bondesson-multiplicative-closure": "2013",
@@ -1500,6 +1502,7 @@
     "barkan-bennett-nayyeri-feige-volume": 3,
     "barker-larman-even-period": 2,
     "barmak-h-regular-face-posets": 2,
+    "barnard-central-divided-difference-width": 3,
     "barnett-dragomir-cubic-lupas": 3,
     "barnett-dragomir-weighted-lupas": 2,
     "baron-jarczyk-daroczy-regular-variation": 4,
@@ -1570,6 +1573,7 @@
     "bobkov-madiman-wang-fractional-young-counterexample": 4,
     "bochi-milet-holder-smooth-footprints": 4,
     "bogdan-burdzy-chen-stable-exit-depth": 3,
+    "bojanov-naidenov-chebyshev-local-integral": 4,
     "bokov-yagzhev-equation": 2,
     "bonami-furstenberg-exponential-moments": 4,
     "bondesson-multiplicative-closure": 4,
@@ -3240,7 +3244,8 @@
       "demaine-saw-cuttable-minimum-partition",
       "nandakumar-isoperimetric-rectangle-counts",
       "rivin-hyperbolic-convex-hull-critical-dimension",
-      "maass-levy-moment-bound"
+      "maass-levy-moment-bound",
+      "barnard-central-divided-difference-width"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -3600,7 +3605,8 @@
       "jonasson-equalizing-positivity",
       "schneider-hypermetric-hilbert-near-ball",
       "straus-wilf-associative-triples-clt",
-      "horvath-regular-simplex-maximal-projection-hull"
+      "horvath-regular-simplex-maximal-projection-hull",
+      "bojanov-naidenov-chebyshev-local-integral"
     ],
     "5": [
       "rudin-from-abc",
