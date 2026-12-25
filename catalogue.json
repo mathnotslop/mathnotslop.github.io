@@ -404,6 +404,8 @@
     "dobos-lattice-infinite-metric-products": "1995",
     "dodecahedron-pn-unique": "2019",
     "domokos-langi-average-normals-over-eight": "2014; 2015",
+    "domsta-commuting-szekeresian-group": "2006",
+    "domsta-universal-diffeomorphism-conjugation": "2006",
     "donnart-simon-ar-persistence-moments": "2025",
     "dosly-fisnarova-signed-logarithmic-oscillation": "2003",
     "double-normal-length-packing-dimension": "2018",
@@ -1831,6 +1833,8 @@
     "dobos-lattice-infinite-metric-products": 4,
     "dodecahedron-pn-unique": 3,
     "domokos-langi-average-normals-over-eight": 4,
+    "domsta-commuting-szekeresian-group": 3,
+    "domsta-universal-diffeomorphism-conjugation": 3,
     "donnart-simon-ar-persistence-moments": 3,
     "dosly-fisnarova-signed-logarithmic-oscillation": 4,
     "double-normal-length-packing-dimension": 4,
@@ -3380,7 +3384,9 @@
       "khrennikov-yamada-van-rooij-change-of-variables",
       "iwasaki-two-radii-mean-value",
       "mauldin-monticino-second-log-moment-derivative",
-      "jottrand-vanishing-segment-directions"
+      "jottrand-vanishing-segment-directions",
+      "domsta-universal-diffeomorphism-conjugation",
+      "domsta-commuting-szekeresian-group"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
