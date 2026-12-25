@@ -27,7 +27,7 @@ directories resolve to the repository layout rather than published Pages URLs.
 
 For new and revised original notes, use the [standard LaTeX article layout](https://github.com/alexlegeartis/MathNotSlop/blob/583f41def24ab36366ab909a6b192a55170a6741/results/number-theory/erdos-mahler-effective-s-parts/note.tex). Keep the normal title, with the original problem year where known, and a short abstract. State and prove the main result before extensions. Put **AI Usage** in its own section before the references.
 
-Compile and inspect the PDF before committing it with the matching source. Pages copies the committed PDF as-is; it does not compile LaTeX. After a revision, check that the public link serves the updated file.
+In the source repository, run `python3 tools/build_note.py path/to/note.tex` to compile the PDF with fresh references. Follow the [bibliography capitalization guide](https://github.com/alexlegeartis/MathNotSlop/blob/main/STYLE.md#bibliography-capitalization) and check names in the rendered references before committing the PDF with its source. Pages copies the committed PDF as-is. After a revision, check that the public link serves the updated file.
 
 ## Lean badges
 
