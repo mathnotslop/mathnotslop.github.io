@@ -215,6 +215,7 @@
     "bokov-yagzhev-equation": "2009",
     "bonami-furstenberg-exponential-moments": "1975",
     "bondesson-multiplicative-closure": "2013",
+    "bondesson-steutel-derivative-gnbc-counterexample": "2002",
     "bondy-cycle-cover-rounding-gap": "1990",
     "bondy-small-cycle-double-cover-subquartic": "1990",
     "bongiorno-disjoint-support-integrability": "2006",
@@ -1380,6 +1381,7 @@
     "west-hub-equality": "2007",
     "west-polyunsaturated-maximum-family-width": "1985–1986",
     "whitt-multiserver-delay-order": "1983",
+    "wichiramala-clipped-triangle-convex-worm": "2005",
     "wickstead-higher-resolvent-poles": "2014",
     "wickstead-universal-dedekind-completion": "2014",
     "wickstead-universal-unitization": "2014",
@@ -1611,6 +1613,7 @@
     "bokov-yagzhev-equation": 2,
     "bonami-furstenberg-exponential-moments": 4,
     "bondesson-multiplicative-closure": 4,
+    "bondesson-steutel-derivative-gnbc-counterexample": 4,
     "bondy-cycle-cover-rounding-gap": 2,
     "bondy-small-cycle-double-cover-subquartic": 2,
     "bongiorno-disjoint-support-integrability": 3,
@@ -2780,6 +2783,7 @@
     "west-hub-equality": 3,
     "west-polyunsaturated-maximum-family-width": 4,
     "whitt-multiserver-delay-order": 4,
+    "wichiramala-clipped-triangle-convex-worm": 4,
     "wickstead-higher-resolvent-poles": 3,
     "wickstead-universal-dedekind-completion": 2,
     "wickstead-universal-unitization": 3,
@@ -3696,7 +3700,9 @@
       "thompson-isoperimetrix-noncontractivity-volume-product",
       "porod-rosenthal-unitary-reflection-l2-threshold",
       "ghang-martin-waruhiu-equilateral-pentagon-tiling",
-      "roberts-rosenthal-transdimensional-harris-counterexamples"
+      "roberts-rosenthal-transdimensional-harris-counterexamples",
+      "wichiramala-clipped-triangle-convex-worm",
+      "bondesson-steutel-derivative-gnbc-counterexample"
     ],
     "5": [
       "rudin-from-abc",
