@@ -1165,6 +1165,7 @@
     "santana-descartes-critical": "2013",
     "schaeffer-shallit-context-free-quotient-supremum": "2011",
     "schaffer-central-section-self-perimeter": "2004",
+    "schaffer-symmetric-curve-hexagon-sharpness": "1968",
     "schlemm-poisson-binomial-validity-region": "2014",
     "schmid-boolean-layer-cake-generators": "1999",
     "schneider-difference-body-three-dimensions": "1970",
@@ -1288,6 +1289,7 @@
     "tetrahedral-containment-by-edge-lengths": "1991",
     "thomasse-circular-interval-counterexamples": "2006",
     "thomasse-one-entry-permanent": "2016",
+    "thompson-archimedean-hat-box": "1996",
     "thompson-area-convexity-continuity": "1996",
     "thorisson-exact-coupling-without-stationarity": "2000",
     "thorisson-null-renewal-scaling": "2011",
@@ -2550,6 +2552,7 @@
     "santana-descartes-critical": 3,
     "schaeffer-shallit-context-free-quotient-supremum": 4,
     "schaffer-central-section-self-perimeter": 4,
+    "schaffer-symmetric-curve-hexagon-sharpness": 3,
     "schlemm-poisson-binomial-validity-region": 3,
     "schmid-boolean-layer-cake-generators": 3,
     "schneider-difference-body-three-dimensions": 2,
@@ -2673,6 +2676,7 @@
     "tetrahedral-containment-by-edge-lengths": 3,
     "thomasse-circular-interval-counterexamples": 2,
     "thomasse-one-entry-permanent": 3,
+    "thompson-archimedean-hat-box": 3,
     "thompson-area-convexity-continuity": 4,
     "thorisson-exact-coupling-without-stationarity": 2,
     "thorisson-null-renewal-scaling": 3,
@@ -3281,7 +3285,9 @@
       "giuliano-antonini-rosenblatt-weighted-bound",
       "wang-cheng-l-order-parallel-maxima",
       "sheil-small-hardy-hadamard-space-inclusions",
-      "novak-self-normalized-product-fixed-points"
+      "novak-self-normalized-product-fixed-points",
+      "thompson-archimedean-hat-box",
+      "schaffer-symmetric-curve-hexagon-sharpness"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
