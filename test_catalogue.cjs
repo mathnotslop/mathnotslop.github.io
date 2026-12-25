@@ -4,8 +4,8 @@ const vm=require('node:vm');
 const fs=require('node:fs');
 const bs=[
   {name:'New geometry', area:'convex-geometry', posted:'500', significance:'2', search:'body'},
-  {name:'Erdős–Rényi', area:'number-theory', posted:'400', significance:'3', search:'prime'},
-  {name:'Old geometry', area:'convex-geometry', posted:'300', significance:'3', priority:'1', search:'polytope'},
+  {name:'Erdős–Rényi',numbers:'42', area:'number-theory', posted:'400', significance:'3', search:'prime'},
+  {name:'Old geometry',numbers:'420 777', area:'convex-geometry', posted:'300', significance:'3', priority:'1', search:'polytope'},
   {name:'Newer unrated',area:'number-theory',posted:'600',significance:'0',search:''},
   {name:'Rudin',area:'number-theory',posted:'200',significance:'5',priority:'2',search:'square'},
   {name:'Skolem',area:'number-theory',posted:'190',significance:'5',priority:'1',search:'recurrences'},
@@ -13,6 +13,8 @@ const bs=[
   {name:'Equal chronology',area:'convex-geometry',posted:'300',significance:'3',search:'also polytope'}
 ];
 const cards=bs.map(({name,...dataset})=>({textContent:name,dataset,hidden:false}));
+const family={open:false};
+cards[2].querySelector=selector=>{assert.equal(selector,'[data-child-number="777"]');return {closest:()=>family};};
 let shown=[...cards];let route='https://example.org/?sort=significance&area=number-theory&utm=x';
 function control(extra={}){return {events:{},hidden:true,addEventListener(ev,cb){this.events[ev]=cb;},...extra};}
 const selectors={};
@@ -48,3 +50,19 @@ assert.equal(filters[2].focused,true);
 assert.equal(empty.hidden,true);
 console.log('PASS: order, tie stability, unrated, dates, accent-insensitive search, combined filter, card tags, URL and empty state.');
 
+
+function search(text) {
+  field.value=text;
+  field.events.input();
+  return visible();
+}
+tools.events.click({target:{closest(){return filters[0];}}});
+for (const q of ['42','Note 42','Note~42','#42','№ 042','SLOP 42','[KO26, Note 42, Thm. 1]']) {
+  assert.deepEqual(search(q), ['Erdős–Rényi']);
+}
+assert.deepEqual(search('4'), []);
+assert.deepEqual(search('Note 420'), ['Old geometry']);
+assert.deepEqual(search('Note 777'), ['Old geometry']);
+assert.equal(family.open,true);
+assert.deepEqual(search('Rudin'), ['Rudin']);
+console.log('PASS: exact, nested and pasted note numbers, ordinary text and preprints.');

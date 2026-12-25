@@ -9,6 +9,7 @@ const areaFilters = [...tools.querySelectorAll('[data-filter-area]')];
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) => ({
   node, index, area: node.dataset.area,
+  numbers: (node.dataset.numbers || '').split(' '),
   time: Number(node.dataset.posted), stars: Number(node.dataset.significance), priority: Number(node.dataset.priority || 0),
   search: normalize(node.textContent + ' ' + node.dataset.search)
 }));
@@ -27,10 +28,19 @@ function update(reorder = false) {
       catalogue.append(r.node);
     }
   }
-  const query = normalize(field.value).trim().split(/\s+/).filter(Boolean);
+  const text = normalize(field.value).trim();
+  const locator = text.match(/^(?:(?:slop[ -]*)?|[№#]\s*)0*(\d+)$/)
+    || text.match(/(?:^|[\s\[(,])(?:slop[ -]*)?note[ ~:#№-]*(\d+)\b/);
+  const number = locator && String(Number(locator[1]));
+  const query = text.split(/\s+/).filter(Boolean);
   let visible = 0;
   for (const r of rows) {
-    const match = (!area || area === r.area) && query.every(t => r.search.includes(t));
+    const match = (!area || area === r.area) &&
+      (number ? r.numbers.includes(number) : query.every(t => r.search.includes(t)));
+    if (match && number && r.numbers.indexOf(number) > 0) {
+      const child = r.node.querySelector('[data-child-number="' + number + '"]');
+      child.closest('details').open = true;
+    }
     r.node.hidden = !match;
     if (match) visible++;
   }

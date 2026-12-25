@@ -75,3 +75,30 @@ The [hereditary block comparison](https://mathnotslop.github.io/notes/complete-i
 [Erdős #976](https://mathnotslop.github.io/notes/erdos-976-polynomial-prime-spectrum/#lean-formalization) is verified in Lean for both asymptotics, with single-polynomial Bateman–Horn as an explicit hypothesis and a reproducible Lean source package.
 
 The [Erdős preimage-density note](https://mathnotslop.github.io/notes/erdos-preimage-densities/) now uses the collection's article format, with a self-contained abstract and a precise theorem statement. The proof and Lean result are unchanged.
+
+## SLOP citations
+
+The source repository supplies the collection entry in `CITATIONS.bib` and the
+initial assignments in `note-numbers.json`. Use a full upstream clone. Each
+build replays later listings on main in first-parent order, sorts each batch
+by its original slug, and writes the complete mapping to `/note-numbers.json`.
+Numbers are independent of cards, ratings, sections and dates in the notes.
+Keep the old slug as an alias when renaming a package. Keep a withdrawn
+note's archive page and number. External preprints do not receive a number.
+
+Use `python3 -m unittest test_citations` and `node test_catalogue.cjs`.
+After building locally, `python3 check_citation_pages.py` exercises the
+catalogue and copy buttons in Chromium with Python Playwright installed.
+All pages are served from the local build, including canonical links.
+
+### arXiv editions
+
+Until there is a real arXiv record, leave `overview/arxiv.json` absent.
+To switch editions, update the source collection BibTeX with the verified
+`eprint` and `archivePrefix`, retaining the key. Add `overview/arxiv.json`
+with the unversioned `id` and a `versions` array in arXiv order. For each
+version give the full upstream Git `commit` used to prepare it and an explicit
+`notes` array of included numbers. Verify the list against the submitted text.
+Only listed, unchanged note directories receive the corresponding version link.
+New or revised notes display “Online edition”. The overview's example list is
+independent of the arXiv contents.

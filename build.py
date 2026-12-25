@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build a static scholarly catalogue from a checked-out public upstream repository."""
+from citations import arxiv_edition, latex_citation, note_numbers
 import argparse, hashlib, html, json, os, posixpath, re, shutil, subprocess
 from datetime import date as calendar_date, datetime, timezone
 from html.parser import HTMLParser
@@ -12,7 +13,7 @@ UPSTREAM = 'https://github.com/' + UPSTREAM_REPOSITORY
 LEGACY_UPSTREAM = 'https://github.com/alexlegeartis/OpenSmallProblems'
 UPSTREAM_URLS = (UPSTREAM, LEGACY_UPSTREAM)
 READER = 'markdown-raw_html-raw_tex-raw_attribute+tex_math_single_backslash+gfm_auto_identifiers'
-PKG = re.compile(r'^results/[a-z0-9-]+/[a-z0-9-]+/?$')
+PKG = re.compile(r'^results/[a-z0-9-]+/[A-Za-z0-9-]+/?$')
 LINK = re.compile(r'\[([^\]]+)\]\(([^ )]+)\)')
 YEAR = re.compile(r'\b20\d{2}\b')
 AUTHOR = 'Alexey Kravatskiy'
@@ -256,7 +257,7 @@ def catalogue_aliases(source, entries):
         raise ValueError('Expected a map of old note slugs to catalogue slugs.')
     slugs = {e['path'].split('/')[-1] for e in entries}
     for old, new in aliases.items():
-        if (not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', old) or old in slugs
+        if (not re.fullmatch(r'[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*', old) or old in slugs
                 or not isinstance(new, str) or new not in slugs):
             raise ValueError(f'Invalid note alias: {old}')
     return aliases
@@ -334,6 +335,9 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     entries = read_catalogue((source/'README.md').read_text(encoding='utf-8'))
     aliases = catalogue_aliases(source, entries)
     publications = catalogue_publications(source, sha, entries, aliases)
+    numbers = note_numbers(source, sha, aliases)
+    for entry in entries:
+        entry['number'] = numbers[entry['path'].split('/')[-1]]
     overview_dir = source/'overview'
     overview_meta = overview_dir/'edition.json'
     overview = (json.loads(overview_meta.read_text(encoding='utf-8'))
@@ -344,8 +348,6 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         raise ValueError('The overview must list full author names.')
     display_authors = ' and '.join(authors)
     collection_year = calendar_date.fromisoformat(overview['first_published']).year if overview else 2026
-    surname_citation = ' and '.join(name.rsplit(None, 1)[1] for name in authors)
-    bibtex_authors = ' and '.join(f'{name.rsplit(None, 1)[1]}, {name.rsplit(None, 1)[0]}' for name in authors)
     citation_key = overview.get('citation_key', 'kravatskiy2026slop') if overview else 'kravatskiy2026slop'
     if not re.fullmatch(r'[A-Za-z0-9:-]+', citation_key):
         raise ValueError('Invalid collection citation key.')
@@ -501,6 +503,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         v={'pandoc-api-version':e['pkg']['pandoc-api-version'],'meta':{},
            'blocks':[{'t':'Plain','c':e['raw_title']}]}
         return rendered(v,e['path']+'/README.md').strip()
+    citation_version = hashlib.sha256(Path(__file__).with_name('citation.js').read_bytes()).hexdigest()[:12]
     style_bytes = Path(__file__).with_name('style.css').read_bytes()
     style_version = hashlib.sha256(style_bytes).hexdigest()[:12]
 
@@ -514,53 +517,49 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
           '</div></header><main id="content" class="wrap">'+body+'</main>'
           f'<footer class="wrap">{ESC(brand)} · '
           f'<a href="{UPSTREAM}/commit/{sha}">Source snapshot</a></footer>'
-          f'<script defer src="{ESC(base)}citation.js"></script></body></html>\n')
+          f'<script defer src="{ESC(base)}citation.js?v={citation_version}"></script></body></html>\n')
     def save(p, data):
         f=output/p
         f.parent.mkdir(parents=True,exist_ok=True)
         if isinstance(data,bytes): f.write_bytes(data)
         else: f.write_text(data,encoding='utf-8')
+    arxiv_id, included = arxiv_edition(source, sha, entries, numbers)
+    citation_url = f'https://arxiv.org/abs/{arxiv_id}' if arxiv_id else collection_url
+    bibtex = (source / 'CITATIONS.bib').read_text(encoding='utf-8').strip()
+    if not (bibtex.startswith('@misc{' + citation_key + ',')
+            and not re.search(r'(?im)^\s*note\s*=', bibtex)
+            and (('eprint' in bibtex and '{' + arxiv_id + '}' in bibtex) if arxiv_id
+                 else r'\url{' + collection_url + '}' in bibtex)):
+        raise ValueError('CITATIONS.bib must match the collection edition')
+
     def citation_section(note=None):
-        bibtex = (
-            f'@misc{{{citation_key},\n'
-            f'  author = {{{bibtex_authors}}},\n'
-            '  title  = {' + collection_title.replace('SLOP:', '{SLOP}:', 1) + '},\n'
-            f'  year   = {{{collection_year}}},\n'
-            f'  url    = {{{collection_url}}}'
-        )
+        latex = rf'\cite{{{citation_key}}}'
         section = ''
+        guidance = 'Use one bibliography entry for SLOP. Identify each note by author, linked title and number.'
         if note:
             title_ast = {'pandoc-api-version': note['pkg']['pandoc-api-version'], 'meta': {},
                          'blocks': [{'t': 'Plain', 'c': note['raw_title']}]}
-            latex_title = pandoc('-f', 'json', '-t', 'latex', '--wrap=none',
-                                 data=json.dumps(title_ast, ensure_ascii=False))
-            latex_title = ' '.join(latex_title.split()).replace('ő', r'{\H{o}}')
-            escaped_author = re.sub(r'([&%$#_])', r'\\\1', note['note_author'])
-            bibtex += ',\n' + f"  note   = {{``{latex_title}'' by {escaped_author}}}"
-            section = (f' “<a href="{ESC(CANONICAL_BASE+note["href"])}">{note["tt"]}</a>,” '
-                       f'by {ESC(note["note_author"])}.')
-            if note.get('posted_by'):
-                section += f' Posted by {ESC(note["posted_by"])}.'
-            guidance = ('Cite SLOP as the collection. Give the note title and, when relevant, '
-                        'the theorem number in the text. If citing several notes, use one bibliography entry.')
-        else:
-            example = next((e for e in entries if e['name'] == 'noninduced-oriented-erdos-hajnal'), None)
-            guidance = ('Use this entry for the collection. When citing a particular result, '
-                        'give the full note title and, where useful, the theorem number in the text.')
-            if example:
-                guidance += (f' For example: {ESC(surname_citation)} ({collection_year}), “<a href="{ESC(CANONICAL_BASE+example["href"])}">'
-                             f'{ESC(example["title"])}</a>,” by {ESC(example.get("note_author", AUTHOR))}.')
-        bibtex += '\n}'
+            title = pandoc('-f', 'json', '-t', 'latex', '--wrap=none',
+                           data=json.dumps(title_ast, ensure_ascii=False)).strip()
+            number = note['number']
+            url = CANONICAL_BASE + note['href']
+            latex = latex_citation(note['note_author'], title, url, number, citation_key)
+            section = (f'<p><strong>Note {number}</strong> · {ESC(note["note_author"])}, '
+                       f'“<a href="{ESC(url)}">{note["tt"]}</a>”.</p>')
+            guidance = 'Use the same BibTeX entry for all notes. Add a theorem number to the citation when relevant.'
         return (
             '<section class="area prose" id="citation" aria-labelledby="citation-title">'
             '<h2 id="citation-title">Citation</h2>'
-            f'<p>{ESC(display_authors)}. <cite>{ESC(collection_title)}</cite>. {collection_year}. '
-            f'<a href="{ESC(collection_url)}">{ESC(collection_url)}</a>{section}</p>'
-            f'<p>{guidance}</p>'
-            '<details><summary>BibTeX</summary>'
-            '<div class="citation-tools"><button type="button" data-copy-bibtex hidden>Copy BibTeX</button>'
+            f'{section}<p>{ESC(display_authors)}. <cite><a href="{ESC(citation_url)}">{ESC(collection_title)}</a></cite>. {collection_year}.</p>'
+            f'<p>{guidance} The LaTeX snippet uses <code>hyperref</code>.</p>'
+            '<div class="citation-tools">'
+            '<button type="button" data-copy="citation-bibtex" hidden>Copy BibTeX</button>'
+            '<button type="button" data-copy="citation-latex" hidden>Copy LaTeX citation</button>'
             '<span role="status" data-copy-status></span></div>'
+            '<details><summary>BibTeX</summary>'
             f'<pre><code id="citation-bibtex">{ESC(bibtex)}</code></pre></details>'
+            '<details><summary>LaTeX citation</summary>'
+            f'<pre><code id="citation-latex">{ESC(latex)}</code></pre></details>'
             '</section>'
         )
     config = json.loads(Path(__file__).with_name('catalogue.json').read_text(encoding='utf-8'))
@@ -621,7 +620,10 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         note_author = re.search(r'^Written by ([^\r\n]+)\.[ \t]*$', readme_text, re.M)
         e['posted_by'] = posted_by.group(1).strip() if posted_by else ''
         e['note_author'] = note_author.group(1).strip() if note_author else AUTHOR
-        series_credit = f'<p class="byline series-imprint">Part of <a href="{ESC(CANONICAL_BASE)}">{ESC(SERIES_NAME)}</a></p>'
+        version = included.get(e['number'])
+        edition = (f' · <a href="{citation_url}v{version}">Included in arXiv v{version}</a>'
+                   if version else ' · Online edition' if arxiv_id else '')
+        series_credit = f'<p class="byline series-imprint">Part of <a href="{ESC(CANONICAL_BASE)}">{ESC(SERIES_NAME)}</a> · <strong>Note {e["number"]}</strong>{edition}</p>'
         assistance = re.search(r'^((?:Assisted by|Research led by) [^\r\n]{1,160})\.[ \t]*$', readme_text, re.M)
         dot_credit = (f'<p class="byline">{ESC(assistance.group(1).strip())}</p>'
                       if assistance else '')
@@ -731,10 +733,13 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                  if rating else '<span class="catalogue-unrated">Not rated</span>')
         rank = priority.get(slug, 0)
         distinction = '<span class="catalogue-distinction">Most significant</span>' if slug in most_significant else ''
+        number = numbers.get(slug)
+        locator = f'<span class="note-number">Note {number}</span>' if number else ''
+        ids = ' '.join(str(numbers[k]) for k in [slug, *families.get(slug, [])] if k in numbers)
         stamp = int(moment.timestamp()) if moment else 0
-        records.append((stamp, f'<article id="{ESC(slug)}" class="entry" data-note data-area="{ESC(key)}" '
+        records.append((stamp, f'<article id="{ESC(slug)}" class="entry" data-note data-numbers="{ids}" data-area="{ESC(key)}" '
                         f'data-posted="{stamp}" data-significance="{rating}" data-priority="{rank}" data-search="{ESC(search)}">'
-                        f'<div class="entry-content"><h3>{title}</h3><div class="catalogue-meta">{result_badge(kind)}{date}'
+                        f'<div class="entry-content"><h3>{title}</h3><div class="catalogue-meta">{locator}{result_badge(kind)}{date}'
                         f'<button class="catalogue-topic" type="button" data-card-area="{ESC(key)}" '
                         f'aria-label="Filter by {ESC(area)}">{ESC(area)}</button>{stars}{distinction}</div>'
                         f'<div class="entry-text">{labelled_card_text(question, "Question")}{labelled_card_text(answer, "Answer")}'
@@ -761,7 +766,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         items = []
         for child in children:
             e = all_entries[child]
-            items.append(f'<li id="{ESC(child)}"><a href="{ESC(base+e["href"])}">{e["tt"]}</a> '
+            items.append(f'<li id="{ESC(child)}" data-child-number="{e["number"]}"><a href="{ESC(base+e["href"])}">Note {e["number"]} · {e["tt"]}</a> '
                          f'{result_badge(result_types.get(child))}{e["summary_html"]}</li>')
         label = ('Supporting notes by number of sides' if slug == 'akiyama-nakamura-volume-conjecture' else 'Companion notes')
         return (f'<details class="significance-key result-family"><summary>{label} '
@@ -899,7 +904,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     controls = (
         '<div id="catalogue-controls" class="catalogue-controls" hidden>'
         '<div class="catalogue-form"><label for="filter">Search the catalogue'
-        '<input id="filter" type="search" placeholder="Search title, result or scope…" autocomplete="off"></label>'
+        '<input id="filter" type="search" placeholder="Search by note number, title or result…" autocomplete="off"></label>'
         '<label for="catalogue-order">Sort by<select id="catalogue-order">'
         '<option value="newest">Newest first</option><option value="significance">Significance</option>'
         '</select></label></div>'
@@ -934,7 +939,8 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                            +f'<script defer src="{ESC(base)}catalogue.js?v={catalogue_version}"></script>',
                            brand=home_brand))
     save('catalogue.js',catalogue_script)
-    save('citation.js',"const copyBibtex=document.querySelector('[data-copy-bibtex]');\nif(copyBibtex && navigator.clipboard?.writeText){\n  copyBibtex.hidden=false;\n  copyBibtex.addEventListener('click',async()=>{\n    const status=document.querySelector('[data-copy-status]');\n    try {\n      await navigator.clipboard.writeText(document.querySelector('#citation-bibtex').textContent);\n      status.textContent='Copied.';\n    } catch {\n      status.textContent='Copy was blocked. Select and copy the BibTeX below.';\n    }\n  });\n}\n")
+    save('citation.js', Path(__file__).with_name('citation.js').read_bytes())
+    save('note-numbers.json', json.dumps(numbers, indent=2) + '\n')
     save('style.css',style_bytes)
     save('.nojekyll','')
     save('robots.txt',f'User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n')

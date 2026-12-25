@@ -134,3 +134,8 @@
 @media (max-width: 640px) {
   .research-note > :is(.prose, .scope) { font-size: 1.125rem; }
 }
+
+.note-number { font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+#citation details { margin-top: .75rem; }
+#citation pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.citation-tools button:hover { background: #edf3f8; }
