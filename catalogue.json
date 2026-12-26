@@ -205,6 +205,7 @@
     "berarducci-dikranjan-uniformly-approachable-real-subsets": "1993",
     "berckmoes-lowen-probability-gauge-coupling-limit": "2015",
     "berg-duran-hankel-determinacy-index": "2005; 2006",
+    "berger-rosenthal-diagonal-renewal-point-walks": "2010",
     "bergman-metrized-lattice-domain-completeness": "2018",
     "bernard-muller-oesting-spherical-copula-energy": "2022",
     "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006",
@@ -684,6 +685,7 @@
     "ghandehari-martini-confocal-minkowski-reflection": "2020",
     "ghang-martin-waruhiu-equilateral-pentagon-tiling": "2013",
     "ghosh-henderson-patchwork-copula-obstruction": "2009",
+    "giang-moricz-dirichlet-endpoints": "1994",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
     "giuliano-antonini-rosenblatt-weighted-bound": "2000",
@@ -760,6 +762,7 @@
     "hazy-mako-hadamard-counterexamples": "2023",
     "hazy-mako-multiplicative-hermite-hadamard": "2023",
     "heiming-carleson-absolute-continuity-packing": "1996",
+    "heinrich-chord-power-mean-breadth-counterexample": "2014",
     "hempel-greedy-curve-complex-counterexample": "2008",
     "henk-hernandez-cifre-intrinsic-inner-radii-asymptotics": "2008",
     "henk-hernandez-cifre-steiner-double-root": "2011",
@@ -1833,6 +1836,7 @@
     "berarducci-dikranjan-uniformly-approachable-real-subsets": 3,
     "berckmoes-lowen-probability-gauge-coupling-limit": 4,
     "berg-duran-hankel-determinacy-index": 4,
+    "berger-rosenthal-diagonal-renewal-point-walks": 4,
     "bergman-metrized-lattice-domain-completeness": 4,
     "bernard-muller-oesting-spherical-copula-energy": 4,
     "bernini-ferrari-induced-bruhat-pattern-avoidance": 4,
@@ -2314,6 +2318,7 @@
     "ghandehari-martini-confocal-minkowski-reflection": 3,
     "ghang-martin-waruhiu-equilateral-pentagon-tiling": 4,
     "ghosh-henderson-patchwork-copula-obstruction": 4,
+    "giang-moricz-dirichlet-endpoints": 3,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
     "giuliano-antonini-rosenblatt-weighted-bound": 3,
@@ -2390,6 +2395,7 @@
     "hazy-mako-hadamard-counterexamples": 3,
     "hazy-mako-multiplicative-hermite-hadamard": 3,
     "heiming-carleson-absolute-continuity-packing": 4,
+    "heinrich-chord-power-mean-breadth-counterexample": 3,
     "hempel-greedy-curve-complex-counterexample": 3,
     "henk-hernandez-cifre-intrinsic-inner-radii-asymptotics": 4,
     "henk-hernandez-cifre-steiner-double-root": 4,
@@ -3814,7 +3820,9 @@
       "hershkowitz-schneider-power-index-sufficiency",
       "spodarev-codimension-two-flat-intersection-density",
       "hershkowitz-mehrmann-schneider-glp-interlacing",
-      "bresar-molnar-semrl-hinfty-elementary-operators"
+      "bresar-molnar-semrl-hinfty-elementary-operators",
+      "giang-moricz-dirichlet-endpoints",
+      "heinrich-chord-power-mean-breadth-counterexample"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -4316,7 +4324,8 @@
       "kiderlen-sharp-tomographic-stability",
       "dembo-peres-zeitouni-atomless-slowdown",
       "leindler-negative-cesaro-endpoint",
-      "dorrek-schuster-complex-projection-converse"
+      "dorrek-schuster-complex-projection-converse",
+      "berger-rosenthal-diagonal-renewal-point-walks"
     ],
     "5": [
       "rudin-from-abc",
