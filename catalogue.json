@@ -3424,9 +3424,6 @@
     "zaks-finite-rational-beckman-quarles": "https://de.wikipedia.org/wiki/Satz_von_Beckman_und_Quarles#Verallgemeinerungen_und_weitere_Ergebnisse"
   },
   "within_tier_order": {
-    "1": [
-      "rodriguez-hilbert-generated-lp"
-    ],
     "3": [
       "koldobsky-discrete-slicing-linear",
       "borg-cross-intersecting-hereditary",
