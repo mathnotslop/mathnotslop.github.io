@@ -109,6 +109,7 @@
     "armstrong-fuss-narayana-modes": "2006",
     "arocha-bracho-montejano-complex-line-disks": "2021; 2023",
     "aron-holomorphic-factorization-components": "2010",
+    "arratia-barbour-tavare-gem-coupling-prize": "2006",
     "arslan-ahsanullah-record-range-uniform": "2005",
     "arya-mount-narayan-monotonicity": "1996",
     "ash-ganzburg-arc-coefficient-asymptotics": "1999",
@@ -763,6 +764,8 @@
     "hermon-peres-additive-entropy-mixing": "2016",
     "hermon-peres-stationary-exit-hypercontractivity": "2016",
     "hersh-eulerian-regular-cw": "2007",
+    "hershkowitz-schneider-cd-minimal-supports": "1988",
+    "hershkowitz-schneider-power-index-sufficiency": "1986",
     "heubach-mansour-munagi-13-2-composition-gf": "2009",
     "hi-no-almost-transitive-renorming": "2020",
     "higher-index-reflexive-counterexamples": "2011",
@@ -1436,6 +1439,7 @@
     "spitzer-renewal-uniformly-summable-tails": "1967",
     "split-order-arithmetic-chaos": "2008",
     "split-periodic-subvarieties": "2017",
+    "spodarev-codimension-two-flat-intersection-density": "2001",
     "square-grid-dense-forests": "2023",
     "square-pyramid-amalgamation": "2016",
     "squarefree-dynamical-portraits": "2017",
@@ -1726,6 +1730,7 @@
     "armstrong-fuss-narayana-modes": 4,
     "arocha-bracho-montejano-complex-line-disks": 3,
     "aron-holomorphic-factorization-components": 4,
+    "arratia-barbour-tavare-gem-coupling-prize": 4,
     "arslan-ahsanullah-record-range-uniform": 3,
     "arya-mount-narayan-monotonicity": 3,
     "ash-ganzburg-arc-coefficient-asymptotics": 4,
@@ -2382,6 +2387,8 @@
     "hermon-peres-additive-entropy-mixing": 4,
     "hermon-peres-stationary-exit-hypercontractivity": 4,
     "hersh-eulerian-regular-cw": 4,
+    "hershkowitz-schneider-cd-minimal-supports": 3,
+    "hershkowitz-schneider-power-index-sufficiency": 3,
     "heubach-mansour-munagi-13-2-composition-gf": 3,
     "hi-no-almost-transitive-renorming": 2,
     "higher-index-reflexive-counterexamples": 3,
@@ -3058,6 +3065,7 @@
     "spitzer-renewal-uniformly-summable-tails": 4,
     "split-order-arithmetic-chaos": 2,
     "split-periodic-subvarieties": 2,
+    "spodarev-codimension-two-flat-intersection-density": 3,
     "square-grid-dense-forests": 2,
     "square-pyramid-amalgamation": 3,
     "squarefree-dynamical-portraits": 2,
@@ -3787,7 +3795,10 @@
       "yanagi-ma1-feedback-mixing",
       "grassmannian-zonoid-alexandrov-fenchel",
       "konno-namiki-soshi-hadamard-mean-recurrence",
-      "haddad-affine-sobolev-gradient-determinant"
+      "haddad-affine-sobolev-gradient-determinant",
+      "hershkowitz-schneider-cd-minimal-supports",
+      "hershkowitz-schneider-power-index-sufficiency",
+      "spodarev-codimension-two-flat-intersection-density"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -4283,7 +4294,8 @@
       "manjegani-block-minimum-modulus-universality",
       "flajolet-szpankowski-maximal-renewal-second-order",
       "glynn-whitt-ordinary-clt-little-law-stationarity",
-      "altenberg-cohen-levinger-concavity-width"
+      "altenberg-cohen-levinger-concavity-width",
+      "arratia-barbour-tavare-gem-coupling-prize"
     ],
     "5": [
       "rudin-from-abc",
