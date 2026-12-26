@@ -247,6 +247,7 @@
     "blaszczyszyn-yogeshwaran-functional-dcx-order": "2008",
     "block-behrend-endpoint": "1996",
     "bobkov-madiman-wang-fractional-young-counterexample": "2010",
+    "bobkov-rotem-isotropic-minkowski-sums": "2014",
     "bochi-generic-shadows-banach-boundary-fibers": "2019",
     "bochi-milet-holder-smooth-footprints": "2014",
     "bogdan-burdzy-chen-stable-exit-depth": "2003",
@@ -526,6 +527,7 @@
     "elliott-least-prime-power-residue": "1968",
     "elliptic-simultaneous-powers": "2026",
     "elliptic-valuation-lattices": "2025",
+    "ellmeyer-hofstaetter-complex-lp-intersection-convexity": "2023",
     "embedded-hexagonal-tori": "2009",
     "englander-sieben-cookie-branching": "2010",
     "enns-ehlers-secant-variance": "1978",
@@ -1506,6 +1508,7 @@
     "szymanski-antipodal-routing": "1989",
     "tabachnikov-mobius-conjugacy-one-secant": "2021",
     "tabachnikov-null-geodesic-cayley": "2012",
+    "tabor-fischer-muszely-semigroup": "2003",
     "tannock-albert-minimal-prolific-counts": "2019",
     "tatsuoka-tyler-s-cm-nonuniqueness": "2000",
     "tempesta-lesche-stability-z-entropies": "2016",
@@ -1879,6 +1882,7 @@
     "blaszczyszyn-yogeshwaran-functional-dcx-order": 3,
     "block-behrend-endpoint": 3,
     "bobkov-madiman-wang-fractional-young-counterexample": 4,
+    "bobkov-rotem-isotropic-minkowski-sums": 4,
     "bochi-generic-shadows-banach-boundary-fibers": 3,
     "bochi-milet-holder-smooth-footprints": 4,
     "bogdan-burdzy-chen-stable-exit-depth": 3,
@@ -2158,6 +2162,7 @@
     "elliott-least-prime-power-residue": 3,
     "elliptic-simultaneous-powers": 2,
     "elliptic-valuation-lattices": 2,
+    "ellmeyer-hofstaetter-complex-lp-intersection-convexity": 4,
     "embedded-hexagonal-tori": 2,
     "englander-sieben-cookie-branching": 4,
     "enns-ehlers-secant-variance": 3,
@@ -3142,6 +3147,7 @@
     "szymanski-antipodal-routing": 2,
     "tabachnikov-mobius-conjugacy-one-secant": 4,
     "tabachnikov-null-geodesic-cayley": 3,
+    "tabor-fischer-muszely-semigroup": 3,
     "tannock-albert-minimal-prolific-counts": 3,
     "tatsuoka-tyler-s-cm-nonuniqueness": 4,
     "tempesta-lesche-stability-z-entropies": 4,
@@ -3822,7 +3828,8 @@
       "hershkowitz-mehrmann-schneider-glp-interlacing",
       "bresar-molnar-semrl-hinfty-elementary-operators",
       "giang-moricz-dirichlet-endpoints",
-      "heinrich-chord-power-mean-breadth-counterexample"
+      "heinrich-chord-power-mean-breadth-counterexample",
+      "tabor-fischer-muszely-semigroup"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -4325,7 +4332,9 @@
       "dembo-peres-zeitouni-atomless-slowdown",
       "leindler-negative-cesaro-endpoint",
       "dorrek-schuster-complex-projection-converse",
-      "berger-rosenthal-diagonal-renewal-point-walks"
+      "berger-rosenthal-diagonal-renewal-point-walks",
+      "ellmeyer-hofstaetter-complex-lp-intersection-convexity",
+      "bobkov-rotem-isotropic-minkowski-sums"
     ],
     "5": [
       "rudin-from-abc",
