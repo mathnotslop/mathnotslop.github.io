@@ -111,6 +111,7 @@
     "armstrong-fuss-narayana-modes": "2006",
     "arocha-bracho-montejano-complex-line-disks": "2021; 2023",
     "aron-holomorphic-factorization-components": "2010",
+    "aronov-smorodinsky-k-buddies": "2005",
     "arratia-barbour-tavare-gem-coupling-prize": "2006",
     "arslan-ahsanullah-record-range-uniform": "2005",
     "arya-mount-narayan-monotonicity": "1996",
@@ -143,6 +144,7 @@
     "balabdaoui-wellner-boundary-estimation": "2005",
     "balakrishnan-selvitella-order-symmetry-stability": "2017",
     "balan-stoica-weighted-weak-laws": "2004",
+    "balcerzak-strobin-wachowicz-bilinear-porosity": "2013",
     "balestro-martini-rosenthal-szasz": "2018",
     "balogh-et-al-random-interval-heap-width": "2017",
     "banakh-cauty-zarichnyi-almost-convex-metrics": "2007",
@@ -328,6 +330,7 @@
     "busemann-petty-section-volume-estimate": "1956",
     "busemann-self-area-counterexample": "2012",
     "busemann-shephard-mixed-projection-local-convexity": "1965",
+    "butler-chung-cummings-graham-edge-flipping-combinatorial-count": "2015",
     "butler-rosenblatt-universal-maximal-growth": "2012",
     "c0-asymptotically-nonexpansive": "2003",
     "cabello-finite-rank-isometry": "1997",
@@ -1671,6 +1674,7 @@
     "wimberley-q-harer-zagier-rook-refinement": "2014",
     "winter-affine-projective-self-polar": "2019",
     "wolfgang-tree-convex-hull-volume-minimum": "2015",
+    "wolfskill-uniform-cyclotomic-elimination-index-divisors": "1997",
     "wong-pointed-absolute-retract": "1977",
     "wood-divisible-points-simplex-sections-hilbert-cube": "1986",
     "word-representable-obstructions": "2017",
@@ -1799,6 +1803,7 @@
     "armstrong-fuss-narayana-modes": 4,
     "arocha-bracho-montejano-complex-line-disks": 3,
     "aron-holomorphic-factorization-components": 4,
+    "aronov-smorodinsky-k-buddies": 4,
     "arratia-barbour-tavare-gem-coupling-prize": 4,
     "arslan-ahsanullah-record-range-uniform": 3,
     "arya-mount-narayan-monotonicity": 3,
@@ -1831,6 +1836,7 @@
     "balabdaoui-wellner-boundary-estimation": 4,
     "balakrishnan-selvitella-order-symmetry-stability": 3,
     "balan-stoica-weighted-weak-laws": 4,
+    "balcerzak-strobin-wachowicz-bilinear-porosity": 3,
     "balestro-martini-rosenthal-szasz": 3,
     "balogh-et-al-random-interval-heap-width": 4,
     "banakh-cauty-zarichnyi-almost-convex-metrics": 3,
@@ -2017,6 +2023,7 @@
     "busemann-petty-section-volume-estimate": 3,
     "busemann-self-area-counterexample": 3,
     "busemann-shephard-mixed-projection-local-convexity": 4,
+    "butler-chung-cummings-graham-edge-flipping-combinatorial-count": 3,
     "butler-rosenblatt-universal-maximal-growth": 4,
     "c0-asymptotically-nonexpansive": 3,
     "cabello-finite-rank-isometry": 3,
@@ -3091,7 +3098,7 @@
     "roberts-su2-fourth-norm-ratio": 4,
     "robins-sparse-lattice-fourier-zeros-polytope": 4,
     "rochberg-disk-algebra-local-multiplicativity": 3,
-    "rodriguez-hilbert-generated-lp": 3,
+    "rodriguez-hilbert-generated-lp": 1,
     "rodriguez-shining-boundary": 3,
     "rogalski-saint-raymond-symmetric-perimeter-ratio": 3,
     "rotational-crofton-measurement-uniqueness": 4,
@@ -3365,6 +3372,7 @@
     "wimberley-q-harer-zagier-rook-refinement": 3,
     "winter-affine-projective-self-polar": 4,
     "wolfgang-tree-convex-hull-volume-minimum": 3,
+    "wolfskill-uniform-cyclotomic-elimination-index-divisors": 3,
     "wong-pointed-absolute-retract": 3,
     "wood-divisible-points-simplex-sections-hilbert-cube": 4,
     "word-representable-obstructions": 4,
@@ -3416,6 +3424,9 @@
     "zaks-finite-rational-beckman-quarles": "https://de.wikipedia.org/wiki/Satz_von_Beckman_und_Quarles#Verallgemeinerungen_und_weitere_Ergebnisse"
   },
   "within_tier_order": {
+    "1": [
+      "rodriguez-hilbert-generated-lp"
+    ],
     "3": [
       "koldobsky-discrete-slicing-linear",
       "borg-cross-intersecting-hereditary",
@@ -3459,7 +3470,6 @@
       "pitul-rational-bernstein-monotonicity",
       "gselmann-measurable-derivations-independence",
       "mohar-unique-embedding-no-lew",
-      "rodriguez-hilbert-generated-lp",
       "berzunza-janson-finite-variance-distance-profile",
       "freed-shepp-poisson-odds",
       "el-sayed-fraczek-noncompact-convexity",
@@ -3961,7 +3971,10 @@
       "barker-tam-intersection-projectionally-exposed-faces",
       "cameron-killpatrick-signed-major-index-extrema",
       "cameron-levelled-rooted-tree-ratio",
-      "lower-degree-algebraic-sum"
+      "lower-degree-algebraic-sum",
+      "balcerzak-strobin-wachowicz-bilinear-porosity",
+      "butler-chung-cummings-graham-edge-flipping-combinatorial-count",
+      "wolfskill-uniform-cyclotomic-elimination-index-divisors"
     ],
     "4": [
       "smith-trotter-fractional-local-dimension",
@@ -4494,7 +4507,8 @@
       "bhatnagar-greenberg-randall-four-range-slow-mixing",
       "erdos-ordman-zalcstein-unbounded-threshold-partition-ratio",
       "kostyrko-zahorski-generic-nonquasicontinuity",
-      "pemantle-rosenthal-one-sided-increment-moments"
+      "pemantle-rosenthal-one-sided-increment-moments",
+      "aronov-smorodinsky-k-buddies"
     ],
     "5": [
       "rudin-from-abc",
