@@ -839,6 +839,7 @@
     "gartside-pitz-suabedissen-locally-finite-point-decks": "2015",
     "gasull-gaussian-hurwitz-stability-asymptotic": "2020",
     "gau-wong-strong-separation-sigma-product": "1996",
+    "gaur-mursaleen-regular-algebra-zero-positive-cone": "1997",
     "gaussian-simplex-negative": "2012",
     "gaussian-svm-inverse-wishart-sign-laws": "2000",
     "gautschi-leopardi-largest-jacobi-zero": "2007",
@@ -1444,6 +1445,7 @@
     "murphy-exact-coupling-sets-dimension": "2017",
     "murphy-west-hilbert-shift-permanent-spectrum": "1978",
     "murugan-saloff-coste-jump-threshold": "2014",
+    "musina-nazarov-weighted-harmonic-contractivity": "2019",
     "mutafchiev-largest-part-area-rank": "2017",
     "myerson-squarefree-normal-coset-partitions": "2010",
     "nacu-pitman-markov-block-count-partitions": "2003; 2006",
@@ -2864,6 +2866,7 @@
     "gartside-pitz-suabedissen-locally-finite-point-decks": 3,
     "gasull-gaussian-hurwitz-stability-asymptotic": 4,
     "gau-wong-strong-separation-sigma-product": 3,
+    "gaur-mursaleen-regular-algebra-zero-positive-cone": 4,
     "gaussian-simplex-negative": 2,
     "gaussian-svm-inverse-wishart-sign-laws": 4,
     "gautschi-leopardi-largest-jacobi-zero": 3,
@@ -3471,6 +3474,7 @@
     "murphy-exact-coupling-sets-dimension": 3,
     "murphy-west-hilbert-shift-permanent-spectrum": 4,
     "murugan-saloff-coste-jump-threshold": 4,
+    "musina-nazarov-weighted-harmonic-contractivity": 4,
     "mutafchiev-largest-part-area-rank": 4,
     "myerson-squarefree-normal-coset-partitions": 4,
     "nacu-pitman-markov-block-count-partitions": 4,
@@ -5489,7 +5493,9 @@
       "bazylevych-dense-nonopenness-constant-width-projection",
       "moreno-rivera-k-commuting-cut-inventory",
       "swanepoel-infinite-smooth-strictly-convex-m-set",
-      "araujo-cameron-steinberg-pair-word-quadratic"
+      "araujo-cameron-steinberg-pair-word-quadratic",
+      "gaur-mursaleen-regular-algebra-zero-positive-cone",
+      "musina-nazarov-weighted-harmonic-contractivity"
     ],
     "5": [
       "rudin-from-abc",
