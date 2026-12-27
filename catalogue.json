@@ -264,6 +264,7 @@
     "berckmoes-lowen-probability-gauge-coupling-limit": "2015",
     "berezansky-braverman-neutral-delay-three-questions": "2019",
     "berg-duran-hankel-determinacy-index": "2005; 2006",
+    "berg-indeterminate-moment-n-extremal-counterexample": "2025",
     "berger-rosenthal-diagonal-renewal-point-walks": "2010",
     "bergman-metrized-lattice-domain-completeness": "2018",
     "berkolaiko-rodkina-summability-tilted-logmoment": "2005",
@@ -994,6 +995,7 @@
     "henk-hernandez-cifre-intrinsic-inner-radii-asymptotics": "2008",
     "henk-hernandez-cifre-steiner-double-root": "2011",
     "henk-steiner-root-cone-truncated-binomial": "2011",
+    "henle-henle-greedy-square-colors": "2015",
     "herburt-dual-volumes-affine-sections": "2009",
     "hermon-peres-additive-entropy-mixing": "2016",
     "hermon-peres-stationary-exit-hypercontractivity": "2016",
@@ -2330,6 +2332,7 @@
     "berckmoes-lowen-probability-gauge-coupling-limit": 4,
     "berezansky-braverman-neutral-delay-three-questions": 4,
     "berg-duran-hankel-determinacy-index": 4,
+    "berg-indeterminate-moment-n-extremal-counterexample": 3,
     "berger-rosenthal-diagonal-renewal-point-walks": 4,
     "bergman-metrized-lattice-domain-completeness": 4,
     "berkolaiko-rodkina-summability-tilted-logmoment": 4,
@@ -3063,6 +3066,7 @@
     "henk-hernandez-cifre-intrinsic-inner-radii-asymptotics": 4,
     "henk-hernandez-cifre-steiner-double-root": 4,
     "henk-steiner-root-cone-truncated-binomial": 4,
+    "henle-henle-greedy-square-colors": 3,
     "herburt-dual-volumes-affine-sections": 3,
     "hermon-peres-additive-entropy-mixing": 4,
     "hermon-peres-stationary-exit-hypercontractivity": 4,
@@ -4842,7 +4846,9 @@
       "elder-harris-markman-tahir-verga-flattened-parking-runs",
       "litsyn-shevelev-generalized-divisor-mean",
       "zeilberger-wythoff-grundy-one-fibonacci-automatic",
-      "zacik-misik-box-dimension-converse"
+      "zacik-misik-box-dimension-converse",
+      "henle-henle-greedy-square-colors",
+      "berg-indeterminate-moment-n-extremal-counterexample"
     ],
     "4": [
       "inverse-domination-conjecture",
