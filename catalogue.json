@@ -4072,7 +4072,7 @@
     "zeilberger-random-mst-conditional-exact-law": 3,
     "zeilberger-wythoff-arbitrary-grundy-log-squared": 4,
     "zeilberger-wythoff-fixed-grundy-sublinear-factor-dictionary": 4,
-    "zeilberger-wythoff-grundy-one-fibonacci-automatic": 4,
+    "zeilberger-wythoff-grundy-one-fibonacci-automatic": 3,
     "zelinsky-real-two-convex-sphere": 4,
     "zerner-stationary-poisson-interpolation": 4,
     "zero-radius-forest-singletons": 3,
@@ -4764,7 +4764,8 @@
       "cameron-short-orbital-digraph",
       "devos-monosource-rainbow-cycle",
       "elder-harris-markman-tahir-verga-flattened-parking-runs",
-      "litsyn-shevelev-generalized-divisor-mean"
+      "litsyn-shevelev-generalized-divisor-mean",
+      "zeilberger-wythoff-grundy-one-fibonacci-automatic"
     ],
     "4": [
       "inverse-domination-conjecture",
@@ -5382,7 +5383,6 @@
       "memarian-three-spherical-correlation-obstructions",
       "merino-micka-mutze-middle-levels-compact-gray-code",
       "patakova-tancer-wagner-simplex-prism-bipyramid-depth",
-      "zeilberger-wythoff-grundy-one-fibonacci-automatic",
       "jordan-odd-gaussian-covering-nonexistence",
       "ash-wang-olevskii-bounded-orthonormal-polynomial-null-series",
       "katz-systole-flow-sharp-infinite-order-decay",
