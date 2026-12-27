@@ -2992,7 +2992,7 @@
     "inscribed-cyclic-polytope-volume-and-symmetry": 4,
     "intersection-body-periods-global-attraction": 4,
     "invariant-monotone-determinantal-coupling": 3,
-    "inverse-domination-conjecture": 5,
+    "inverse-domination-conjecture": 4,
     "irrational-global-canonical-height": 4,
     "isac-persson-lyapunov-four-elements-hilbert-lattices": 3,
     "isralowitz-generalized-fock-berezin": 4,
@@ -4646,6 +4646,7 @@
       "higham-triangular-linpack-estimator-two-open-questions"
     ],
     "4": [
+      "inverse-domination-conjecture",
       "smith-trotter-fractional-local-dimension",
       "kim-local-dimension-leading-constant",
       "montejano-affine-revolution-sections",
@@ -5361,7 +5362,6 @@
     "5": [
       "rudin-from-abc",
       "skolem-effective-vojta",
-      "inverse-domination-conjecture",
       "presutti-stromquist-packing-2413-two-bubbles",
       "zaks-finite-rational-beckman-quarles",
       "gcd-matrix-multiples",
