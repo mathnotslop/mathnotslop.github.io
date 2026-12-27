@@ -872,6 +872,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
     priority.update({slug: top_priority + len(most_significant) - i for i, slug in enumerate(most_significant)})
     area_by_name = {}
     records = []
+    listed_note_numbers = []
 
     def area_key(name):
         return re.sub(r'[^a-z0-9]+', '-', name.casefold()).strip('-')
@@ -890,6 +891,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         number = numbers.get(slug)
         locator = f'<span class="note-number">Note {number}</span>' if number else ''
         card_numbers = [numbers[k] for k in [slug, *families.get(slug, [])] if k in numbers]
+        listed_note_numbers.extend(card_numbers)
         ids = ' '.join(map(str, card_numbers))
         stamp = int(moment.timestamp()) if moment else 0
         # Keep the original catalogue position for ties in the significance view.
@@ -966,6 +968,8 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                f'<a href="{ESC(preprint["url"])}">{ESC(preprint_title)} ↗</a>',
                md(preprint['question']),md(preprint['answer']),md(preprint['scope']),
                preprint_lean+wikipedia_link(slug)+f'<a class="pdf-link" href="{ESC(preprint["pdf"])}">{ESC(label)} ↗</a>',preprint['title'],kind)
+    if sorted(listed_note_numbers) != sorted(e['number'] for e in entries):
+        raise ValueError('Numbered catalogue notes must appear exactly once, including grouped notes.')
     cards=''.join(card for _, card in sorted(records, key=lambda r:r[0], reverse=True))
 
     overview_link = (f'<p class="byline"><a href="{ESC(overview_url)}">Read the research overview</a></p>'
