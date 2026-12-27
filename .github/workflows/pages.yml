@@ -43,8 +43,8 @@ jobs:
         run: python -m pip install --disable-pip-version-check -r requirements.txt
       - name: Reject umbrella self-references in research notes
         run: python upstream/tools/check_note_citations.py upstream/results
-      - name: Audit mathematical exposition
-        run: python upstream/tools/check_note_exposition.py upstream/results
+      - name: Enforce mathematical exposition
+        run: python upstream/tools/check_note_exposition.py upstream/results --strict
       - name: Build and verify the site
         run: |
           python build.py --source upstream --output dist --base-url https://mathnotslop.github.io/ --math-not-slop
