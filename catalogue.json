@@ -2078,7 +2078,11 @@
     "zverev-trapezoid-homothety-conjecture": "2017",
     "zwiers-von-storch-ar1-variance-monotonicity": "1995",
     "aleman-analytic-hilbert-space-infinite-cyclic-multiplicity": "2005",
-    "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": "1977"
+    "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": "1977",
+    "faifman-planar-quotient-girth": "2011",
+    "klee-wagon-rectangular-table-fenn-counterexample": "1991",
+    "barnes-irreducible-faithful-banach-naimark-relatedness-counterexample": "1977",
+    "from-monotone-hermite-hadamard-bounds": "2017"
   },
   "ratings": {
     "aaronson-separable-mixed-indifference-commutativity": 4,
@@ -4111,7 +4115,7 @@
     "yu-entropic-clt-complete-monotonicity": 3,
     "yu-yanagi-feedback-output-entropy-concavity": 3,
     "yuan-zamfirescu-zhang-minimal-isosceles-triples": 4,
-    "zacik-misik-box-dimension-converse": 4,
+    "zacik-misik-box-dimension-converse": 3,
     "zagorodnyuk-hihliuk-supersymmetric-unbounded": 3,
     "zagrodny-directional-subgradient-upper-limits": 3,
     "zaimi-inward-folded-facet-coverage": 3,
@@ -4143,7 +4147,11 @@
     "zverev-trapezoid-homothety-conjecture": 4,
     "zwiers-von-storch-ar1-variance-monotonicity": 3,
     "aleman-analytic-hilbert-space-infinite-cyclic-multiplicity": 4,
-    "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": 4
+    "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": 4,
+    "faifman-planar-quotient-girth": 4,
+    "klee-wagon-rectangular-table-fenn-counterexample": 4,
+    "barnes-irreducible-faithful-banach-naimark-relatedness-counterexample": 3,
+    "from-monotone-hermite-hadamard-bounds": 3
   },
   "wikipedia_questions": {
     "erdos-woods-twenty-terms": "https://de.wikipedia.org/wiki/Erd%C5%91s-Woods-Vermutung",
@@ -4825,7 +4833,8 @@
       "devos-monosource-rainbow-cycle",
       "elder-harris-markman-tahir-verga-flattened-parking-runs",
       "litsyn-shevelev-generalized-divisor-mean",
-      "zeilberger-wythoff-grundy-one-fibonacci-automatic"
+      "zeilberger-wythoff-grundy-one-fibonacci-automatic",
+      "zacik-misik-box-dimension-converse"
     ],
     "4": [
       "inverse-domination-conjecture",
@@ -5307,7 +5316,6 @@
       "battyanyi-selfadjoint-range-containment",
       "fiber-body-section-regularity",
       "rotational-crofton-measurement-uniqueness",
-      "zacik-misik-box-dimension-converse",
       "balan-stoica-weighted-weak-laws",
       "koliha-rakocevic-single-gap-drazin-continuity",
       "crane-et-al-harmonic-urn-quadrant-time",
