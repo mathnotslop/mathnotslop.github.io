@@ -37,6 +37,150 @@ def pandoc(*args, data):
 def ast(md):
     return json.loads(pandoc('-f', READER, '-t', 'json', data=md))
 
+
+def walk_nodes(obj):
+    if isinstance(obj, dict):
+        if 't' in obj:
+            yield obj
+        for value in obj.values():
+            yield from walk_nodes(value)
+    elif isinstance(obj, list):
+        for value in obj:
+            yield from walk_nodes(value)
+
+
+def citation_ids(obj):
+    return {c['citationId'] for node in walk_nodes(obj) if node['t'] == 'Cite'
+            for c in node['c'][0]}
+
+
+def strip_collection_citation(blocks, key):
+    """Remove only the redundant standalone umbrella imprint, not author guidance."""
+    result = []
+    i = 0
+    while i < len(blocks):
+        block = blocks[i]
+        if block['t'] == 'Header' and plain(block['c'][2]).strip().casefold() == 'citation':
+            level = block['c'][0]
+            j = i + 1
+            while j < len(blocks) and not (blocks[j]['t'] == 'Header' and blocks[j]['c'][0] <= level):
+                j += 1
+            section = blocks[i+1:j]
+            if (len(section) == 1 and section[0]['t'] in ('Para', 'Plain')
+                    and citation_ids(section) == {key}):
+                # Ignore the Cite itself, but require the remaining text to be a series imprint.
+                parts = [x for x in section[0]['c'] if x['t'] != 'Cite']
+                imprint = ' '.join(plain(parts).split()).rstrip('.').strip()
+                if imprint in (SERIES_NAME, 'Part of ' + SERIES_NAME,
+                               'Part of SLOP: AI-Led Research on Small and Large Open Problems in Mathematics at Scale'):
+                    i = j
+                    continue
+        result.append(block)
+        i += 1
+    return result
+
+
+def csl_meta(value):
+    if isinstance(value, dict):
+        return {'t': 'MetaMap', 'c': {str(k): csl_meta(v) for k, v in value.items()}}
+    if isinstance(value, list):
+        return {'t': 'MetaList', 'c': [csl_meta(v) for v in value]}
+    if isinstance(value, bool):
+        return {'t': 'MetaBool', 'c': value}
+    return {'t': 'MetaString', 'c': str(value)}
+
+
+def explicit_references(doc):
+    """Existing nonempty author bibliography must be preserved, not repeated."""
+    blocks = doc['blocks']
+    for i, block in enumerate(blocks[:-1]):
+        if block['t'] == 'Header' and plain(block['c'][2]).strip().casefold() in {'references', 'bibliography'}:
+            if blocks[i+1]['t'] != 'Header' or blocks[i+1]['c'][0] > block['c'][0]:
+                return True
+    return False
+
+
+def resolve_note_citations(documents, bibliography_text, collection_bibtex, collection_key, collection_target, source_target):
+    """Citeproc processes all parts of one note together, including disambiguation.
+
+    Bibliography files are parsed from stdin, not accessed by sandboxed Pandoc.
+    Return a separate bibliography for the note page unless an explicit author
+    bibliography is already present. Do not invent missing references.
+    """
+    documents = [doc for doc in documents if doc is not None]
+    for doc in documents:
+        doc['blocks'] = strip_collection_citation(doc['blocks'], collection_key)
+    keys = set().union(*(citation_ids(doc) for doc in documents))
+    if not keys:
+        return None
+    manual_refs = any(explicit_references(doc) for doc in documents)
+    references = {}
+    for raw in (bibliography_text, collection_bibtex if collection_key in keys else ''):
+        if not raw.strip():
+            continue
+        try:
+            entries = json.loads(pandoc('-f', 'biblatex', '-t', 'csljson', data=raw))
+        except (ValueError, subprocess.CalledProcessError) as exc:
+            # A malformed or absent source bibliography is disclosed, never silently guessed.
+            print('Citation bibliography parse failed: ' + source_target, file=__import__('sys').stderr)
+            continue
+        references.update((entry['id'], entry) for entry in entries if entry.get('id') in keys)
+    missing = keys - references.keys()
+    for key in sorted(missing):
+        print(f'Unresolved citation {key!r}: {source_target}', file=__import__('sys').stderr)
+        references[key] = {'id': key, 'type': 'document',
+                           'title': 'Missing bibliography entry: ' + key}
+    combined = {'pandoc-api-version': documents[0]['pandoc-api-version'],
+                'meta': {'references': csl_meta(list(references.values())),
+                         'link-citations': {'t': 'MetaBool', 'c': True}},
+                'blocks': [{'t': 'Div', 'c': [[f'note-citation-part-{i}', [], []], doc['blocks']]}
+                           for i, doc in enumerate(documents)]}
+    resolved = json.loads(pandoc('-f', 'json', '-t', 'json', '--citeproc', data=json.dumps(combined, ensure_ascii=False)))
+    bibliography = next((b for b in resolved['blocks'] if b['t'] == 'Div' and b['c'][0][0] == 'refs'), None)
+    assigned = {b['c'][0][0]: b['c'][1] for b in resolved['blocks'] if b['t'] == 'Div'}
+    for i, doc in enumerate(documents):
+        doc['blocks'] = assigned[f'note-citation-part-{i}']
+        for node in walk_nodes(doc):
+            if node['t'] != 'Cite':
+                continue
+            citations, contents = node['c']
+            for link in walk_nodes(contents):
+                if link['t'] != 'Link' or not link['c'][2][0].startswith('#ref-'):
+                    continue
+                key = link['c'][2][0][5:]
+                if key == collection_key:
+                    link['c'][2][0] = collection_target
+                elif manual_refs:
+                    ref = references[key]
+                    url = ref.get('URL', '')
+                    doi = ref.get('DOI', '')
+                    if doi:
+                        url = doi if doi.startswith('https://doi.org/') else 'https://doi.org/' + doi
+                    if not url.startswith(('https://', 'http://')):
+                        url = source_target
+                    link['c'][2][0] = url
+                else:
+                    link['c'][2][0] = '#note-ref-' + key
+                    link['c'][0][1].append('note-citation-link')
+            # Keep formatted citation text, not the raw key or the metadata's locator.
+            node.update(t='Span', c=[['', ['citation'], []], contents])
+    if bibliography is None or manual_refs:
+        return None
+    entries = []
+    for block in bibliography['c'][1]:
+        if block['t'] == 'Div' and block['c'][0][0].startswith('ref-'):
+            key = block['c'][0][0][4:]
+            if key == collection_key:
+                continue  # The canonical site Citation section already contains it.
+            block['c'][0][0] = 'note-ref-' + key
+        entries.append(block)
+    if not entries:
+        return None
+    bibliography['c'][1] = entries
+    bibliography['c'][0][0] = 'note-references'
+    return {'pandoc-api-version': resolved['pandoc-api-version'], 'meta': {}, 'blocks': [bibliography]}
+
+
 def overview_latex_documents(tex):
     """Render the published PDF's source, including its bibliography, on the web."""
     doc = re.search(r'\\begin\{document\}(.*?)\\end\{document\}', tex, re.S)
@@ -454,7 +598,9 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             if kind in ('Link','Image'):
                 u = c[2][0]
                 split = urlsplit(u)
-                if split.scheme and split.scheme.lower() not in ('https','http','mailto'):
+                if (u.startswith('#note-ref-') and 'note-citation-link' in c[0][1]):
+                    pass  # Shared per-note citation anchor, intentionally not namespaced.
+                elif split.scheme and split.scheme.lower() not in ('https','http','mailto'):
                     c[2][0]='#'
                 elif split.netloc and not split.scheme:
                     c[2][0]='#'
@@ -607,6 +753,16 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
                 'Alpöge archive: statements only</a>.</p>')
 
     for e in entries:
+        folder = e['path']
+        content = ast((source/folder/e['proof']).read_text(encoding='utf-8')) if e['proof'] else None
+        refs_path = source/folder/'refs.bib'
+        has_refs = refs_path.is_file() and not refs_path.is_symlink()
+        refs_text = refs_path.read_text(encoding='utf-8') if has_refs else ''
+        refs_target = f'{UPSTREAM}/blob/{sha}/{folder}/refs.bib' if has_refs else f'{UPSTREAM}/tree/{sha}/{folder}/'
+        bibliography = resolve_note_citations([e['pkg'], content], refs_text, bibtex, citation_key, base + ('overview/' if overview else ''), refs_target)
+        e['raw_title'] = next((b['c'][2] for b in e['pkg']['blocks'] if b['t']=='Header'), e['raw_title'])
+        bibliography_html = ('<section class="prose" aria-labelledby="note-references-title"><h2 id="note-references-title">References</h2>'
+                             + rendered(bibliography, folder+'/README.md') + '</section>' if bibliography else '')
         e['year_suffix'] = question_suffix(e['name'], e['title'])
         e['tt'] = title_html(e) + ESC(e['year_suffix'])
         # Cards show the result without the original question; omit detached yes/no prefixes.
@@ -636,10 +792,8 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         if year: meta+=f'<meta name="citation_publication_date" content="{year}">'
         meta+=f'<meta name="citation_pdf_url" content="{ESC(pdf)}"><meta name="description" content="{ESC(plain(ast(e["summary"] or e["status"])["blocks"]))}">'
         e['pkg']['blocks']=strip_series_imprint([x for i,x in enumerate(e['pkg']['blocks']) if not(i==0 and x['t']=='Header')])
-        content = None
         abstract_html = ''
-        if e['proof']:
-            content=ast((source/folder/e['proof']).read_text(encoding='utf-8'))
+        if content is not None:
             if content['blocks'] and content['blocks'][0]['t']=='Header': content['blocks'].pop(0)
             content['blocks']=strip_repeated_byline(strip_series_imprint(content['blocks']), e['note_author'], bool(e['date']))
             abstract_blocks, content['blocks'] = extract_abstract(content['blocks'])
@@ -683,7 +837,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
               f'{wikipedia_link(e["name"])}<a href="#citation">How to cite</a></nav>'
               f'{abstract_html}{status}'
               + (f'<section class="prose"><h2>Original problem</h2>{e["problem_html"]}</section>' if e['problem_html'] else '')
-              + f'<section class="prose"><h2>Result and scope</h2>{synopsis}{announced_dependency(e["name"])}{lean_scope}</section>{proof}{lean_appendix}{citation_section(e)}</article>')
+              + f'<section class="prose"><h2>Result and scope</h2>{synopsis}{announced_dependency(e["name"])}{lean_scope}</section>{proof}{lean_appendix}{bibliography_html}{citation_section(e)}</article>')
         save(e['href']+'index.html',page(e['title']+e['year_suffix']+' | Math Not Slop',link,body,meta))
         for filename in e['pdfs']:
             data=(source/folder/filename).read_bytes()
