@@ -2083,6 +2083,7 @@
     "zero-radius-forest-singletons": "2020",
     "zhang-chen-sharp-tangent-derivatives": "2019",
     "zhang-wang-cochrane-kloosterman-corrected-hybrid-mean": "2003",
+    "zhao-li-convex-dual-quermassintegral-ratio": "2014",
     "zhivkov-ambiguous-farthest-convex-hyperspace": "1995",
     "zhu-singleton-double-descent-alternation": "2019",
     "ziegler-nonprescribable-cube-facet": "1995",
@@ -4158,6 +4159,7 @@
     "zero-radius-forest-singletons": 3,
     "zhang-chen-sharp-tangent-derivatives": 3,
     "zhang-wang-cochrane-kloosterman-corrected-hybrid-mean": 4,
+    "zhao-li-convex-dual-quermassintegral-ratio": 3,
     "zhivkov-ambiguous-farthest-convex-hyperspace": 4,
     "zhu-singleton-double-descent-alternation": 4,
     "ziegler-nonprescribable-cube-facet": 3,
@@ -4848,7 +4850,8 @@
       "zeilberger-wythoff-grundy-one-fibonacci-automatic",
       "zacik-misik-box-dimension-converse",
       "henle-henle-greedy-square-colors",
-      "berg-indeterminate-moment-n-extremal-counterexample"
+      "berg-indeterminate-moment-n-extremal-counterexample",
+      "zhao-li-convex-dual-quermassintegral-ratio"
     ],
     "4": [
       "inverse-domination-conjecture",
