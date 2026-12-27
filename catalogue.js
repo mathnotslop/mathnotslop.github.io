@@ -8,7 +8,7 @@ const empty = document.querySelector('#no-notes');
 const areaFilters = [...tools.querySelectorAll('[data-filter-area]')];
 const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) => {
-  const numbers = (node.dataset.numbers || '').split(' ');
+  const numbers = (node.dataset.numbers || '').split(' ').filter(n => /^\d+$/.test(n));
   return {
     node, numbers, index: Number(node.dataset.sourceOrder ?? index), area: node.dataset.area,
     lastNumber: Math.max(0, ...numbers.map(Number).filter(Number.isSafeInteger)),
@@ -16,6 +16,7 @@ const rows = [...catalogue.querySelectorAll('[data-note]')].map((node, index) =>
     search: normalize(node.textContent + ' ' + node.dataset.search)
   };
 });
+const totalNotes = rows.reduce((sum, r) => sum + r.numbers.length, 0);
 const params = new URL(location.href).searchParams;
 let area = areaFilters.some(b => b.dataset.filterArea === params.get('area'))
   ? params.get('area') : '';
@@ -38,6 +39,7 @@ function update(reorder = false) {
   const number = locator && String(Number(locator[1]));
   const query = text.split(/\s+/).filter(Boolean);
   let visible = 0;
+  let visibleNotes = 0;
   for (const r of rows) {
     const match = (!area || area === r.area) &&
       (number ? r.numbers.includes(number) : query.every(t => r.search.includes(t)));
@@ -46,10 +48,13 @@ function update(reorder = false) {
       child.closest('details').open = true;
     }
     r.node.hidden = !match;
-    if (match) visible++;
+    if (match) {
+      visible++;
+      visibleNotes += number ? 1 : r.numbers.length;
+    }
   }
   for (const btn of areaFilters) btn.setAttribute('aria-pressed', String(btn.dataset.filterArea === area));
-  status.textContent = visible + ' of ' + rows.length + ' entries';
+  status.textContent = visibleNotes + ' of ' + totalNotes + ' notes';
   empty.hidden = visible > 0;
   const url = new URL(location.href);
   const prefs = {sort: order.value === 'significance' ? 'significance' : '', area, q: field.value.trim()};
