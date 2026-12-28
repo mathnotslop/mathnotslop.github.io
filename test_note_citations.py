@@ -43,8 +43,9 @@ class NoteCitationsTest(unittest.TestCase):
             output = work/'output'
             slugs = ['kulli', 'manual', 'missing', 'umbrella-only', 'malformed', 'ordinary']
             (generator/'catalogue.json').write_text(json.dumps({'ratings':{s:3 for s in slugs}}))
+            math_example = r' $\exp(-I_q(t))$, $\Gamma=1+m^{-1}(1+O(m^{-1/2}))$, $\ge cE^{3d}q(cE)$. '
             (source/'README.md').write_text('# Test\n\n### Combinatorics\n\n'+'\n'.join(
-                f'| Question | {"Banach *-algebra and Hilbert *-representation" if s == "ordinary" else "Answer"} | {"Banach *-algebra, not a C*-algebra" if s == "ordinary" else "Scope"} | [Proof](results/combinatorics/{s}/) |' for s in slugs))
+                f'| Question | {"Banach *-algebra and Hilbert *-representation" + math_example if s == "ordinary" else "Answer"} | {"Banach *-algebra, not a C*-algebra" if s == "ordinary" else "Scope"} | [Proof](results/combinatorics/{s}/) |' for s in slugs))
             (source/'note-numbers.json').write_text(json.dumps({'numbers':{s:i+1 for i,s in enumerate(slugs)}, 'through':'0'*40}))
             (source/'CITATIONS.bib').write_text(COLLECTION)
             cases = {
@@ -112,8 +113,17 @@ class NoteCitationsTest(unittest.TestCase):
             self.assertNotIn('[PDF](note.pdf)',ordinary)
             self.assertIn('>PDF</a>',ordinary)
             home=(output/'index.html').read_text()
+            self.assertIn('LaTeX citation example',home)
+            self.assertIn(r'\cite[Note~1]{kravatskiy2026slop}',home)
+            self.assertIn(r'\href{https://mathnotslop.github.io/notes/kulli/}{\emph{Main title}}',home)
+            self.assertIn('For the collection as a whole',home)
             self.assertIn('Banach *-algebra and Hilbert *-representation',home)
             self.assertIn('Banach *-algebra, not a C*-algebra',home)
             self.assertNotIn('<em>-algebra and Hilbert </em>',home)
+            self.assertIn(r'\exp(-I_q(t))</annotation>',home)
+            self.assertIn(r'\Gamma=1+m^{-1}(1+O(m^{-1/2}))</annotation>',home)
+            self.assertIn(r'\ge cE^{3d}q(cE)</annotation>',home)
+            self.assertIn('<msub><mi>I</mi><mi>q</mi></msub>',home)
+            self.assertNotIn('m<sup>(−1)(1+O(m</sup>',home)
 
 if __name__ == '__main__': unittest.main()

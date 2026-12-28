@@ -685,17 +685,25 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         latex = rf'\cite{{{citation_key}}}'
         section = ''
         guidance = 'Use one bibliography entry for SLOP. Identify each note by author, linked title and number.'
-        if note:
-            title_ast = {'pandoc-api-version': note['pkg']['pandoc-api-version'], 'meta': {},
-                         'blocks': [{'t': 'Plain', 'c': note['raw_title']}]}
+        example = note if note is not None else min(entries, key=lambda e: e['number'], default=None)
+        if example is not None:
+            title_ast = {'pandoc-api-version': example['pkg']['pandoc-api-version'], 'meta': {},
+                         'blocks': [{'t': 'Plain', 'c': example['raw_title']}]}
             title = pandoc('-f', 'json', '-t', 'latex', '--wrap=none',
                            data=json.dumps(title_ast, ensure_ascii=False)).strip()
-            number = note['number']
-            url = CANONICAL_BASE + note['href']
-            latex = latex_citation(note['note_author'], title, url, number, citation_key)
-            section = (f'<p><strong>Note {number}</strong> · {ESC(note["note_author"])}, '
-                       f'“<a href="{ESC(url)}">{note["tt"]}</a>”.</p>')
-            guidance = 'Use the same BibTeX entry for all notes. Add a theorem number to the citation when relevant.'
+            number = example['number']
+            url = CANONICAL_BASE + example['href']
+            latex = latex_citation(example['note_author'], title, url, number, citation_key)
+            if note is not None:
+                section = (f'<p><strong>Note {number}</strong> · {ESC(note["note_author"])}, '
+                           f'“<a href="{ESC(url)}">{note["tt"]}</a>”.</p>')
+                guidance = 'Use the same BibTeX entry for all notes. Add a theorem number to the citation when relevant.'
+            else:
+                collection_latex = rf'\cite{{{citation_key}}}'
+                guidance = (f'For the collection as a whole, use <code>{ESC(collection_latex)}</code>. '
+                            'For a specific result, use the note’s own citation, including its author, title and number. '
+                            f'The LaTeX example below cites <a href="{ESC(url)}">Note {number}</a>.')
+        snippet_label = 'LaTeX citation' if note is not None else 'LaTeX citation example'
         return (
             '<section class="area prose" id="citation" aria-labelledby="citation-title">'
             '<h2 id="citation-title">Citation</h2>'
@@ -703,11 +711,11 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
             f'<p>{guidance} The LaTeX snippet uses <code>hyperref</code>.</p>'
             '<div class="citation-tools">'
             '<button type="button" data-copy="citation-bibtex" hidden>Copy BibTeX</button>'
-            '<button type="button" data-copy="citation-latex" hidden>Copy LaTeX citation</button>'
+            f'<button type="button" data-copy="citation-latex" hidden>Copy {snippet_label}</button>'
             '<span role="status" data-copy-status></span></div>'
             '<details><summary>BibTeX</summary>'
             f'<pre><code id="citation-bibtex">{ESC(bibtex)}</code></pre></details>'
-            '<details><summary>LaTeX citation</summary>'
+            f'<details><summary>{snippet_label}</summary>'
             f'<pre><code id="citation-latex">{ESC(latex)}</code></pre></details>'
             '</section>'
         )
