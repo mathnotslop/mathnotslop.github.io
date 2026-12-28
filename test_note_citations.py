@@ -56,7 +56,7 @@ class NoteCitationsTest(unittest.TestCase):
                             '# Citation\n\nKeep this special guidance.\n', None, None),
                 'umbrella-only': ('# Umbrella only\n\n'+UMBRELLA, None, None),
                 'malformed': ('# Malformed\n\nSee [@abc].\n', None, '@foo{abc, broken{'),
-                'ordinary': ('# Plain markdown\n\n**Bold** and $x^2$ and `[@literal]`.\n', None, None),
+                'ordinary': ('# Plain markdown\n\n**Bold** and $x^2$ and `[@literal]`.\n\nResearch led by OpenAI Dot; independently reviewed. [PDF](note.pdf) · [Proof](proof.md) · [LaTeX source](note.tex) · [Bibliography](refs.bib).\n', None, None),
             }
             for slug,(readme,proof,bib) in cases.items():
                 p=source/'results/combinatorics'/slug; p.mkdir(parents=True)
@@ -108,5 +108,8 @@ class NoteCitationsTest(unittest.TestCase):
             self.assertIn('<strong>Bold</strong>',ordinary)
             self.assertIn('<math',ordinary)
             self.assertIn('<code>[@literal]</code>',ordinary)
+            self.assertIn('<p class="byline">Research led by OpenAI Dot; independently reviewed</p>',ordinary)
+            self.assertNotIn('[PDF](note.pdf)',ordinary)
+            self.assertIn('>PDF</a>',ordinary)
 
 if __name__ == '__main__': unittest.main()

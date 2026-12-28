@@ -780,7 +780,7 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         edition = (f' · <a href="{citation_url}v{version}">Included in arXiv v{version}</a>'
                    if version else ' · Online edition' if arxiv_id else '')
         series_credit = f'<p class="byline series-imprint">Part of <a href="{ESC(CANONICAL_BASE)}">{ESC(SERIES_NAME)}</a> · <strong>Note {e["number"]}</strong>{edition}</p>'
-        assistance = re.search(r'^((?:Assisted by|Research led by) [^\r\n]{1,160})\.[ \t]*$', readme_text, re.M)
+        assistance = re.search(r'^((?:Assisted by|Research led by) [^\r\n\[\]]{1,160}?)\.[ \t]*(?=$|\[)', readme_text, re.M)
         dot_credit = (f'<p class="byline">{ESC(assistance.group(1).strip())}</p>'
                       if assistance else '')
         link=base+e['href']
