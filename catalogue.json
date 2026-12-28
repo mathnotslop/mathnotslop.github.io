@@ -1075,6 +1075,7 @@
     "ismailescu-slicing-pie-pseudoline-area-ratio": "2003",
     "isralowitz-generalized-fock-berezin": "2013",
     "ito-ohta-ono-hilbert-unique-midsets": "1999",
+    "ivanov-higher-convex-interpolation-moment-algorithm": "1985",
     "iwasaki-polyhedral-harmonic-exhaustion": "1997",
     "iwasaki-polyhedral-harmonics-noncyclic-module": "1999",
     "iwasaki-two-radii-mean-value": "1999",
@@ -1920,6 +1921,7 @@
     "tanahashi-uchiyama-n-paranormal-riesz-idempotent": "2014",
     "tannock-albert-minimal-prolific-counts": "2019",
     "tatsuoka-tyler-s-cm-nonuniqueness": "2000",
+    "taylor-laguerre-composition-positivity": "2013",
     "tempesta-lesche-stability-z-entropies": "2016",
     "tetrahedral-containment-by-edge-lengths": "1991",
     "thomasse-circular-interval-counterexamples": "2006",
@@ -3159,6 +3161,7 @@
     "ismailescu-slicing-pie-pseudoline-area-ratio": 4,
     "isralowitz-generalized-fock-berezin": 4,
     "ito-ohta-ono-hilbert-unique-midsets": 4,
+    "ivanov-higher-convex-interpolation-moment-algorithm": 3,
     "iwasaki-polyhedral-harmonic-exhaustion": 4,
     "iwasaki-polyhedral-harmonics-noncyclic-module": 4,
     "iwasaki-two-radii-mean-value": 3,
@@ -4008,6 +4011,7 @@
     "tanahashi-uchiyama-n-paranormal-riesz-idempotent": 4,
     "tannock-albert-minimal-prolific-counts": 3,
     "tatsuoka-tyler-s-cm-nonuniqueness": 4,
+    "taylor-laguerre-composition-positivity": 3,
     "tempesta-lesche-stability-z-entropies": 4,
     "tetrahedral-containment-by-edge-lengths": 3,
     "thomasse-circular-interval-counterexamples": 2,
@@ -4881,7 +4885,9 @@
       "cerone-dragomir-composite-moment-fourier-quadrature",
       "johnson-level-squarefree-circular-words-all-alphabets",
       "sagan-modal-chain-decomposition-composition-rank-extension",
-      "charatonik-chainable-open-projection-property"
+      "charatonik-chainable-open-projection-property",
+      "taylor-laguerre-composition-positivity",
+      "ivanov-higher-convex-interpolation-moment-algorithm"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
