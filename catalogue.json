@@ -273,7 +273,7 @@
     "berkson-doust-gillespie-consistent-inverses": "1997",
     "bernard-muller-oesting-spherical-copula-energy": "2022",
     "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006",
-    "bernini-ferrari-schroder-pattern-bruhat": 2006,
+    "bernini-ferrari-schroder-pattern-bruhat": "2006",
     "bernoulli-factors-not-dbar-closed": "2014",
     "berzunza-cai-holmgren-scale-free-profile": "2019",
     "berzunza-janson-crt-distance-profile": "2020",
@@ -858,7 +858,7 @@
     "gardner-radial-rotation-classes": "2007",
     "gardner-soranzo-volcic-centered-chord-nonuniqueness": "1999",
     "garfunkel-malfatti-product-inequality": "1985",
-    "garrett-connectivity-extension-type2": 1988,
+    "garrett-connectivity-extension-type2": "1988",
     "gartner-sun-quenched-joint-planar-local-times": "2008",
     "gartside-pitz-suabedissen-locally-finite-point-decks": "2015",
     "gasull-gaussian-hurwitz-stability-asymptotic": "2020",
@@ -1360,6 +1360,7 @@
     "makai-martini-generic-section-projection-gap": "1996, 2004",
     "makai-martini-minimum-planar-shadow-vertices": "1996",
     "makeev-central-regular-hexagon": "1994",
+    "maki-wetzel-wichiramala-wrapped-arc-length": "2005",
     "mako-pales-approximate-supports": "2012",
     "maksa-bernoulli-functional-equation-derivations": "1992",
     "maksa-volkmann-strict-convex-group-additivity": "2000",
@@ -3453,6 +3454,7 @@
     "makai-martini-generic-section-projection-gap": 4,
     "makai-martini-minimum-planar-shadow-vertices": 4,
     "makeev-central-regular-hexagon": 4,
+    "maki-wetzel-wichiramala-wrapped-arc-length": 3,
     "mako-pales-approximate-supports": 3,
     "maksa-bernoulli-functional-equation-derivations": 4,
     "maksa-volkmann-strict-convex-group-additivity": 4,
@@ -4900,7 +4902,8 @@
       "macias-hyperspace-suspension-cell-like",
       "thompson-clack-universal-minimal-position",
       "bernini-ferrari-schroder-pattern-bruhat",
-      "garrett-connectivity-extension-type2"
+      "garrett-connectivity-extension-type2",
+      "maki-wetzel-wichiramala-wrapped-arc-length"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
