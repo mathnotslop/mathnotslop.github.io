@@ -221,6 +221,7 @@
     "barvinok-veomett-strict-polynomial-norm-approximation": "2006 and 2008",
     "basdevant-singh-critical-cookie-walk-zero-speed": "2008",
     "basdevant-singh-positive-cookie-speed-nonmonotonicity": "2008",
+    "bastero-romance-dual-mixed-volume-stationarity-counterexample": "2004",
     "batterson-smillie-rqi-real-spectrum-four-cycle": "1990",
     "battyanyi-selfadjoint-range-containment": "1996",
     "baudrier-tajine-daurat-three-xray-perimeter": "2013",
@@ -1396,6 +1397,7 @@
     "matkowski-generalized-subadditivity-implication": "2013",
     "matkowski-nowicka-witkowski-factorized-invariant-means": "2015",
     "matkowski-pales-logarithmic-mean-affinity": "2003",
+    "matkowski-star-conjugation-superadditivity-concavity": "2014",
     "matthews-robinson-telescopic-lipman-dual-counterexample": "2007",
     "mauldin-bernoulli-equivalence-finite": "1990",
     "mauldin-monticino-second-log-moment-derivative": "1995",
@@ -1513,6 +1515,7 @@
     "nandakumar-perfect-exterior-fans": "2012",
     "nandakumar-perimeter-maximal-shadow-area-ratio": "2021",
     "nandakumar-ramana-fair-cut-unbounded-gap": "2007",
+    "nandakumar-scaled-fair-nonconvex-partitions": "2013",
     "nayar-tkocz-lp-sections": "2018",
     "nazarathy-finite-buffer-bravo": "2009",
     "nazarov-shapiro-wat-conjecture": "2005",
@@ -2311,6 +2314,7 @@
     "barvinok-veomett-strict-polynomial-norm-approximation": 4,
     "basdevant-singh-critical-cookie-walk-zero-speed": 4,
     "basdevant-singh-positive-cookie-speed-nonmonotonicity": 4,
+    "bastero-romance-dual-mixed-volume-stationarity-counterexample": 3,
     "batterson-smillie-rqi-real-spectrum-four-cycle": 4,
     "battyanyi-selfadjoint-range-containment": 4,
     "baudrier-tajine-daurat-three-xray-perimeter": 4,
@@ -3491,6 +3495,7 @@
     "matkowski-generalized-subadditivity-implication": 3,
     "matkowski-nowicka-witkowski-factorized-invariant-means": 3,
     "matkowski-pales-logarithmic-mean-affinity": 4,
+    "matkowski-star-conjugation-superadditivity-concavity": 3,
     "matthews-robinson-telescopic-lipman-dual-counterexample": 3,
     "mauldin-bernoulli-equivalence-finite": 4,
     "mauldin-monticino-second-log-moment-derivative": 3,
@@ -3608,6 +3613,7 @@
     "nandakumar-perfect-exterior-fans": 4,
     "nandakumar-perimeter-maximal-shadow-area-ratio": 3,
     "nandakumar-ramana-fair-cut-unbounded-gap": 3,
+    "nandakumar-scaled-fair-nonconvex-partitions": 4,
     "nayar-tkocz-lp-sections": 2,
     "nazarathy-finite-buffer-bravo": 4,
     "nazarov-shapiro-wat-conjecture": 4,
@@ -4906,7 +4912,9 @@
       "bernini-ferrari-schroder-pattern-bruhat",
       "garrett-connectivity-extension-type2",
       "maki-wetzel-wichiramala-wrapped-arc-length",
-      "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample"
+      "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample",
+      "matkowski-star-conjugation-superadditivity-concavity",
+      "bastero-romance-dual-mixed-volume-stationarity-counterexample"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5655,7 +5663,8 @@
       "tan-shallit-representable-factor-growth-limit",
       "ismailescu-slicing-pie-pseudoline-area-ratio",
       "hernandez-cifre-salinas-segura-threefold-area-perimeter-circumradius",
-      "iwasaki-polyhedral-harmonics-noncyclic-module"
+      "iwasaki-polyhedral-harmonics-noncyclic-module",
+      "nandakumar-scaled-fair-nonconvex-partitions"
     ],
     "5": [
       "rudin-from-abc",
