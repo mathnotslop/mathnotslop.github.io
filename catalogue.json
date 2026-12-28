@@ -945,6 +945,7 @@
     "giang-moricz-dirichlet-endpoints": "1994",
     "gilanyi-pales-cyclic-step-convexity": "2008",
     "gilanyi-pales-fixed-step-wright-convexity": "2008",
+    "giraudo-sharp-lorentz-endpoint-lil": "2015",
     "gitler-lopez-de-medrano-neighborly-five-polytope-torsion": "2009",
     "giuliano-antonini-rosenblatt-weighted-bound": "2000",
     "giuliano-grekos-misik-analytic-density-nesting": "2010",
@@ -1546,6 +1547,7 @@
     "molchanov-capacity-strong-decomposition": "2005",
     "molchanov-hitting-renewal-nonconvergence": "2005",
     "molchanov-ito-affine-envelope": "2005",
+    "molchanov-random-closed-set-covariance-finite-dual": "2005",
     "monostable-simplex-dimension-ten": "1969",
     "montejano-affine-revolution-sections": "2019",
     "moree-zudilin-coefficient-asymptotics": "2009",
@@ -2014,6 +2016,7 @@
     "sun-xiong-subspace-concentration-quermassintegrals": "2024",
     "sundaram-parabolic-chain-orbits": "2015",
     "supercritical-cheeger-distinct-volumes": "2022",
+    "swaminathan-generalized-polylogarithm-pick-counterexample": "2013",
     "swanepoel-infinite-smooth-strictly-convex-m-set": "2010",
     "sylvester-six-vertices": "1917; six-vertex case",
     "synge-poncelet-no-elementary-formula": "1991",
@@ -3154,6 +3157,7 @@
     "giang-moricz-dirichlet-endpoints": 3,
     "gilanyi-pales-cyclic-step-convexity": 4,
     "gilanyi-pales-fixed-step-wright-convexity": 4,
+    "giraudo-sharp-lorentz-endpoint-lil": 4,
     "gitler-lopez-de-medrano-neighborly-five-polytope-torsion": 4,
     "giuliano-antonini-rosenblatt-weighted-bound": 3,
     "giuliano-grekos-misik-analytic-density-nesting": 4,
@@ -3757,6 +3761,7 @@
     "molchanov-capacity-strong-decomposition": 4,
     "molchanov-hitting-renewal-nonconvergence": 4,
     "molchanov-ito-affine-envelope": 4,
+    "molchanov-random-closed-set-covariance-finite-dual": 3,
     "monostable-simplex-dimension-ten": 3,
     "montejano-affine-revolution-sections": 4,
     "moree-zudilin-coefficient-asymptotics": 3,
@@ -4227,6 +4232,7 @@
     "sun-xiong-subspace-concentration-quermassintegrals": 3,
     "sundaram-parabolic-chain-orbits": 3,
     "supercritical-cheeger-distinct-volumes": 3,
+    "swaminathan-generalized-polylogarithm-pick-counterexample": 2,
     "swanepoel-infinite-smooth-strictly-convex-m-set": 4,
     "sylvester-six-vertices": 2,
     "synge-poncelet-no-elementary-formula": 3,
@@ -5189,7 +5195,8 @@
       "boros-furedi-equal-area-rectangular-dissection-gap",
       "kemalbay-bayramoglu-general-marginal-record-laws",
       "hofer-temmel-pinned-mayer-connection",
-      "novotny-chvosta-infinite-moment-resonant-activation"
+      "novotny-chvosta-infinite-moment-resonant-activation",
+      "molchanov-random-closed-set-covariance-finite-dual"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5973,7 +5980,8 @@
       "illanes-finite-subset-space-embedding-obstruction",
       "du-wang-gamma-h2-h4-monotonicity",
       "iriye-kishimoto-suspension-homological-injectivity",
-      "mandjes-norros-glynn-debicki-mandjes-gaussian-workload-covariance"
+      "mandjes-norros-glynn-debicki-mandjes-gaussian-workload-covariance",
+      "giraudo-sharp-lorentz-endpoint-lil"
     ],
     "5": [
       "rudin-from-abc",
