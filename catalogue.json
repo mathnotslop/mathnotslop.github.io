@@ -1731,6 +1731,7 @@
     "sabitov-canonical-volume-polynomial": "2007",
     "sadi-global-not-local-b-regularity": "1992",
     "safar-odd-sign-double-fourier-zero-endpoints": "2009",
+    "sagan-modal-chain-decomposition-composition-rank-extension": "2008",
     "saidi-real-lp-orthogonality-characterization": "2002",
     "saito-komuro-tanaka-james-nj": "2018",
     "sakata-two-gaussian-convex-k-centers": "2016",
@@ -3817,6 +3818,7 @@
     "sabitov-canonical-volume-polynomial": 4,
     "sadi-global-not-local-b-regularity": 4,
     "safar-odd-sign-double-fourier-zero-endpoints": 3,
+    "sagan-modal-chain-decomposition-composition-rank-extension": 3,
     "saidi-real-lp-orthogonality-characterization": 3,
     "saito-komuro-tanaka-james-nj": 3,
     "sakata-two-gaussian-convex-k-centers": 4,
@@ -4875,7 +4877,8 @@
       "kikianty-dragomir-cerone-hh-weighted-covariance-sharpness",
       "martinez-cortez-homogeneous-containment-hyperspace-quotients",
       "cerone-dragomir-composite-moment-fourier-quadrature",
-      "johnson-level-squarefree-circular-words-all-alphabets"
+      "johnson-level-squarefree-circular-words-all-alphabets",
+      "sagan-modal-chain-decomposition-composition-rank-extension"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
