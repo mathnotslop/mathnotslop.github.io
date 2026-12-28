@@ -463,6 +463,7 @@
     "cfg-incomparable-rectangles-near-square": "1991",
     "cfg-six-similar-conics": "1991",
     "chan-pak-weighted-stanley-fixed-ranks": "2023",
+    "charatonik-chainable-open-projection-property": "2013",
     "charatonik-minimal-closed-covers-graphs": "2000",
     "charatonik-whitney-range-reparametrization": "1985",
     "chartrand-planar-tone-colorings": "2011",
@@ -2545,6 +2546,7 @@
     "cfg-incomparable-rectangles-near-square": 3,
     "cfg-six-similar-conics": 3,
     "chan-pak-weighted-stanley-fixed-ranks": 4,
+    "charatonik-chainable-open-projection-property": 3,
     "charatonik-minimal-closed-covers-graphs": 4,
     "charatonik-whitney-range-reparametrization": 3,
     "chartrand-planar-tone-colorings": 3,
@@ -4878,7 +4880,8 @@
       "martinez-cortez-homogeneous-containment-hyperspace-quotients",
       "cerone-dragomir-composite-moment-fourier-quadrature",
       "johnson-level-squarefree-circular-words-all-alphabets",
-      "sagan-modal-chain-decomposition-composition-rank-extension"
+      "sagan-modal-chain-decomposition-composition-rank-extension",
+      "charatonik-chainable-open-projection-property"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
