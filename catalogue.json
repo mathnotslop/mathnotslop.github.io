@@ -674,6 +674,7 @@
     "duffus-sands-sharp-prime-filter-base": "1999",
     "duffus-sands-two-level-interval-cover": "2024",
     "duffy-meyn-loynes-estimation": "2009",
+    "duke-greenfield-speer-quadratic-fibonacci-identities": "1998",
     "dukes-mansour-direct-schroeder-ordinary": "2007",
     "dukes-mcnamara-series-parallel-semiorder-ascent": "2019",
     "dumitran-stewart-bounded-duplication": "2015",
@@ -823,6 +824,7 @@
     "fiedler-nonnegative-spectrum-subset-gap": "1974",
     "fields-abelian-complexity": "2013",
     "figalli-kim-mccann-sharp-supporting-plane-exponent": "2011",
+    "fill-janson-excursion-variational-constants": "2007",
     "fill-macdonald-disintegration-and-local-lipschitz": "2025",
     "finite-choice-projection-threshold": "2024",
     "finite-dependence-not-fiid": "2014",
@@ -1114,6 +1116,7 @@
     "icosahedral-mobius-net-21-sides": "2008",
     "ikn-monodromy-cross-flips": "2015",
     "illanes-circle-hyperspace-cones": "2007",
+    "illanes-finite-subset-space-embedding-obstruction": "2012",
     "illanes-nadler-contractible-finite-subset-hyperspaces": "1999",
     "illanes-simon-open-mean-infinite-dendrite": "2003",
     "illanes-symmetric-square-crossing": "2008",
@@ -2867,6 +2870,7 @@
     "duffus-sands-sharp-prime-filter-base": 4,
     "duffus-sands-two-level-interval-cover": 4,
     "duffy-meyn-loynes-estimation": 4,
+    "duke-greenfield-speer-quadratic-fibonacci-identities": 3,
     "dukes-mansour-direct-schroeder-ordinary": 2,
     "dukes-mcnamara-series-parallel-semiorder-ascent": 3,
     "dumitran-stewart-bounded-duplication": 4,
@@ -3017,6 +3021,7 @@
     "fiedler-nonnegative-spectrum-subset-gap": 4,
     "fields-abelian-complexity": 3,
     "figalli-kim-mccann-sharp-supporting-plane-exponent": 4,
+    "fill-janson-excursion-variational-constants": 4,
     "fill-macdonald-disintegration-and-local-lipschitz": 3,
     "finite-choice-projection-threshold": 3,
     "finite-dependence-not-fiid": 3,
@@ -3308,6 +3313,7 @@
     "icosahedral-mobius-net-21-sides": 2,
     "ikn-monodromy-cross-flips": 4,
     "illanes-circle-hyperspace-cones": 4,
+    "illanes-finite-subset-space-embedding-obstruction": 4,
     "illanes-nadler-contractible-finite-subset-hyperspaces": 3,
     "illanes-simon-open-mean-infinite-dendrite": 3,
     "illanes-symmetric-square-crossing": 4,
@@ -5153,7 +5159,8 @@
       "mehrabian-entropy-budget-logarithmic-height",
       "tsuda-hata-fractional-menger-dimension",
       "hernandez-valdez-double-fan-hyperspace-suspension-apex",
-      "mikhailova-volkov-palindromic-pattern-avoidance"
+      "mikhailova-volkov-palindromic-pattern-avoidance",
+      "duke-greenfield-speer-quadratic-fibonacci-identities"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5934,7 +5941,9 @@
       "aldous-ust-fixed-vertex-poisson-lower-bound",
       "veto-active-split-merge-stationary-uniqueness",
       "karlin-mcgregor-birth-death-coincidence",
-      "gitler-lopez-de-medrano-neighborly-five-polytope-torsion"
+      "gitler-lopez-de-medrano-neighborly-five-polytope-torsion",
+      "fill-janson-excursion-variational-constants",
+      "illanes-finite-subset-space-embedding-obstruction"
     ],
     "5": [
       "rudin-from-abc",
