@@ -273,6 +273,7 @@
     "berkson-doust-gillespie-consistent-inverses": "1997",
     "bernard-muller-oesting-spherical-copula-energy": "2022",
     "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006",
+    "bernini-ferrari-schroder-pattern-bruhat": 2006,
     "bernoulli-factors-not-dbar-closed": "2014",
     "berzunza-cai-holmgren-scale-free-profile": "2019",
     "berzunza-janson-crt-distance-profile": "2020",
@@ -857,6 +858,7 @@
     "gardner-radial-rotation-classes": "2007",
     "gardner-soranzo-volcic-centered-chord-nonuniqueness": "1999",
     "garfunkel-malfatti-product-inequality": "1985",
+    "garrett-connectivity-extension-type2": 1988,
     "gartner-sun-quenched-joint-planar-local-times": "2008",
     "gartside-pitz-suabedissen-locally-finite-point-decks": "2015",
     "gasull-gaussian-hurwitz-stability-asymptotic": "2020",
@@ -2359,6 +2361,7 @@
     "berkson-doust-gillespie-consistent-inverses": 4,
     "bernard-muller-oesting-spherical-copula-energy": 4,
     "bernini-ferrari-induced-bruhat-pattern-avoidance": 4,
+    "bernini-ferrari-schroder-pattern-bruhat": 3,
     "bernoulli-factors-not-dbar-closed": 2,
     "berzunza-cai-holmgren-scale-free-profile": 3,
     "berzunza-janson-crt-distance-profile": 4,
@@ -2946,6 +2949,7 @@
     "gardner-radial-rotation-classes": 4,
     "gardner-soranzo-volcic-centered-chord-nonuniqueness": 4,
     "garfunkel-malfatti-product-inequality": 3,
+    "garrett-connectivity-extension-type2": 3,
     "gartner-sun-quenched-joint-planar-local-times": 4,
     "gartside-pitz-suabedissen-locally-finite-point-decks": 3,
     "gasull-gaussian-hurwitz-stability-asymptotic": 4,
@@ -4894,7 +4898,9 @@
       "taylor-laguerre-composition-positivity",
       "ivanov-higher-convex-interpolation-moment-algorithm",
       "macias-hyperspace-suspension-cell-like",
-      "thompson-clack-universal-minimal-position"
+      "thompson-clack-universal-minimal-position",
+      "bernini-ferrari-schroder-pattern-bruhat",
+      "garrett-connectivity-extension-type2"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
