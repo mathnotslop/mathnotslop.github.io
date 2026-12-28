@@ -1107,6 +1107,7 @@
     "joag-dev-shepp-vitale-disjoint-positive-dependence": "1984",
     "joe-conjugate-prior-moment-majorization": "1993",
     "johnson-level-circular-words": "2020",
+    "johnson-level-squarefree-circular-words-all-alphabets": "2020",
     "johnson-size-bias-modified-log-sobolev": "2015",
     "jonasson-equalizing-positivity": "2004",
     "jones-stable-quadratic-prime-density": "2006",
@@ -1700,6 +1701,7 @@
     "renfro-relative-porosity-gauges": "1995–96",
     "renyi-locally-perfect": "2016",
     "reverse-copson-real-exponents": "2020",
+    "rhee-circle-fiber-map-no-continuous-subfiber": "1982",
     "ricceri-critical-growth-path-connectedness": "2004",
     "richter-cinfinity-affine-circle-squaring": "2002",
     "richter-equilateral-hexagon-tilings": "2019",
@@ -3188,6 +3190,7 @@
     "joag-dev-shepp-vitale-disjoint-positive-dependence": 3,
     "joe-conjugate-prior-moment-majorization": 4,
     "johnson-level-circular-words": 3,
+    "johnson-level-squarefree-circular-words-all-alphabets": 3,
     "johnson-size-bias-modified-log-sobolev": 4,
     "jonasson-equalizing-positivity": 4,
     "jones-stable-quadratic-prime-density": 2,
@@ -3784,6 +3787,7 @@
     "renfro-relative-porosity-gauges": 4,
     "renyi-locally-perfect": 2,
     "reverse-copson-real-exponents": 2,
+    "rhee-circle-fiber-map-no-continuous-subfiber": 2,
     "ricceri-critical-growth-path-connectedness": 3,
     "richter-cinfinity-affine-circle-squaring": 4,
     "richter-equilateral-hexagon-tilings": 3,
@@ -4870,7 +4874,8 @@
       "baril-mansour-petrossian-excedance-classes-123",
       "kikianty-dragomir-cerone-hh-weighted-covariance-sharpness",
       "martinez-cortez-homogeneous-containment-hyperspace-quotients",
-      "cerone-dragomir-composite-moment-fourier-quadrature"
+      "cerone-dragomir-composite-moment-fourier-quadrature",
+      "johnson-level-squarefree-circular-words-all-alphabets"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
