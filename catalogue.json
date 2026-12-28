@@ -592,6 +592,7 @@
     "daykin-range-poset-strict-map-correlations": "1984",
     "de-bernardi-vesely-uniform-rotundity-quasiconvex-extension": "2023",
     "de-boor-hollig-riemenschneider-unimodular-box-spline-symbol": "1985",
+    "deaconescu-totient-cube": "2006",
     "dean-majumdar-schawe-telegraph-stationary-fredholm-mode-transition": "2020",
     "deb-sokal-tangent-cycle-up-down": "2023",
     "defant-alternating-divisor-range-components": "2015",
@@ -2086,6 +2087,7 @@
     "veeger-conditional-departure-order": "2011",
     "vesely-zajicek-quantitative-dc-curve-counterexample": "1989",
     "vesti-rich-word-joinability-and-plane-extension": "2013",
+    "veto-active-split-merge-stationary-uniqueness": "2006",
     "vilcu-zamfirescu-connected-farthest-surjectivity": "2007",
     "vindas-multidimensional-quasiasymptotic-primitives": "2010",
     "vishnoi-nonuniform-random-walk-monotone-absorption": "2003",
@@ -2135,6 +2137,7 @@
     "wickstead-higher-resolvent-poles": "2014",
     "wickstead-universal-dedekind-completion": "2014",
     "wickstead-universal-unitization": "2014",
+    "williams-metric-dimension-axioms": "2006",
     "wilson-dyadic-rectangle-weights": "1989",
     "wilson-sorting-index-pattern-obstruction": "2010",
     "wimberley-q-harer-zagier-rook-refinement": "2014",
@@ -2772,6 +2775,7 @@
     "daykin-range-poset-strict-map-correlations": 3,
     "de-bernardi-vesely-uniform-rotundity-quasiconvex-extension": 4,
     "de-boor-hollig-riemenschneider-unimodular-box-spline-symbol": 4,
+    "deaconescu-totient-cube": 2,
     "dean-majumdar-schawe-telegraph-stationary-fredholm-mode-transition": 4,
     "deb-sokal-tangent-cycle-up-down": 3,
     "defant-alternating-divisor-range-components": 3,
@@ -2810,7 +2814,7 @@
     "dineen-timoney-vigue-no-complex-geodesic-renorm-c0": 4,
     "dinitz-games-roth-taxicab-seeds": 3,
     "directed-equipartite-oberwolfach": 3,
-    "disanto-catalan-hypercube-path-avoidance": 3,
+    "disanto-catalan-hypercube-path-avoidance": 2,
     "discounted-tree-sums-endogeny": 3,
     "diskant-smooth-minkowski-stability-sharp-exponent": 3,
     "distance-variance-spherical-shells": 3,
@@ -4271,6 +4275,7 @@
     "veeger-conditional-departure-order": 3,
     "vesely-zajicek-quantitative-dc-curve-counterexample": 4,
     "vesti-rich-word-joinability-and-plane-extension": 4,
+    "veto-active-split-merge-stationary-uniqueness": 4,
     "vilcu-zamfirescu-connected-farthest-surjectivity": 3,
     "vindas-multidimensional-quasiasymptotic-primitives": 4,
     "vishnoi-nonuniform-random-walk-monotone-absorption": 4,
@@ -4320,6 +4325,7 @@
     "wickstead-higher-resolvent-poles": 3,
     "wickstead-universal-dedekind-completion": 2,
     "wickstead-universal-unitization": 3,
+    "williams-metric-dimension-axioms": 2,
     "wilson-dyadic-rectangle-weights": 4,
     "wilson-sorting-index-pattern-obstruction": 3,
     "wimberley-q-harer-zagier-rook-refinement": 3,
@@ -4396,6 +4402,11 @@
     "zaks-finite-rational-beckman-quarles": "https://de.wikipedia.org/wiki/Satz_von_Beckman_und_Quarles#Verallgemeinerungen_und_weitere_Ergebnisse"
   },
   "within_tier_order": {
+    "2": [
+      "deaconescu-totient-cube",
+      "disanto-catalan-hypercube-path-avoidance",
+      "williams-metric-dimension-axioms"
+    ],
     "3": [
       "koldobsky-discrete-slicing-linear",
       "borg-cross-intersecting-hereditary",
@@ -5014,7 +5025,6 @@
       "coons-spiegelhofer-stern-pointwise-two-cycle",
       "alam-bora-pseudospectral-coalescence-in-induced-norms",
       "schneider-normal-point-curvature-differentiation",
-      "disanto-catalan-hypercube-path-avoidance",
       "choudhry-seven-rectangle-area-progression-conics",
       "toth-arbitrary-s-divisor-maximal-order",
       "diskant-smooth-minkowski-stability-sharp-exponent",
@@ -5902,7 +5912,8 @@
       "cfmy-dense-strong-rainbow-connection",
       "addario-berry-frozen-point-uniform-bound",
       "aldous-ust-fixed-vertex-poisson-lower-bound",
-      "goodey-projection-area-noninjectivity"
+      "goodey-projection-area-noninjectivity",
+      "veto-active-split-merge-stationary-uniqueness"
     ],
     "5": [
       "rudin-from-abc",
