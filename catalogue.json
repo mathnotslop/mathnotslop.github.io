@@ -1344,6 +1344,7 @@
     "ma-exact-rotational-equivalence-cutoff": "2018",
     "ma-feng-intermediate-affine-geominimal-santalo-counterexamples": "2014",
     "maass-levy-moment-bound": "2003 and 2004",
+    "macias-hyperspace-suspension-cell-like": "2004",
     "mader-clique-critical-counterexample": "1988",
     "mader-critical-connectivity-large-cliques": "1984; generalization: 2026",
     "mader-critical-graph-order": "2002",
@@ -3432,6 +3433,7 @@
     "ma-exact-rotational-equivalence-cutoff": 4,
     "ma-feng-intermediate-affine-geominimal-santalo-counterexamples": 4,
     "maass-levy-moment-bound": 3,
+    "macias-hyperspace-suspension-cell-like": 3,
     "mader-clique-critical-counterexample": 3,
     "mader-critical-connectivity-large-cliques": 3,
     "mader-critical-graph-order": 3,
@@ -4887,7 +4889,8 @@
       "sagan-modal-chain-decomposition-composition-rank-extension",
       "charatonik-chainable-open-projection-property",
       "taylor-laguerre-composition-positivity",
-      "ivanov-higher-convex-interpolation-moment-algorithm"
+      "ivanov-higher-convex-interpolation-moment-algorithm",
+      "macias-hyperspace-suspension-cell-like"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
