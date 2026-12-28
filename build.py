@@ -640,6 +640,9 @@ def build(source, output, base, sha, math=True, math_not_slop=False):
         return pandoc('-f','json','-t','html5','--wrap=none',*(['--mathml'] if math else []),data=json.dumps(node, ensure_ascii=False))
     def md(text, location='README.md', inline=False):
         if not text: return ''
+        # In catalogue prose, a literal involution star before a mathematical
+        # noun is not an emphasis delimiter (e.g. C*-algebra).
+        text=re.sub(r'(?<!\\)\*(?=-(?:algebras?|representations?|homomorphisms?|isomorphisms?|ideals?)\b)', r'\\*', text)
         a=ast(text)
         if inline:
             for n in a['blocks']:

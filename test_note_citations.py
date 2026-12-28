@@ -44,7 +44,7 @@ class NoteCitationsTest(unittest.TestCase):
             slugs = ['kulli', 'manual', 'missing', 'umbrella-only', 'malformed', 'ordinary']
             (generator/'catalogue.json').write_text(json.dumps({'ratings':{s:3 for s in slugs}}))
             (source/'README.md').write_text('# Test\n\n### Combinatorics\n\n'+'\n'.join(
-                f'| Question | Answer | Scope | [Proof](results/combinatorics/{s}/) |' for s in slugs))
+                f'| Question | {"Banach *-algebra and Hilbert *-representation" if s == "ordinary" else "Answer"} | {"Banach *-algebra, not a C*-algebra" if s == "ordinary" else "Scope"} | [Proof](results/combinatorics/{s}/) |' for s in slugs))
             (source/'note-numbers.json').write_text(json.dumps({'numbers':{s:i+1 for i,s in enumerate(slugs)}, 'through':'0'*40}))
             (source/'CITATIONS.bib').write_text(COLLECTION)
             cases = {
@@ -111,5 +111,9 @@ class NoteCitationsTest(unittest.TestCase):
             self.assertIn('<p class="byline">Research led by OpenAI Dot; independently reviewed</p>',ordinary)
             self.assertNotIn('[PDF](note.pdf)',ordinary)
             self.assertIn('>PDF</a>',ordinary)
+            home=(output/'index.html').read_text()
+            self.assertIn('Banach *-algebra and Hilbert *-representation',home)
+            self.assertIn('Banach *-algebra, not a C*-algebra',home)
+            self.assertNotIn('<em>-algebra and Hilbert </em>',home)
 
 if __name__ == '__main__': unittest.main()

@@ -594,6 +594,7 @@
     "digon-free-k-orbit-polytopes": "2016",
     "dilworth-girardi-d1-tsirelson": "1996",
     "dilworth-girardi-dinfty-l1": "1996",
+    "dimitrov-fractional-distant-pattern-entropy": "2020",
     "dimitrov-sharp-jackson-convolution": "2002",
     "dineen-timoney-vigue-no-complex-geodesic-renorm-c0": "1985",
     "directed-equipartite-oberwolfach": "2023",
@@ -2693,6 +2694,7 @@
     "digon-free-k-orbit-polytopes": 3,
     "dilworth-girardi-d1-tsirelson": 3,
     "dilworth-girardi-dinfty-l1": 3,
+    "dimitrov-fractional-distant-pattern-entropy": 4,
     "dimitrov-sharp-jackson-convolution": 3,
     "dineen-timoney-vigue-no-complex-geodesic-renorm-c0": 4,
     "directed-equipartite-oberwolfach": 3,
@@ -5676,7 +5678,8 @@
       "iwasaki-polyhedral-harmonics-noncyclic-module",
       "nandakumar-scaled-fair-nonconvex-partitions",
       "nielsen-finite-direction-polytope-piercing",
-      "bell-goh-doubled-pattern-growth-deficit"
+      "bell-goh-doubled-pattern-growth-deficit",
+      "dimitrov-fractional-distant-pattern-entropy"
     ],
     "5": [
       "rudin-from-abc",
