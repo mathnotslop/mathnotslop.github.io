@@ -245,6 +245,7 @@
     "beeler-rodriguez-fools-solitaire-edge-deletion": "2012",
     "beer-visibility-codimension-two-kernel": "1972",
     "beermann-reitzner-eventual-hull-volume-monotonicity": "2017",
+    "bell-goh-doubled-pattern-growth-deficit": "2007",
     "bellamy-aposyndetic-remainder": "1975",
     "bellamy-essential-circle-pseudocircle-image": "1983",
     "bellamy-lysko-fupcon-solenoid-products": "2014",
@@ -293,6 +294,7 @@
     "bezdek-litvak-vertex-index": "2007",
     "bezdek-makai-mcmullen-facets-fewest-vertices": "1990",
     "bhamidi-hofstad-sen-multiplicative-compactness": "2015",
+    "bhasin-two-dense-union-closed-families": "2020",
     "bhatnagar-greenberg-randall-four-range-slow-mixing": "2008",
     "bhattacharya-das-3-convex-empty-hexagon": "2010",
     "bhattacharya-das-convex-hexagon-pseudoheptagon": "2010",
@@ -2340,6 +2342,7 @@
     "beeler-rodriguez-fools-solitaire-edge-deletion": 3,
     "beer-visibility-codimension-two-kernel": 3,
     "beermann-reitzner-eventual-hull-volume-monotonicity": 4,
+    "bell-goh-doubled-pattern-growth-deficit": 4,
     "bellamy-aposyndetic-remainder": 4,
     "bellamy-essential-circle-pseudocircle-image": 4,
     "bellamy-lysko-fupcon-solenoid-products": 4,
@@ -2388,6 +2391,7 @@
     "bezdek-litvak-vertex-index": 2,
     "bezdek-makai-mcmullen-facets-fewest-vertices": 4,
     "bhamidi-hofstad-sen-multiplicative-compactness": 4,
+    "bhasin-two-dense-union-closed-families": 3,
     "bhatnagar-greenberg-randall-four-range-slow-mixing": 4,
     "bhattacharya-das-3-convex-empty-hexagon": 2,
     "bhattacharya-das-convex-hexagon-pseudoheptagon": 3,
@@ -4919,7 +4923,8 @@
       "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample",
       "matkowski-star-conjugation-superadditivity-concavity",
       "bastero-romance-dual-mixed-volume-stationarity-counterexample",
-      "coupier-davydov-open-support-random-steiner-rate"
+      "coupier-davydov-open-support-random-steiner-rate",
+      "bhasin-two-dense-union-closed-families"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5670,7 +5675,8 @@
       "hernandez-cifre-salinas-segura-threefold-area-perimeter-circumradius",
       "iwasaki-polyhedral-harmonics-noncyclic-module",
       "nandakumar-scaled-fair-nonconvex-partitions",
-      "nielsen-finite-direction-polytope-piercing"
+      "nielsen-finite-direction-polytope-piercing",
+      "bell-goh-doubled-pattern-growth-deficit"
     ],
     "5": [
       "rudin-from-abc",
