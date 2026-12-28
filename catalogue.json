@@ -519,6 +519,7 @@
     "cooper-spencer-rotor-local-discrepancy": "2004",
     "coroianu-costarelli-neural-saturation": "2024",
     "costakis-manoussos-sum-j-class": "2009",
+    "coupier-davydov-open-support-random-steiner-rate": "2012",
     "coupier-davydov-planar-universality": "2012",
     "coupier-davydov-random-steiner-exponential": "2012",
     "cox-higham-constrained-least-squares-exact-backward-error": "1999",
@@ -1527,6 +1528,7 @@
     "niculescu-persson-signed-upper-choquet": "2004",
     "niculescu-sharp-induced-logarithmic-mean": "2011",
     "niculescu-signed-log-hermite-hadamard": "2012",
+    "nielsen-finite-direction-polytope-piercing": "1998",
     "nikiel-monotone-polyhedra-inverse-limits": "1989; 1995",
     "nikliborc-scottish-book-surface-potentials": "1936 sequence",
     "nikodem-variable-weights-midpoint": "2005",
@@ -2614,6 +2616,7 @@
     "cooper-spencer-rotor-local-discrepancy": 3,
     "coroianu-costarelli-neural-saturation": 4,
     "costakis-manoussos-sum-j-class": 2,
+    "coupier-davydov-open-support-random-steiner-rate": 3,
     "coupier-davydov-planar-universality": 3,
     "coupier-davydov-random-steiner-exponential": 4,
     "cox-higham-constrained-least-squares-exact-backward-error": 4,
@@ -3625,6 +3628,7 @@
     "niculescu-persson-signed-upper-choquet": 3,
     "niculescu-sharp-induced-logarithmic-mean": 3,
     "niculescu-signed-log-hermite-hadamard": 3,
+    "nielsen-finite-direction-polytope-piercing": 4,
     "nikiel-monotone-polyhedra-inverse-limits": 3,
     "nikliborc-scottish-book-surface-potentials": 3,
     "nikodem-variable-weights-midpoint": 3,
@@ -4914,7 +4918,8 @@
       "maki-wetzel-wichiramala-wrapped-arc-length",
       "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample",
       "matkowski-star-conjugation-superadditivity-concavity",
-      "bastero-romance-dual-mixed-volume-stationarity-counterexample"
+      "bastero-romance-dual-mixed-volume-stationarity-counterexample",
+      "coupier-davydov-open-support-random-steiner-rate"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5664,7 +5669,8 @@
       "ismailescu-slicing-pie-pseudoline-area-ratio",
       "hernandez-cifre-salinas-segura-threefold-area-perimeter-circumradius",
       "iwasaki-polyhedral-harmonics-noncyclic-module",
-      "nandakumar-scaled-fair-nonconvex-partitions"
+      "nandakumar-scaled-fair-nonconvex-partitions",
+      "nielsen-finite-direction-polytope-piercing"
     ],
     "5": [
       "rudin-from-abc",
