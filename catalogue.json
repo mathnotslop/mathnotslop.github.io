@@ -530,6 +530,7 @@
     "crane-desalvo-nonconsecutive-mallows-patterns": "2015",
     "crane-et-al-harmonic-urn-quadrant-time": "2009",
     "crease-free-pita-form": "2009",
+    "crochemore-kolpakov-kucherov-binary-subrepetition-sharp-order": "2015",
     "croft-optimally-nested-regular-polygons": "2011",
     "cross-oddtown-partition-rank": "2020",
     "cruz-uribe-neugebauer-simpson-holder-sharpness": "2002",
@@ -1081,6 +1082,7 @@
     "irrational-global-canonical-height": "2018",
     "isac-persson-lyapunov-four-elements-hilbert-lattices": "1996",
     "ismailescu-slicing-pie-pseudoline-area-ratio": "2003",
+    "ismailescu-vojdany-cyclic-grid-rectangle-stability": "2009",
     "isralowitz-generalized-fock-berezin": "2013",
     "ito-ohta-ono-hilbert-unique-midsets": "1999",
     "ivanov-higher-convex-interpolation-moment-algorithm": "1985",
@@ -2630,6 +2632,7 @@
     "crane-desalvo-nonconsecutive-mallows-patterns": 3,
     "crane-et-al-harmonic-urn-quadrant-time": 4,
     "crease-free-pita-form": 3,
+    "crochemore-kolpakov-kucherov-binary-subrepetition-sharp-order": 3,
     "croft-optimally-nested-regular-polygons": 4,
     "cross-oddtown-partition-rank": 4,
     "cruz-uribe-neugebauer-simpson-holder-sharpness": 3,
@@ -3182,6 +3185,7 @@
     "irrational-global-canonical-height": 4,
     "isac-persson-lyapunov-four-elements-hilbert-lattices": 3,
     "ismailescu-slicing-pie-pseudoline-area-ratio": 4,
+    "ismailescu-vojdany-cyclic-grid-rectangle-stability": 4,
     "isralowitz-generalized-fock-berezin": 4,
     "ito-ohta-ono-hilbert-unique-midsets": 4,
     "ivanov-higher-convex-interpolation-moment-algorithm": 3,
@@ -4926,7 +4930,8 @@
       "matkowski-star-conjugation-superadditivity-concavity",
       "bastero-romance-dual-mixed-volume-stationarity-counterexample",
       "coupier-davydov-open-support-random-steiner-rate",
-      "bhasin-two-dense-union-closed-families"
+      "bhasin-two-dense-union-closed-families",
+      "crochemore-kolpakov-kucherov-binary-subrepetition-sharp-order"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -5679,7 +5684,8 @@
       "nandakumar-scaled-fair-nonconvex-partitions",
       "nielsen-finite-direction-polytope-piercing",
       "bell-goh-doubled-pattern-growth-deficit",
-      "dimitrov-fractional-distant-pattern-entropy"
+      "dimitrov-fractional-distant-pattern-entropy",
+      "ismailescu-vojdany-cyclic-grid-rectangle-stability"
     ],
     "5": [
       "rudin-from-abc",
