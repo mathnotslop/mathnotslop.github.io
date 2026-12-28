@@ -1740,6 +1740,7 @@
     "safar-odd-sign-double-fourier-zero-endpoints": "2009",
     "sagan-modal-chain-decomposition-composition-rank-extension": "2008",
     "saidi-real-lp-orthogonality-characterization": "2002",
+    "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample": "2014",
     "saito-komuro-tanaka-james-nj": "2018",
     "sakata-two-gaussian-convex-k-centers": "2016",
     "saloff-coste-random-transposition-finite-lp-cutoff": "2004",
@@ -3836,6 +3837,7 @@
     "safar-odd-sign-double-fourier-zero-endpoints": 3,
     "sagan-modal-chain-decomposition-composition-rank-extension": 3,
     "saidi-real-lp-orthogonality-characterization": 3,
+    "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample": 3,
     "saito-komuro-tanaka-james-nj": 3,
     "sakata-two-gaussian-convex-k-centers": 4,
     "saloff-coste-random-transposition-finite-lp-cutoff": 4,
@@ -4903,7 +4905,8 @@
       "thompson-clack-universal-minimal-position",
       "bernini-ferrari-schroder-pattern-bruhat",
       "garrett-connectivity-extension-type2",
-      "maki-wetzel-wichiramala-wrapped-arc-length"
+      "maki-wetzel-wichiramala-wrapped-arc-length",
+      "sain-paul-debnath-strongly-orthonormal-hamel-basis-counterexample"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
