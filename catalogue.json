@@ -433,6 +433,7 @@
     "burcroff-defant-order12-strong-avoidance": "2019",
     "burcroff-defant-strong-321-1342": "2019; 2020",
     "burcsi-prefix-normal-average-linear": "2020",
+    "burger-kollett-continued-fraction-expansions": "1996",
     "burke-lewis-overton-quadratic-pseudospectral-components": "2004",
     "burrill-mishna-post-mean-largest-crossing-number": "2009",
     "burshteyn-growing-almost-orthogonal-subspaces-fss-adjustment": "2009",
@@ -978,6 +979,7 @@
     "goldsmith-braid-axis-converse": "1997",
     "gong-full-support-differentiability-dimensions": "2012",
     "gonzalez-kotrys-nikodem-binary-stochastic-separation": "2016",
+    "gonzalez-lorenzo-greedy-hdvf-contractible-counterexample": "2016",
     "gonzalez-merino-generalized-cone-extremum": "2020",
     "gonzalez-merino-symmetric-successive-radii-counterexample": "2013",
     "goodey-projection-area-noninjectivity": "2009",
@@ -1649,6 +1651,7 @@
     "obryant-atypical-sets-equivalence-dimension": "2015",
     "odonnell-gaussian-cylinder-stability": "2007",
     "ohara-weighted-mobius-invariance": "2020",
+    "ohkubo-yasuda-tanaka-independently-refreshed-preferential-urns": "2006",
     "okada-brownian-cone-exponents": "2019",
     "okamoto-phinezy-zhang-local-metric-dimension-deletions": "2010",
     "olver-raphael-absolutely-polynomial-topological-counterexamples": "1999",
@@ -2669,6 +2672,7 @@
     "burcroff-defant-order12-strong-avoidance": 3,
     "burcroff-defant-strong-321-1342": 3,
     "burcsi-prefix-normal-average-linear": 3,
+    "burger-kollett-continued-fraction-expansions": 2,
     "burke-lewis-overton-quadratic-pseudospectral-components": 4,
     "burrill-mishna-post-mean-largest-crossing-number": 3,
     "burshteyn-growing-almost-orthogonal-subspaces-fss-adjustment": 4,
@@ -3216,6 +3220,7 @@
     "goldsmith-braid-axis-converse": 3,
     "gong-full-support-differentiability-dimensions": 4,
     "gonzalez-kotrys-nikodem-binary-stochastic-separation": 3,
+    "gonzalez-lorenzo-greedy-hdvf-contractible-counterexample": 3,
     "gonzalez-merino-generalized-cone-extremum": 4,
     "gonzalez-merino-symmetric-successive-radii-counterexample": 4,
     "goodey-projection-area-noninjectivity": 2,
@@ -3889,6 +3894,7 @@
     "obryant-atypical-sets-equivalence-dimension": 3,
     "odonnell-gaussian-cylinder-stability": 4,
     "ohara-weighted-mobius-invariance": 4,
+    "ohkubo-yasuda-tanaka-independently-refreshed-preferential-urns": 4,
     "okada-brownian-cone-exponents": 3,
     "okamoto-phinezy-zhang-local-metric-dimension-deletions": 3,
     "olver-raphael-absolutely-polynomial-topological-counterexamples": 4,
@@ -5261,7 +5267,8 @@
       "dawson-random-fibonacci-relative-variance",
       "kominek-nonmeasurable-logarithmic-mean-convexity",
       "mynhardt-roux-tree-broadcast-irredundance",
-      "gyorgyi-moloney-ozogany-racz-periodic-gaussian-maxima-log-convergence"
+      "gyorgyi-moloney-ozogany-racz-periodic-gaussian-maxima-log-convergence",
+      "gonzalez-lorenzo-greedy-hdvf-contractible-counterexample"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -6049,7 +6056,8 @@
       "mikosch-samorodnitsky-l1-supremum-tail",
       "shao-exchangeable-pair-third-moment-kolmogorov",
       "sun-unbounded-real-complex-buchstaber-gap",
-      "athreya-vidyashankar-finite-mean-complete-convergence"
+      "athreya-vidyashankar-finite-mean-complete-convergence",
+      "ohkubo-yasuda-tanaka-independently-refreshed-preferential-urns"
     ],
     "5": [
       "rudin-from-abc",
