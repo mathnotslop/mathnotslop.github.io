@@ -149,6 +149,7 @@
     "assaf-unspaced-major-index-folding": "2008",
     "asymptotically-hilbertian-almost-transitive": "2020",
     "athreya-lattice-likelihood-powers": "2018",
+    "athreya-vidyashankar-finite-mean-complete-convergence": "1993",
     "atkins-sarkozy-selkow-irregular-multigraph-entropy": "1999",
     "atkinson-rigid-permutations": "2007",
     "auerbach-projective-sections": "1935",
@@ -589,6 +590,7 @@
     "daugavet-thickness-weakly-compact": "2020",
     "davis-width-k-descents-321-avoiding": "2017",
     "dawson-continuous-symmetric-nests": "2009",
+    "dawson-random-fibonacci-relative-variance": "1985",
     "dawson-sharply-nested-arc-length": "2009",
     "dawson-unbounded-chebyshev-dimensions": "2007",
     "daykin-kleitman-west-compact-meets": "1979",
@@ -1781,6 +1783,7 @@
     "rado-square-covering": "1928",
     "raducan-sample-coordinatewise-extremes": "2022",
     "raissouli-sandor-convex-mean-criteria": "2016",
+    "raissouli-sandor-power-mean-interpolation": "2016",
     "raissouli-sandor-seiffert-power-orders": "2016",
     "ramified-simple-abelian-maps": "2021; effective variant: 2026",
     "ramm-coupled-elliptic-nonuniqueness": "2006",
@@ -1878,6 +1881,7 @@
     "schneider-normal-point-curvature-differentiation": "1993",
     "schneider-skeleton-minkowski-concavity": "1993",
     "schneider-stuart-commuting-zme-matrices": "1988",
+    "schoen-truncated-cube-stabilizable": "1986",
     "schoenberg-cardinal-spline-complex-piece-convergence": "1967",
     "schuster-radial-blaschke-minkowski-comparison": "2008",
     "schweitzer-restarted-arnoldi-arbitrary-spectrum-divergence": "2016",
@@ -2376,6 +2380,7 @@
     "assaf-unspaced-major-index-folding": 3,
     "asymptotically-hilbertian-almost-transitive": 3,
     "athreya-lattice-likelihood-powers": 4,
+    "athreya-vidyashankar-finite-mean-complete-convergence": 4,
     "atkins-sarkozy-selkow-irregular-multigraph-entropy": 4,
     "atkinson-rigid-permutations": 3,
     "auerbach-projective-sections": 4,
@@ -2818,6 +2823,7 @@
     "daugavet-thickness-weakly-compact": 2,
     "davis-width-k-descents-321-avoiding": 3,
     "dawson-continuous-symmetric-nests": 3,
+    "dawson-random-fibonacci-relative-variance": 3,
     "dawson-sharply-nested-arc-length": 4,
     "dawson-unbounded-chebyshev-dimensions": 3,
     "daykin-kleitman-west-compact-meets": 3,
@@ -4013,6 +4019,7 @@
     "rado-square-covering": 2,
     "raducan-sample-coordinatewise-extremes": 4,
     "raissouli-sandor-convex-mean-criteria": 3,
+    "raissouli-sandor-power-mean-interpolation": 2,
     "raissouli-sandor-seiffert-power-orders": 4,
     "ramified-simple-abelian-maps": 2,
     "ramm-coupled-elliptic-nonuniqueness": 3,
@@ -4112,6 +4119,7 @@
     "schneider-normal-point-curvature-differentiation": 3,
     "schneider-skeleton-minkowski-concavity": 4,
     "schneider-stuart-commuting-zme-matrices": 3,
+    "schoen-truncated-cube-stabilizable": 2,
     "schoenberg-cardinal-spline-complex-piece-convergence": 4,
     "schuster-radial-blaschke-minkowski-comparison": 4,
     "schweitzer-restarted-arnoldi-arbitrary-spectrum-divergence": 4,
@@ -5241,7 +5249,8 @@
       "pacheco-gonzalez-arbitrary-beta-stationary-law",
       "szablowski-negative-q-gaussian-sampler",
       "fici-mignosi-sturmian-abelian-square-richness",
-      "pagaria-paolini-arithmetic-independence-posets"
+      "pagaria-paolini-arithmetic-independence-posets",
+      "dawson-random-fibonacci-relative-variance"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -6028,7 +6037,8 @@
       "giraudo-sharp-lorentz-endpoint-lil",
       "mikosch-samorodnitsky-l1-supremum-tail",
       "shao-exchangeable-pair-third-moment-kolmogorov",
-      "sun-unbounded-real-complex-buchstaber-gap"
+      "sun-unbounded-real-complex-buchstaber-gap",
+      "athreya-vidyashankar-finite-mean-complete-convergence"
     ],
     "5": [
       "rudin-from-abc",
