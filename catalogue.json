@@ -309,6 +309,7 @@
     "berkovich-garvan-stanley-sharp-partition-inequalities": "2004",
     "berkson-doust-gillespie-consistent-inverses": "1997",
     "bernard-muller-oesting-spherical-copula-energy": "2022",
+    "bernik-mastnak-radjavi-weakly-real-lp-intertwiners": "2007",
     "bernini-ferrari-induced-bruhat-pattern-avoidance": "2006",
     "bernini-ferrari-schroder-pattern-bruhat": "2006",
     "bernoulli-factors-not-dbar-closed": "2014",
@@ -2064,6 +2065,7 @@
     "schweitzer-restarted-arnoldi-arbitrary-spectrum-divergence": "2016",
     "scott-awyong-five-sharp-planar-convex-inequalities": "2000",
     "scott-awyong-width-diameter-perimeter-inradius": "2000",
+    "seidel-silbermann-uniform-approximate-identity-cokernel-gap": "2011",
     "self-crossing-bisecting-double-octagon": "2010",
     "semenov-zhao-critical-surface-area": "2024",
     "semiabelian-specialization-galois-groups": "2022",
@@ -2741,6 +2743,7 @@
     "berkovich-garvan-stanley-sharp-partition-inequalities": 2,
     "berkson-doust-gillespie-consistent-inverses": 4,
     "bernard-muller-oesting-spherical-copula-energy": 4,
+    "bernik-mastnak-radjavi-weakly-real-lp-intertwiners": 3,
     "bernini-ferrari-induced-bruhat-pattern-avoidance": 4,
     "bernini-ferrari-schroder-pattern-bruhat": 3,
     "bernoulli-factors-not-dbar-closed": 2,
@@ -4503,6 +4506,7 @@
     "schweitzer-restarted-arnoldi-arbitrary-spectrum-divergence": 4,
     "scott-awyong-five-sharp-planar-convex-inequalities": 4,
     "scott-awyong-width-diameter-perimeter-inradius": 3,
+    "seidel-silbermann-uniform-approximate-identity-cokernel-gap": 3,
     "self-crossing-bisecting-double-octagon": 2,
     "semenov-zhao-critical-surface-area": 4,
     "semiabelian-specialization-galois-groups": 2,
@@ -5657,7 +5661,9 @@
       "nagar-sharma-proper-relation-hyperspace-mixing",
       "favaron-genest-kouider-regular-path-decomposition-no-perfect-matching",
       "matkowski-paranorm-generator-nonconvexity",
-      "ismailescu-vojdany-cyclic-grid-rectangle-stability"
+      "ismailescu-vojdany-cyclic-grid-rectangle-stability",
+      "seidel-silbermann-uniform-approximate-identity-cokernel-gap",
+      "bernik-mastnak-radjavi-weakly-real-lp-intertwiners"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
