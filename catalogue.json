@@ -382,6 +382,7 @@
     "boltyanski-martini-soltan-primitive-polytopes": "1999",
     "bona-claesson-hertzsprung-monotone-avoidance": "2007",
     "bonami-furstenberg-exponential-moments": "1975",
+    "bonanzinga-stavrova-staynova-finite-normal-jones": "2016",
     "bondesson-multiplicative-closure": "2013",
     "bondesson-simon-cauchy-hyperbolic-monotonicity": "2016",
     "bondesson-steutel-derivative-gnbc-counterexample": "2002",
@@ -1631,6 +1632,7 @@
     "manjegani-block-minimum-modulus-universality": "2008",
     "mansour-schork-severini-covering-noncrossing-contractions": "2006",
     "mansour-shattuck-wagner-flattened-213-312-limit-laws": "2015",
+    "mansour-shattuck-wagner-flattened-213-avoidance-order": "2015",
     "mantaci-et-al-bwt-fixed-point-arithmetic-families": "2017",
     "marcus-block-permanent-rank-two": "1965",
     "maresch-schuster-polar-sine-volume": "2011",
@@ -2869,6 +2871,7 @@
     "boltyanski-martini-soltan-primitive-polytopes": 4,
     "bona-claesson-hertzsprung-monotone-avoidance": 3,
     "bonami-furstenberg-exponential-moments": 4,
+    "bonanzinga-stavrova-staynova-finite-normal-jones": 2,
     "bondesson-multiplicative-closure": 4,
     "bondesson-simon-cauchy-hyperbolic-monotonicity": 2,
     "bondesson-steutel-derivative-gnbc-counterexample": 4,
@@ -4122,6 +4125,7 @@
     "manjegani-block-minimum-modulus-universality": 4,
     "mansour-schork-severini-covering-noncrossing-contractions": 4,
     "mansour-shattuck-wagner-flattened-213-312-limit-laws": 4,
+    "mansour-shattuck-wagner-flattened-213-avoidance-order": 3,
     "mantaci-et-al-bwt-fixed-point-arithmetic-families": 3,
     "marcus-block-permanent-rank-two": 2,
     "maresch-schuster-polar-sine-volume": 4,
@@ -5778,7 +5782,8 @@
       "duran-lopez-rodriguez-matrix-moment-extremality",
       "milne-finite-order-count-stationarity",
       "tyson-hyperspace-euclidean-embedding",
-      "granville-quadratic-twist-orbits"
+      "granville-quadratic-twist-orbits",
+      "mansour-shattuck-wagner-flattened-213-avoidance-order"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
