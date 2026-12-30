@@ -1835,6 +1835,7 @@
     "ohkubo-yasuda-tanaka-independently-refreshed-preferential-urns": "2006",
     "okada-brownian-cone-exponents": "2019",
     "okamoto-phinezy-zhang-local-metric-dimension-deletions": "2010",
+    "okamoto-salehi-zhang-planar-modular-chromatic-five": "2010",
     "oller-grau-squarefree-factorial-digit-deficit": "2010",
     "olteanu-orthocentric-tetrahedron-incenter-cevian-order": "2010",
     "olver-raphael-absolutely-polynomial-topological-counterexamples": "1999",
@@ -1913,6 +1914,7 @@
     "pilipczuk-vertex-transitive-nice-small-balls": "2018",
     "pillwein-eventual-jacobi-positivity": "2008",
     "pinelis-steiner-random-angle-counterexample": "2016",
+    "pinkus-wajnryb-coordinate-dilation-density": "1995",
     "pinsky-mixed-principal-domain-monotonicity": "2005",
     "pitman-cover-return-occupation-laws": "1995",
     "pitman-structural-distribution-flow": "1992; 2002",
@@ -4315,6 +4317,7 @@
     "ohkubo-yasuda-tanaka-independently-refreshed-preferential-urns": 4,
     "okada-brownian-cone-exponents": 3,
     "okamoto-phinezy-zhang-local-metric-dimension-deletions": 3,
+    "okamoto-salehi-zhang-planar-modular-chromatic-five": 2,
     "oller-grau-squarefree-factorial-digit-deficit": 2,
     "olteanu-orthocentric-tetrahedron-incenter-cevian-order": 2,
     "olver-raphael-absolutely-polynomial-topological-counterexamples": 4,
@@ -4393,6 +4396,7 @@
     "pilipczuk-vertex-transitive-nice-small-balls": 4,
     "pillwein-eventual-jacobi-positivity": 4,
     "pinelis-steiner-random-angle-counterexample": 4,
+    "pinkus-wajnryb-coordinate-dilation-density": 3,
     "pinsky-mixed-principal-domain-monotonicity": 3,
     "pitman-cover-return-occupation-laws": 4,
     "pitman-structural-distribution-flow": 4,
@@ -5747,7 +5751,8 @@
       "bernik-mastnak-radjavi-weakly-real-lp-intertwiners",
       "bianchi-gardner-gronchi-translation-invariance-symmetrization-convergence",
       "cupini-lanconelli-sharp-gauss-gap-exterior-cone",
-      "dorsman-perel-vlasiou-polling-convex-order"
+      "dorsman-perel-vlasiou-polling-convex-order",
+      "pinkus-wajnryb-coordinate-dilation-density"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
