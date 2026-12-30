@@ -517,6 +517,7 @@
     "canci-vishkautsan-critical-two-cycle": "2015",
     "candellero-kendall-brownian-coupling-at-infinity": "2017",
     "canfield-janson-zeilberger-mahonian-uniform-fourier": "2009",
+    "cantone-doignon-giarlotta-watson-relative-convex-geometry-shrinkability-primitivity": "2021",
     "cap-and-two-section-nonuniqueness": "2015",
     "capoyleas-pach-unit-square-pairwise-unions": "1991",
     "capraro-rossi-nonhermitian-selfduality": "2009",
@@ -1029,6 +1030,7 @@
     "gaur-mursaleen-regular-algebra-zero-positive-cone": "1997",
     "gaussian-simplex-negative": "2012",
     "gaussian-svm-inverse-wishart-sign-laws": "2000",
+    "gautschi-gaussian-fejer-positivity": "1997",
     "gautschi-leopardi-largest-jacobi-zero": "2007",
     "gautschi-li-induced-jacobi-orthogonality": "1993",
     "gcd-matrix-multiples": "1979",
@@ -2999,6 +3001,7 @@
     "canci-vishkautsan-critical-two-cycle": 3,
     "candellero-kendall-brownian-coupling-at-infinity": 3,
     "canfield-janson-zeilberger-mahonian-uniform-fourier": 4,
+    "cantone-doignon-giarlotta-watson-relative-convex-geometry-shrinkability-primitivity": 3,
     "cap-and-two-section-nonuniqueness": 4,
     "capoyleas-pach-unit-square-pairwise-unions": 3,
     "capraro-rossi-nonhermitian-selfduality": 4,
@@ -3512,6 +3515,7 @@
     "gaur-mursaleen-regular-algebra-zero-positive-cone": 4,
     "gaussian-simplex-negative": 2,
     "gaussian-svm-inverse-wishart-sign-laws": 4,
+    "gautschi-gaussian-fejer-positivity": 3,
     "gautschi-leopardi-largest-jacobi-zero": 2,
     "gautschi-li-induced-jacobi-orthogonality": 3,
     "gcd-matrix-multiples": 5,
@@ -5759,7 +5763,9 @@
       "cupini-lanconelli-sharp-gauss-gap-exterior-cone",
       "dorsman-perel-vlasiou-polling-convex-order",
       "pinkus-wajnryb-coordinate-dilation-density",
-      "lauritzen-weighted-poisson-extreme-measures"
+      "lauritzen-weighted-poisson-extreme-measures",
+      "gautschi-gaussian-fejer-positivity",
+      "cantone-doignon-giarlotta-watson-relative-convex-geometry-shrinkability-primitivity"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
