@@ -1,5 +1,6 @@
 {
   "announced_dependencies": {
+    "erdos-woods-twenty-terms": "The 20-term bound is conditional on OpenAI's announced weighted Progressions theorem in the 14 December 2026 powerful-progressions preprint (exact pinned source independently checked). The proof of the external theorem is not independently verified here; OpenAI's Lean scope does not cover that paper's main results.",
     "strong-rudin-finite-extension": "Eventual equality would follow if the announced effective Mordell proof is confirmed; the finite gap remains."
   },
   "most_significant": [
@@ -504,6 +505,7 @@
     "cai-devroye-nonfringe-universality": "2016",
     "cai-devroye-pruned-embedded-maximum": "2016",
     "cai-holmgren-janson-johansson-skerman-infinite-split-joint-inversion-limit": "2017",
+    "cairns-closed-image-cohesion": "1994",
     "callan-jelinek-mansour-inversion-triples-110": "2023",
     "calugareanu-zhou-fine-idempotents-dedekind-class-group": "2020",
     "camargo-maya-pellicer-first-countability-sequence-hyperspace": "2018",
@@ -1351,6 +1353,7 @@
     "kalai-downward-absorption": "1995",
     "kalai-perfect-shelling": "1995",
     "kalikow-king-stockbroker-marginal": "1994",
+    "kallenberg-ordinary-compensator-multiple-point-process-integrals": "2013",
     "kanel-belov-markelov-quadrilateral-straight-cuts": "1998",
     "kantarci-oguz-ravichandran-circular-fence-slice-symmetry": "2021",
     "karapetrovic-weighted-hilbert-matrix": "2017",
@@ -2068,6 +2071,7 @@
     "rogalski-saint-raymond-symmetric-perimeter-ratio": "1985",
     "romeo-tilli-nonnegative-hadamard-minimization": "2001",
     "romeo-tilli-rank-two-hadamard-minimization": "2001",
+    "rossi-terracini-minimal-pseudofan-counterexample": "2020",
     "rotational-crofton-measurement-uniqueness": "2016",
     "rote-valid-segment-functions": "2003",
     "rothschild-shahriari-geometric-cutset": "2006",
@@ -2078,7 +2082,7 @@
     "rus-iterate-differential-picard": "2016",
     "ryabogin-zvavitch-zonoid-band-threshold": "2013–2014",
     "sababheh-hardy-power-threshold": "2008",
-    "sabitov-canonical-volume-polynomial": "2007",
+    "sabitov-canonical-volume-polynomial": "2004",
     "sadi-global-not-local-b-regularity": "1992",
     "safar-odd-sign-double-fourier-zero-endpoints": "2009",
     "sagan-modal-chain-decomposition-composition-rank-extension": "2008",
@@ -2998,6 +3002,7 @@
     "cai-devroye-nonfringe-universality": 4,
     "cai-devroye-pruned-embedded-maximum": 4,
     "cai-holmgren-janson-johansson-skerman-infinite-split-joint-inversion-limit": 4,
+    "cairns-closed-image-cohesion": 2,
     "callan-jelinek-mansour-inversion-triples-110": 3,
     "calugareanu-zhou-fine-idempotents-dedekind-class-group": 3,
     "camargo-maya-pellicer-first-countability-sequence-hyperspace": 2,
@@ -3377,7 +3382,7 @@
     "erdos-squarefree-difference-deficit-distribution": 3,
     "erdos-szemeredi-balanced-sieve-equality": 2,
     "erdos-vincze-multifocal-closure": 4,
-    "erdos-woods-twenty-terms": 5,
+    "erdos-woods-twenty-terms": 4,
     "erdos-woods-uniform-length": 2,
     "eriksen-cubic-cone-differential-ring-noncoherence": 4,
     "esary-badia-ifra-stopped-renewal": 3,
@@ -3532,7 +3537,7 @@
     "gautschi-gaussian-fejer-positivity": 3,
     "gautschi-leopardi-largest-jacobi-zero": 2,
     "gautschi-li-induced-jacobi-orthogonality": 3,
-    "gcd-matrix-multiples": 5,
+    "gcd-matrix-multiples": 4,
     "geiger-heckerman-pairwise-irrelevance": 4,
     "geiger-saturated-binary-armstrong": 4,
     "generalized-hosoya-star-gcds": 3,
@@ -3848,6 +3853,7 @@
     "kalai-downward-absorption": 4,
     "kalai-perfect-shelling": 4,
     "kalikow-king-stockbroker-marginal": 4,
+    "kallenberg-ordinary-compensator-multiple-point-process-integrals": 2,
     "kanel-belov-markelov-quadrilateral-straight-cuts": 4,
     "kantarci-oguz-ravichandran-circular-fence-slice-symmetry": 3,
     "karapetrovic-weighted-hilbert-matrix": 3,
@@ -4568,6 +4574,7 @@
     "rogalski-saint-raymond-symmetric-perimeter-ratio": 3,
     "romeo-tilli-nonnegative-hadamard-minimization": 3,
     "romeo-tilli-rank-two-hadamard-minimization": 4,
+    "rossi-terracini-minimal-pseudofan-counterexample": 3,
     "rotational-crofton-measurement-uniqueness": 4,
     "rote-valid-segment-functions": 3,
     "rothschild-shahriari-geometric-cutset": 3,
@@ -6585,9 +6592,7 @@
       "rudin-from-abc",
       "skolem-effective-vojta",
       "presutti-stromquist-packing-2413-two-bubbles",
-      "zaks-finite-rational-beckman-quarles",
-      "gcd-matrix-multiples",
-      "erdos-woods-twenty-terms"
+      "zaks-finite-rational-beckman-quarles"
     ]
   }
 }
