@@ -1859,6 +1859,7 @@
     "orthogonal-square-dissections": "2023",
     "ostrovska-q-bernstein-nonanalytic-limit": "2016",
     "ouchi-uehara-grid-vertex-fold-exponential-bounds": "2017",
+    "ouchi-uehara-svcp-minimum-forcing-set-enumeration": "2019",
     "overmars-pocket-flip-bound": "1998",
     "pach-planar-circle-upper": "1998",
     "pach-tardos-uncountable-open-disks-separation": "2001",
@@ -4346,6 +4347,7 @@
     "orthogonal-square-dissections": 3,
     "ostrovska-q-bernstein-nonanalytic-limit": 4,
     "ouchi-uehara-grid-vertex-fold-exponential-bounds": 2,
+    "ouchi-uehara-svcp-minimum-forcing-set-enumeration": 3,
     "overmars-pocket-flip-bound": 4,
     "pach-planar-circle-upper": 2,
     "pach-tardos-uncountable-open-disks-separation": 3,
@@ -5765,7 +5767,8 @@
       "pinkus-wajnryb-coordinate-dilation-density",
       "lauritzen-weighted-poisson-extreme-measures",
       "gautschi-gaussian-fejer-positivity",
-      "cantone-doignon-giarlotta-watson-relative-convex-geometry-shrinkability-primitivity"
+      "cantone-doignon-giarlotta-watson-relative-convex-geometry-shrinkability-primitivity",
+      "ouchi-uehara-svcp-minimum-forcing-set-enumeration"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
