@@ -1882,6 +1882,7 @@
     "neat-elliptic-fibration-orbifold-base": "2026",
     "neininger-ruschendorf-spectral-contraction": "2006",
     "nevai-freud-nonzero-boundary-nonuniqueness": "2013",
+    "newman-rabinovich-hypercut-complement-connectivity": "2015",
     "ngo-sharp-prefix-power-inverse": "2007",
     "nguyen-limit-expansive-shadowing-no-topological-stability": "2025",
     "nicolas-generalized-champions-superpolylog": "1988",
@@ -3180,7 +3181,7 @@
     "cheng-schwartzman-stochastic-order-critical-height": 3,
     "cheong-goaoc-nicaud-permutation-trace-threshold": 3,
     "cherniavsky-goldstein-levit-shwartz-commuting-reversal-center-counterexample": 3,
-    "chernoff-sharp-log-curvature": 3,
+    "chernoff-sharp-log-curvature": 2,
     "chihara-one-quarter-zero-gap": 3,
     "chistyakov-galkin-critical-p-variation-selection": 4,
     "chmielinski-nonlinear-orthogonality": 4,
@@ -4471,6 +4472,7 @@
     "neat-elliptic-fibration-orbifold-base": 2,
     "neininger-ruschendorf-spectral-contraction": 4,
     "nevai-freud-nonzero-boundary-nonuniqueness": 4,
+    "newman-rabinovich-hypercut-complement-connectivity": 3,
     "ngo-sharp-prefix-power-inverse": 3,
     "nguyen-limit-expansive-shadowing-no-topological-stability": 3,
     "nicolas-generalized-champions-superpolylog": 4,
@@ -5490,7 +5492,6 @@
       "erdos-revesz-favorite-time-density",
       "thorisson-null-renewal-scaling",
       "planar-brownian-angle-recovery",
-      "chernoff-sharp-log-curvature",
       "angel-independent-matchings",
       "aldous-spectral-gap-stopping",
       "series-parallel-pathwise-scaling",
@@ -5989,7 +5990,8 @@
       "lugo-cesaro-cycle-count-counterexample",
       "nguyen-limit-expansive-shadowing-no-topological-stability",
       "wright-period-two-hull-open-billiards",
-      "lopez-abad-tradacete-non-rud-bases-l1"
+      "lopez-abad-tradacete-non-rud-bases-l1",
+      "newman-rabinovich-hypercut-complement-connectivity"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
