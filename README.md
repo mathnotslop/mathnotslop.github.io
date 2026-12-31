@@ -25,7 +25,7 @@ directories resolve to the repository layout rather than published Pages URLs.
 
 ## Note PDF format
 
-For new and revised original notes, use the [standard LaTeX article layout](https://github.com/alexlegeartis/MathNotSlop/blob/583f41def24ab36366ab909a6b192a55170a6741/results/number-theory/erdos-mahler-effective-s-parts/note.tex). Keep the normal title, with the original problem year where known, and a short abstract. State and prove the main result before extensions. Put **AI Usage** in its own section before the references.
+For new and revised notes, use the [SLOP note template](https://github.com/alexlegeartis/MathNotSlop/blob/main/templates/latex/note-template.tex) and [Note 1571](https://github.com/alexlegeartis/MathNotSlop/blob/b7ce3db66becbbae31bf8a9aa453e0cb63cfe058/results/convex-geometry-and-geometric-probability/edelsbrunner-pach-centrally-symmetric-cubic-voids/note.pdf) as the worked example. Follow the [author](https://github.com/alexlegeartis/MathNotSlop/blob/main/templates/prompts/note-author.md) and [independent reader](https://github.com/alexlegeartis/MathNotSlop/blob/main/templates/prompts/note-reviewer.md) briefs. Assess readability separately from formal coverage. Keep verification, AI usage, review and revision history distinct when applicable.
 
 In the source repository, run `python3 tools/build_note.py path/to/note.tex` to compile the PDF with fresh references. Follow the [bibliography capitalization guide](https://github.com/alexlegeartis/MathNotSlop/blob/main/STYLE.md#bibliography-capitalization) and check names in the rendered references before committing the PDF with its source. Pages copies the committed PDF as-is. After a revision, check that the public link serves the updated file.
 
