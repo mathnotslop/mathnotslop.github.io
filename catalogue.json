@@ -4045,7 +4045,7 @@
     "kimberling-fibonacci-self-fission-spectral-ratio": 2,
     "kimberling-lucas-wythoff-first-pair": 2,
     "kingman-hoekstra-finite-rank-renewal-sequences": 3,
-    "kintali-circumference-directed-treewidth-kelly-width": "3",
+    "kintali-circumference-directed-treewidth-kelly-width": 3,
     "kirov-naimi-monophilic-cartesian-products": 3,
     "kislitsyn-chain-expansions": 2,
     "kiss-pales-one-sided-rational-convexity": 4,
