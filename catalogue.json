@@ -58,6 +58,7 @@
     "akbari-cameron-khosrovshahi-connected-line-graph-rank-order": "2004",
     "akin-auslander-nagar-strong-transitivity-lifts": "2016",
     "akiyama-nakamura-volume-conjecture": "2007",
+    "akpanya-rivkin-stock-inside-out-dissections-linear-bound": "2024",
     "alagar-exponential-determinant-density": "1978",
     "alam-bora-pseudospectral-coalescence-in-induced-norms": "2002",
     "alan-equal-support-equilibrium-measures": "2010",
@@ -253,6 +254,7 @@
     "barker-tam-intersection-projectionally-exposed-faces": "1997",
     "barmak-h-regular-face-posets": "2011",
     "barnard-central-divided-difference-width": "1990",
+    "barndorff-nielsen-perez-abreu-extg-not-infinitely-divisible": "2002",
     "barnes-irreducible-faithful-banach-naimark-relatedness-counterexample": "1977",
     "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": "1977",
     "barnett-dragomir-cubic-lupas": "2007",
@@ -2645,6 +2647,7 @@
     "akbari-cameron-khosrovshahi-connected-line-graph-rank-order": 4,
     "akin-auslander-nagar-strong-transitivity-lifts": 2,
     "akiyama-nakamura-volume-conjecture": 4,
+    "akpanya-rivkin-stock-inside-out-dissections-linear-bound": 3,
     "alagar-exponential-determinant-density": 4,
     "alam-bora-pseudospectral-coalescence-in-induced-norms": 3,
     "alan-equal-support-equilibrium-measures": 3,
@@ -2841,6 +2844,7 @@
     "barker-tam-intersection-projectionally-exposed-faces": 3,
     "barmak-h-regular-face-posets": 2,
     "barnard-central-divided-difference-width": 3,
+    "barndorff-nielsen-perez-abreu-extg-not-infinitely-divisible": 3,
     "barnes-irreducible-faithful-banach-naimark-relatedness-counterexample": 3,
     "barnes-symmetric-banach-algebra-naimark-relatedness-counterexample": 4,
     "barnett-dragomir-cubic-lupas": 3,
@@ -5998,7 +6002,9 @@
       "wright-period-two-hull-open-billiards",
       "lopez-abad-tradacete-non-rud-bases-l1",
       "newman-rabinovich-hypercut-complement-connectivity",
-      "kintali-circumference-directed-treewidth-kelly-width"
+      "kintali-circumference-directed-treewidth-kelly-width",
+      "akpanya-rivkin-stock-inside-out-dissections-linear-bound",
+      "barndorff-nielsen-perez-abreu-extg-not-infinitely-divisible"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
