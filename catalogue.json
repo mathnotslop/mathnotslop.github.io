@@ -1452,6 +1452,7 @@
     "kimberling-fibonacci-self-fission-spectral-ratio": "2012",
     "kimberling-lucas-wythoff-first-pair": "2020",
     "kingman-hoekstra-finite-rank-renewal-sequences": "1983",
+    "kintali-circumference-directed-treewidth-kelly-width": "2014",
     "kirov-naimi-monophilic-cartesian-products": "2010",
     "kislitsyn-chain-expansions": "1968",
     "kiss-pales-one-sided-rational-convexity": "2015",
@@ -1664,6 +1665,7 @@
     "mader-k4-critical-connectivity": "1984",
     "maejima-fractional-stable-divergence-dense-graphs": "1983",
     "mahler-z-number-count": "1968",
+    "mai-bivariate-extreme-value-copula-complete-positivity": "2019",
     "maillard-paquette-tail-only-largest-spacing": "2014",
     "mailler-randomly-reinforced-urn": "2017",
     "maire-douc-olsson-peskun-three-cycle": "2013",
@@ -2598,6 +2600,7 @@
     "zhan-hadamard-loewner-dimension-obstruction": "2000",
     "zhang-chen-sharp-tangent-derivatives": "2019",
     "zhang-wang-cochrane-kloosterman-corrected-hybrid-mean": "2003",
+    "zhang-xu-slicing-sponges-dimension-drop": "2021",
     "zhao-li-convex-dual-quermassintegral-ratio": "2014",
     "zhivkov-ambiguous-farthest-convex-hyperspace": "1995",
     "zhu-singleton-double-descent-alternation": "2019",
@@ -4042,6 +4045,7 @@
     "kimberling-fibonacci-self-fission-spectral-ratio": 2,
     "kimberling-lucas-wythoff-first-pair": 2,
     "kingman-hoekstra-finite-rank-renewal-sequences": 3,
+    "kintali-circumference-directed-treewidth-kelly-width": "3",
     "kirov-naimi-monophilic-cartesian-products": 3,
     "kislitsyn-chain-expansions": 2,
     "kiss-pales-one-sided-rational-convexity": 4,
@@ -4254,6 +4258,7 @@
     "mader-k4-critical-connectivity": 2,
     "maejima-fractional-stable-divergence-dense-graphs": 3,
     "mahler-z-number-count": 2,
+    "mai-bivariate-extreme-value-copula-complete-positivity": 4,
     "maillard-paquette-tail-only-largest-spacing": 4,
     "mailler-randomly-reinforced-urn": 3,
     "maire-douc-olsson-peskun-three-cycle": 3,
@@ -5190,6 +5195,7 @@
     "zhan-hadamard-loewner-dimension-obstruction": 2,
     "zhang-chen-sharp-tangent-derivatives": 3,
     "zhang-wang-cochrane-kloosterman-corrected-hybrid-mean": 4,
+    "zhang-xu-slicing-sponges-dimension-drop": 4,
     "zhao-li-convex-dual-quermassintegral-ratio": 3,
     "zhivkov-ambiguous-farthest-convex-hyperspace": 4,
     "zhu-singleton-double-descent-alternation": 4,
@@ -5991,7 +5997,8 @@
       "nguyen-limit-expansive-shadowing-no-topological-stability",
       "wright-period-two-hull-open-billiards",
       "lopez-abad-tradacete-non-rud-bases-l1",
-      "newman-rabinovich-hypercut-complement-connectivity"
+      "newman-rabinovich-hypercut-complement-connectivity",
+      "kintali-circumference-directed-treewidth-kelly-width"
     ],
     "4": [
       "burago-ivanov-tabachnikov-even-dimensional-nonintegrable-dvoretzky",
@@ -6776,7 +6783,9 @@
       "paganoni-secchi-shared-mark-urn-independence",
       "richard-strungaru-fourier-transformable-positive-definite-span",
       "kaenmaki-lehrback-lower-assouad-dimension-nonattainment",
-      "croot-lev-fourier-subfunction-transfer"
+      "croot-lev-fourier-subfunction-transfer",
+      "mai-bivariate-extreme-value-copula-complete-positivity",
+      "zhang-xu-slicing-sponges-dimension-drop"
     ],
     "5": [
       "rudin-from-abc",
