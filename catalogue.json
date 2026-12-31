@@ -1018,6 +1018,7 @@
     "frankl-shinohara-tokushige-multiply-union-counterexample": "2015",
     "frankl-wang-arrow-conjecture-counterexample": "2023",
     "frantzikinakis-superpolynomial-ergodic-averages": "2011",
+    "fraser-kaenmaki-assouad-projection-function-range": "2018",
     "freed-shepp-equal-rates-likelihood-burst": "1982",
     "freed-shepp-poisson-odds": "1982",
     "freitas-laugesen-liddell-global-ellipsoid-surface-inertia": "2007",
@@ -3611,6 +3612,7 @@
     "frankl-shinohara-tokushige-multiply-union-counterexample": 4,
     "frankl-wang-arrow-conjecture-counterexample": 3,
     "frantzikinakis-superpolynomial-ergodic-averages": 3,
+    "fraser-kaenmaki-assouad-projection-function-range": 4,
     "freed-shepp-equal-rates-likelihood-burst": 4,
     "freed-shepp-poisson-odds": 3,
     "freitas-laugesen-liddell-global-ellipsoid-surface-inertia": 4,
@@ -6791,7 +6793,8 @@
       "kaenmaki-lehrback-lower-assouad-dimension-nonattainment",
       "croot-lev-fourier-subfunction-transfer",
       "mai-bivariate-extreme-value-copula-complete-positivity",
-      "zhang-xu-slicing-sponges-dimension-drop"
+      "zhang-xu-slicing-sponges-dimension-drop",
+      "fraser-kaenmaki-assouad-projection-function-range"
     ],
     "5": [
       "rudin-from-abc",
